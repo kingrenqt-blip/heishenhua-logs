@@ -1098,3 +1098,88 @@
 {"ts": "2026-12-07T05:26:38", "event": "mission", "level": "info", "detail": "已发送：秘境"}
 {"ts": "2026-12-07T05:26:57", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
 {"ts": "2026-12-07T05:27:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T05:27:30", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-07T05:27:37", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T05:27:38", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 10, "committed": true}
+{"ts": "2026-12-07T05:27:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T05:28:06", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T05:28:20", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-07T05:28:43", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T05:29:00", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-07T05:29:06", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T05:29:16", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T05:29:34", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-07T05:29:38", "event": "task_error", "task": "dungeon_loop", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T05:29:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T05:29:59", "event": "mission", "level": "info", "detail": "地点4 探索 3/3 已满，按路线前往#08"}
+{"ts": "2026-12-07T05:30:14", "event": "mission", "level": "info", "detail": "已发送：今日秘境#龙界"}
+{"ts": "2026-12-07T05:30:18", "event": "task_error", "task": "dungeon_loop", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T05:30:19", "event": "mission", "level": "win", "detail": "龙界 全部探索完成（全⭐），离开切换界域"}
+{"ts": "2026-12-07T05:30:33", "event": "mission", "level": "info", "detail": "已发送：离开秘境"}
+{"ts": "2026-12-07T05:30:53", "event": "mission", "level": "info", "detail": "已发送：今日秘境收益"}
+{"ts": "2026-12-07T05:30:57", "event": "task_error", "task": "dungeon_loop", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T05:30:58", "event": "mission", "level": "win", "detail": "今日秘境收益（离开龙界）：金币 4,893,970；材料 坎水符石×10、泽灵晶×10、寒潭玉×7、厚土晶×5、银月水砂×5、艮山石纹×4"}
+{"ts": "2026-12-07T05:30:58", "event": "mission", "level": "info", "detail": "龙界 → 逐件发升级阵法查缺哪个秘境（10 件：#10、#3、#1、#2、#4、#5、#6、#7、#8、#9）"}
+{"ts": "2026-12-07T05:31:12", "event": "mission", "level": "info", "detail": "已发送：升级阵法#10"}
+{"ts": "2026-12-07T05:31:14", "event": "mission", "level": "info", "detail": "升级阵法#10 → @龙霸天今日秘境收益日期:2026-12-07(北京时间)金币:4,893,970物品:•坎水符石×"}
+{"ts": "2026-12-07T05:31:18", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T05:31:28", "event": "mission", "level": "info", "detail": "已发送：升级阵法#3"}
+{"ts": "2026-12-07T05:31:31", "event": "mission", "level": "info", "detail": "升级阵法#3 → 需要前往 神界、道界"}
+{"ts": "2026-12-07T05:31:49", "event": "mission", "level": "info", "detail": "已发送：升级阵法#1"}
+{"ts": "2026-12-07T05:31:54", "event": "task_error", "task": "dungeon_loop", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T05:31:55", "event": "mission", "level": "info", "detail": "升级阵法#1 → 需要前往 神界"}
+{"ts": "2026-12-07T05:32:09", "event": "mission", "level": "info", "detail": "已发送：升级阵法#2"}
+{"ts": "2026-12-07T05:32:12", "event": "mission", "level": "info", "detail": "升级阵法#2 → 需要前往 神界"}
+{"ts": "2026-12-07T05:32:27", "event": "mission", "level": "info", "detail": "已发送：升级阵法#4"}
+{"ts": "2026-12-07T05:32:32", "event": "task_error", "task": "dungeon_loop", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T05:32:33", "event": "mission", "level": "info", "detail": "升级阵法#4 → 需要前往 巫界"}
+{"ts": "2026-12-07T05:32:47", "event": "mission", "level": "info", "detail": "已发送：升级阵法#5"}
+{"ts": "2026-12-07T05:32:49", "event": "mission", "level": "info", "detail": "升级阵法#5 → 需要前往 巫界"}
+{"ts": "2026-12-07T05:33:05", "event": "mission", "level": "info", "detail": "已发送：升级阵法#6"}
+{"ts": "2026-12-07T05:33:09", "event": "task_error", "task": "dungeon_loop", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T05:33:11", "event": "mission", "level": "info", "detail": "升级阵法#6 → 需要前往 龙界"}
+{"ts": "2026-12-07T05:33:25", "event": "mission", "level": "info", "detail": "已发送：升级阵法#7"}
+{"ts": "2026-12-07T05:33:30", "event": "mission", "level": "info", "detail": "升级阵法#7 → 缺 玄武山魂"}
+{"ts": "2026-12-07T05:33:45", "event": "mission", "level": "info", "detail": "已发送：升级阵法#8"}
+{"ts": "2026-12-07T05:33:53", "event": "task_error", "task": "dungeon_loop", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T05:33:54", "event": "mission", "level": "info", "detail": "升级阵法#8 → 需要前往 佛界、妖界"}
+{"ts": "2026-12-07T05:34:08", "event": "mission", "level": "info", "detail": "已发送：升级阵法#9"}
+{"ts": "2026-12-07T05:34:13", "event": "mission", "level": "info", "detail": "升级阵法#9 → 需要前往 佛界、道界"}
+{"ts": "2026-12-07T05:34:14", "event": "mission", "level": "warn", "detail": "阵法材料 逆转符骨 现有 16/25（缺 9）→ 神界、道界"}
+{"ts": "2026-12-07T05:34:14", "event": "mission", "level": "warn", "detail": "阵法材料 混沌灵石 现有 4/25（缺 21）→ 神界、道界"}
+{"ts": "2026-12-07T05:34:14", "event": "mission", "level": "warn", "detail": "阵法材料 破界天魂 现有 3/5（缺 2）→ 需传送阵（不参与秘境优先）"}
+{"ts": "2026-12-07T05:34:14", "event": "mission", "level": "warn", "detail": "阵法材料 百炼玄铁 现有 77/240（缺 163，2 件阵法合计）→ 神界"}
+{"ts": "2026-12-07T05:34:14", "event": "mission", "level": "warn", "detail": "阵法材料 天罡符骨 现有 0/40（缺 40，2 件阵法合计）→ 神界"}
+{"ts": "2026-12-07T05:34:14", "event": "mission", "level": "warn", "detail": "阵法材料 震雷符片 现有 111/240（缺 129，2 件阵法合计）→ 巫界"}
+{"ts": "2026-12-07T05:34:14", "event": "mission", "level": "warn", "detail": "阵法材料 九霄雷珠 现有 8/40（缺 32，2 件阵法合计）→ 巫界"}
+{"ts": "2026-12-07T05:34:14", "event": "mission", "level": "warn", "detail": "阵法材料 天雷神魂 现有 2/8（缺 6，2 件阵法合计）→ 需传送阵（不参与秘境优先）"}
+{"ts": "2026-12-07T05:34:14", "event": "mission", "level": "warn", "detail": "阵法材料 北冥寒珠 现有 9/10（缺 1）→ 龙界"}
+{"ts": "2026-12-07T05:34:14", "event": "mission", "level": "warn", "detail": "阵法材料 玄武山魂 现有 0/3（缺 3）→ 需传送阵（不参与秘境优先）"}
+{"ts": "2026-12-07T05:34:14", "event": "mission", "level": "warn", "detail": "阵法材料 息壤碎片 现有 2/10（缺 8）→ 佛界、妖界"}
+{"ts": "2026-12-07T05:34:14", "event": "mission", "level": "warn", "detail": "阵法材料 生命源晶 现有 3/25（缺 22）→ 佛界、道界"}
+{"ts": "2026-12-07T05:34:14", "event": "mission", "level": "warn", "detail": "阵法材料 万灵魂玉 现有 17/25（缺 8）→ 佛界、道界"}
+{"ts": "2026-12-07T05:34:14", "event": "mission", "level": "warn", "detail": "阵法材料 万象生魂 现有 1/5（缺 4）→ 需传送阵（不参与秘境优先）"}
+{"ts": "2026-12-07T05:34:14", "event": "mission", "level": "win", "detail": "阵法材料需求界域：神界(缺233)、巫界(缺161)、道界(缺60)、佛界(缺38)、妖界(缺8)、龙界(缺1)（下次进入优先）"}
+{"ts": "2026-12-07T05:34:14", "event": "mission", "level": "warn", "detail": "按阵法材料需求优先去 神界（阵法还缺 233 件材料；探索完成，离开切换下一界域）"}
+{"ts": "2026-12-07T05:34:14", "event": "mission", "level": "warn", "detail": "切换界域 → 神界（探索完成，离开切换下一界域）"}
+{"ts": "2026-12-07T05:34:28", "event": "mission", "level": "info", "detail": "已发送：进入秘境#神界"}
+{"ts": "2026-12-07T05:34:33", "event": "task_error", "task": "dungeon_loop", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T05:34:47", "event": "mission", "level": "info", "detail": "已发送：骑乘#1"}
+{"ts": "2026-12-07T05:35:07", "event": "mission", "level": "info", "detail": "已发送：进入秘境#神界"}
+{"ts": "2026-12-07T05:35:12", "event": "task_error", "task": "dungeon_loop", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T05:35:13", "event": "mission", "level": "warn", "detail": "进入 神界 失败（回复含失败/不可再进提示）：@龙霸天你已在【神界】秘境中换界请先【离开秘境】,再进需另耗通行令；累计失败，继续尝试其它动作（不停机）"}
+{"ts": "2026-12-07T05:35:27", "event": "mission", "level": "info", "detail": "已发送：今日秘境#神界"}
+{"ts": "2026-12-07T05:35:32", "event": "mission", "level": "info", "detail": "神界 探索分布：{1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0, 9: 0, 10: 0, 11: 0, 12: 0, 13: 0, 14: 0, 15: 0, 16: 0, 17: 0, 18: 0, 19: 0, 20: 0}（已探索 0/20 点（共 0/60 次，还差 20 点））"}
+{"ts": "2026-12-07T05:35:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T05:35:51", "event": "task_error", "task": "dungeon_loop", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T05:35:52", "event": "mission", "level": "warn", "detail": "地点 04→01 突变（上次前往目标 4），先复核状态再按路线走"}
+{"ts": "2026-12-07T05:36:06", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T05:36:08", "event": "mission", "level": "info", "detail": "地点 01 连续两轮读到，确认换点"}
+{"ts": "2026-12-07T05:36:12", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T05:36:21", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T05:36:39", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T05:36:43", "event": "task_error", "task": "dungeon_loop", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T05:36:58", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T05:37:04", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-07T05:37:32", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-07T05:37:32", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
