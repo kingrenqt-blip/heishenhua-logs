@@ -26101,3 +26101,65 @@ subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '39806',
 [05:36:39] 已发送：秘境
 [05:36:58] 已发送：探索地点
 [05:37:04] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[05:37:50] 已发送：秘境
+[05:38:09] 已发送：探索地点
+[05:38:16] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[05:38:53] 已发送：秘境
+[05:39:15] 发「秘境」没读到状态回复（1/5）
+[05:39:30] 已发送：秘境
+[05:39:36] 地点1 探索 3/3 已满，按路线前往#02
+[05:39:56] 已发送：前往#02
+[05:45:32] 已发送：秘境
+[05:45:50] 已发送：探索地点
+[05:46:08] 已发送：秘境
+[05:46:28] 已发送：接受任务
+[05:46:34] 接受任务（所有任务都不放弃）
+[05:46:38] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[05:47:01] 已发送：秘境
+[05:47:18] 已发送：探索地点
+[05:47:25] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[05:48:00] 未预期异常：TimeoutExpired(['screencapture', '-x', '-o', '-l', '42249', '/var/folders/_j/6j9y_jf52c17vjkcgxfs7tp40000gn/T/wxmacro_cap_ki79149h.png'], 15)
+Traceback (most recent call last):
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 1932, in _run
+    self._step()
+    ~~~~~~~~~~^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 2053, in _step
+    b = self.send_wait("秘境", accept=_accept_status, allow_stale=True)
+        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 1838, in send_wait
+    self._type(text)
+    ~~~~~~~~~~^^^^^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 1806, in _type
+    act.type_into_composer(self.cfg, win, scale, text)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/act.py", line 922, in type_into_composer
+    commit(cfg, info["win"], scale)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/act.py", line 903, in commit
+    hit = _find_button(win, scale, label)
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/act.py", line 961, in _find_button
+    full = _capture(win)
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/act.py", line 951, in _capture
+    return capture(win)
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/capture.py", line 261, in capture
+    proc = subprocess.run(
+        ["screencapture", "-x", "-o", "-l", str(win.id), path],
+        capture_output=True,
+        timeout=SCREENCAP_TIMEOUT,
+    )
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 2155, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 1269, in _check_timeout
+    raise TimeoutExpired(
+    ...<2 lines>...
+            stderr=b''.join(stderr_seq) if stderr_seq else None)
+subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '42249', '/var/folders/_j/6j9y_jf52c17vjkcgxfs7tp40000gn/T/wxmacro_cap_ki79149h.png']' timed out after 15 seconds
+
+[06:08:52] 窗口/权限异常：全量窗口只有 0 个，微信不可能这么少。这是屏幕录制权限没给，系统把窗口列表过滤掉了。给运行本脚本的终端 App 勾选「系统设置 → 隐私与安全性 → 屏幕与系统音频录制」后重启该终端。，10 秒后重试
