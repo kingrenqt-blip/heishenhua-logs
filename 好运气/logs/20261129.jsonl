@@ -1,0 +1,1466 @@
+{"ts": "2026-11-29T14:47:10", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-11-29T14:47:10", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-11-29T14:48:10", "event": "mission", "level": "info", "detail": "已发送：今日秘境神界"}
+{"ts": "2026-11-29T14:48:24", "event": "mission", "level": "info", "detail": "神界 探索分布：{17: 0}（已探索 0/1 点（共 0/4 次，还差 1 点））"}
+{"ts": "2026-11-29T14:48:38", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T14:49:02", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T14:51:03", "event": "worldboss_probe", "status": "alive", "raw": "@龙霸海面黑潮翻涌,滔天煞气席卷群聊疆域!【好运气】成功召唤出全域强敌【每日魔王】群..14:50等级参考:lv.102"}
+{"ts": "2026-11-29T14:51:03", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\145103-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-11-29T14:51:03", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-11-29T14:51:14", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T14:51:28", "event": "mission", "level": "warn", "detail": "状态回复未识别：@aaa...提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3完成后【提交任务】,或【放弃任务】【提交"}
+{"ts": "2026-11-29T14:52:08", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T14:52:18", "event": "mission", "level": "warn", "detail": "状态回复未识别：@aaa...提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3完成后【提交任务】,或【放弃任务】【提交"}
+{"ts": "2026-11-29T14:52:31", "event": "sent", "task": "liujie_support", "command": "应援妖族#1000000", "verified": "ocr", "confirm": {"ok": true, "matched_text": true, "attempts": 1}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\145231-after-liujie_support.png"}
+{"ts": "2026-11-29T14:52:31", "event": "liujie_bet", "faction": "妖", "amount": 1000000}
+{"ts": "2026-11-29T14:52:31", "event": "peer_publish", "side": "vm", "faction": "妖", "name": "妖族", "amount": 1000000, "slot": "14:47", "path": "C:\\Users\\ren\\Desktop\\windows\\.wxmacro\\liujie_peer.json"}
+{"ts": "2026-11-29T14:52:31", "event": "task_fire", "task": "liujie_support", "status": "sent", "why": null}
+{"ts": "2026-11-29T14:52:47", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "ocr", "confirm": {"ok": true, "matched_text": true, "attempts": 1}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\145247-after-wealth_snapshot.png"}
+{"ts": "2026-11-29T14:53:00", "event": "reply", "task": "wealth_snapshot", "blob": "黑神话星辰备用群(37) 备用..14:52 56条新消息 @丙戌... 丙戌黄钟 特殊党费 群... 14:52 @龙霸... 丙戌黄钟 探索地点 百... 14:52 表:@a--.. 黑神话星辰 群... 14:50 @丙戌黄钟 @aaa... 必你在【龙渊】发现了一片灵材 龙渊深不见底,水气腥咸。 风过之处,土里隐约有光。 发送【搜索资源】采集 昨天17:58 或继续【前往#编号】离开 程序]... 昨天17:31", "winner_hint": null, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\145300-reply-wealth_snapshot.png", "parsed": {}}
+{"ts": "2026-11-29T14:53:00", "event": "task_fire", "task": "wealth_snapshot", "status": "sent", "why": null}
+{"ts": "2026-11-29T14:53:14", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T14:59:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T14:59:34", "event": "mission", "level": "warn", "detail": "状态回复未识别：@aaa...暖树如初探索地点昨天17:58暖树如初程序]...搜索资源昨天17:31"}
+{"ts": "2026-11-29T15:02:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:02:23", "event": "mission", "level": "warn", "detail": "状态回复未识别：@aaa...提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3完成后【提交任务】,或【放弃任务】【提交"}
+{"ts": "2026-11-29T15:04:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:04:58", "event": "mission", "level": "warn", "detail": "状态回复未识别：@aaa...提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3完成后【提交任务】,或【放弃任务】【提交"}
+{"ts": "2026-11-29T15:05:36", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:05:43", "event": "mission", "level": "warn", "detail": "状态回复未识别：@ttt#...【提交任务】【放弃任务】【前往#编号】【探索地点】群...【秘境地图】【离开秘境】15:05表:@龙.百"}
+{"ts": "2026-11-29T15:06:05", "event": "garden", "steps": [{"step": "page", "page": 1, "reply": "读不出"}, {"step": "page", "page": 2, "reply": "读不出"}, {"step": "page", "page": 3, "reply": "读不出"}, {"step": "page", "page": 4, "reply": "读不出"}, {"step": "upgraded", "cmd": "灵植园升级", "reply": "@好运气程序].×经验不足,升级需要1000(当前0)昨天17:31"}, {"step": "pill", "cmd": "炼丹#破界丹", "reply": "@好运气程序].×【聚灵草】不足,需要5000(当前0)昨天17:31"}]}
+{"ts": "2026-11-29T15:06:05", "event": "routine", "task": "garden_care", "routine": "garden", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\150605-after-garden_care.png", "status": "sent", "steps": [{"step": "page", "page": 1, "reply": "读不出"}, {"step": "page", "page": 2, "reply": "读不出"}, {"step": "page", "page": 3, "reply": "读不出"}, {"step": "page", "page": 4, "reply": "读不出"}, {"step": "upgraded", "cmd": "灵植园升级", "reply": "@好运气程序].×经验不足,升级需要1000(当前0)昨天17:31"}, {"step": "pill", "cmd": "炼丹#破界丹", "reply": "@好运气程序].×【聚灵草】不足,需要5000(当前0)昨天17:31"}], "why": "灵植园护理：page、page、page、page、upgraded、pill"}
+{"ts": "2026-11-29T15:06:05", "event": "task_fire", "task": "garden_care", "status": "sent", "why": "灵植园护理：page、page、page、page、upgraded、pill"}
+{"ts": "2026-11-29T15:06:15", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:06:28", "event": "mission", "level": "warn", "detail": "状态回复未识别：@ttt#...本地探索:3/3坐骑速度:400境内无时限百...15:01【枯木禅师】采集长生木纹×5(2/5)表:@"}
+{"ts": "2026-11-29T15:07:37", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\150737-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（6.2/12h）（已按游戏状态纠正本地记录）"}
+{"ts": "2026-11-29T15:07:37", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（6.2/12h）（已按游戏状态纠正本地记录）"}
+{"ts": "2026-11-29T15:07:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:08:06", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T15:08:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:08:35", "event": "mission", "level": "warn", "detail": "状态回复未识别：@ttt#...本地探索:3/3坐骑速度:400境内无时限百...15:01【枯木禅师】采集长生木纹×5(2/5)表:@"}
+{"ts": "2026-11-29T15:08:59", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\150859-after-hehuan_mozhu.png", "status": "skipped", "why": "召唤失败：@ttt#.×▲今日合欢魔主召唤次数已用尽(上限5次),请明日0点重置后再来!百"}
+{"ts": "2026-11-29T15:08:59", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "召唤失败：@ttt#.×▲今日合欢魔主召唤次数已用尽(上限5次),请明日0点重置后再来!百"}
+{"ts": "2026-11-29T15:09:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:09:28", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T15:09:44", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:11:18", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\151118-after-dungeon_close.png", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-11-29T15:11:18", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-11-29T15:11:49", "event": "daguai_pre", "step": "dual_end", "command": "结束双修", "ok": true, "raw": "@好运气双修结束(6小时17分钟)百...15:01经验亲密度+0%(无上限)/金币+0%;未满12小时无随"}
+{"ts": "2026-11-29T15:13:29", "event": "daguai_pre", "step": "enter", "command": "进入副本#1", "layer": 1, "ok": true, "note": "角色等级读不出，沿用上次第 1 层", "raw": "@好运气程序].×该副本对你来说太简单了,请挑战更高层数昨天17:31"}
+{"ts": "2026-11-29T15:13:53", "event": "daguai_summon", "ok": true, "summoned": false, "raw": "@好运气程序]...×请先发送【开始副本】或【进入副本#层数】昨天17:31"}
+{"ts": "2026-11-29T15:13:53", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\151353-after-daguai.png", "status": "skipped", "command": "打怪", "summoned": false, "skills": [], "why": "不在打怪副本（@好运气程序]...×请先发送【开始副本】或【进入副本#层数），本轮不计次数，下轮重试"}
+{"ts": "2026-11-29T15:13:53", "event": "task_fire", "task": "daguai", "status": "skipped", "why": "不在打怪副本（@好运气程序]...×请先发送【开始副本】或【进入副本#层数），本轮不计次数，下轮重试"}
+{"ts": "2026-11-29T15:14:22", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\151422-after-progress_probe.png", "status": "sent", "daguai": 0, "daguai_cap": 8, "hehuan": 0, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-11-29T15:14:22", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
+{"ts": "2026-11-29T15:16:07", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\151607-after-zhengba_a.png", "status": "skipped", "why": "争霸技能回复读不出，跳过本轮"}
+{"ts": "2026-11-29T15:16:07", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "争霸技能回复读不出，跳过本轮"}
+{"ts": "2026-11-29T15:17:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:17:42", "event": "mission", "level": "warn", "detail": "状态回复未识别：@ttt#..本地探索:3/3坐骑速度:400境内无时限百...15:01【枯木禅师】采集长生木纹×5(2/5)表:@邪"}
+{"ts": "2026-11-29T15:18:57", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 4, "parsed": {"status": "alive", "hp": 9147072, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@好运气【狐火燎原】造成131428点伤害!¥暴击!群...15:18@好运气×【狐影刺】造成128790点伤害!¥暴击!敌人:9147072/10000000昨天17:58你:87880/87880程序].你对boss累计伤害:530644(62.2%)昨天17:31"}
+{"ts": "2026-11-29T15:18:57", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\151857-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "hp": 9147072, "count": 4}
+{"ts": "2026-11-29T15:18:57", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-11-29T15:19:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:19:11", "event": "mission", "level": "warn", "detail": "状态回复未识别：@ttt#...本地探索:3/3坐骑速度:400境内无时限百...15:01【枯木禅师】采集长生木纹×5(2/5)表:@"}
+{"ts": "2026-11-29T15:19:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:19:57", "event": "mission", "level": "warn", "detail": "状态回复未识别：@ttt#...本地探索:3/3坐骑速度:400境内无时限百...15:01【枯木禅师】采集长生木纹×5(2/5)表:@"}
+{"ts": "2026-11-29T15:20:23", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\152023-after-dungeon_loop.png", "status": "sent", "phase": "dual", "steps": [{"command": "双修", "ok": true, "verified": "ocr"}], "why": "状态显示当前未在副本挂机，开始双修"}
+{"ts": "2026-11-29T15:20:23", "event": "task_fire", "task": "dungeon_loop", "status": "sent", "why": "状态显示当前未在副本挂机，开始双修"}
+{"ts": "2026-11-29T15:20:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:20:43", "event": "mission", "level": "warn", "detail": "状态回复未识别：@ttt#..本地探索:3/3坐骑速度:400境内无时限百...15:01【枯木禅师】采集长生木纹×5(2/5)表:@邪"}
+{"ts": "2026-11-29T15:21:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:21:22", "event": "mission", "level": "warn", "detail": "状态回复未识别：@ttt#..【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百"}
+{"ts": "2026-11-29T15:22:51", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\152250-after-zhengba_a.png", "status": "skipped", "why": "争霸技能回复读不出，跳过本轮"}
+{"ts": "2026-11-29T15:22:51", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "争霸技能回复读不出，跳过本轮"}
+{"ts": "2026-11-29T15:23:04", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:23:19", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T15:23:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:23:40", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...本地探索:3/3坐骑速度:400境内无时限百...15:01【枯木禅师】采集长生木纹×5(2/5)表:@邪"}
+{"ts": "2026-11-29T15:24:06", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\152405-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（0.1/12h）"}
+{"ts": "2026-11-29T15:24:06", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（0.1/12h）"}
+{"ts": "2026-11-29T15:24:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:24:29", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...本地探索:3/3坐骑速度:400境内无时限百...15:01【枯木禅师】采集长生木纹×5(2/5)表:@邪"}
+{"ts": "2026-11-29T15:26:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:26:22", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...本地探索:3/3坐骑速度:400境内无时限百...15:01【枯木禅师】采集长生木纹×5(2/5)表:@邪"}
+{"ts": "2026-11-29T15:27:41", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 8, "parsed": {"status": "alive", "hp": 8615498, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@好运气@丙戌...×【狐影刺】造成128790点伤害!¥暴击!群...15:27敌人:8615498/10000000@丙戌黄钟×材料不足:息壤碎片×20(现3)→佛界、妖界大地灵髓×20(现1)→佛界、妖界昨天17:58→镇魂殿/扫荡大地母魂×4(现0)程序].基础/稀有:进入秘境#界名镇魂:传送阵挑战或扫荡昨天17:31"}
+{"ts": "2026-11-29T15:27:42", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\152741-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "hp": 8615498, "count": 8}
+{"ts": "2026-11-29T15:27:42", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-11-29T15:27:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:27:59", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...本地探索:3/3坐骑速度:400境内无时限百...15:01【枯木禅师】采集长生木纹×5(2/5)表:@邪"}
+{"ts": "2026-11-29T15:29:41", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:29:49", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...本地探索:3/3坐骑速度:400境内无时限百...15:01【枯木禅师】采集长生木纹×5(2/5)表:@邪"}
+{"ts": "2026-11-29T15:30:59", "event": "zhengba", "action": "halt", "why": "未应援", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}]}
+{"ts": "2026-11-29T15:31:00", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\153059-after-zhengba_a.png", "status": "halted", "why": "回复显示未应援，今日争霸停止（等明日应援）", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}]}
+{"ts": "2026-11-29T15:31:00", "event": "task_fire", "task": "zhengba_a", "status": "halted", "why": "回复显示未应援，今日争霸停止（等明日应援）"}
+{"ts": "2026-11-29T15:31:06", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:31:17", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...本地探索:3/3坐骑速度:400境内无时限百...15:01【枯木禅师】采集长生木纹×5(2/5)表:@邪"}
+{"ts": "2026-11-29T15:31:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:31:53", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百"}
+{"ts": "2026-11-29T15:32:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:32:29", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百"}
+{"ts": "2026-11-29T15:33:01", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:33:09", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...完成后【提交任务】,或【放弃任务】百...15:01表:@邪【提交任务】【放弃任务】【前往#编号】【探索地"}
+{"ts": "2026-11-29T15:33:41", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:33:45", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百"}
+{"ts": "2026-11-29T15:34:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:34:22", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百"}
+{"ts": "2026-11-29T15:34:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:34:58", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百"}
+{"ts": "2026-11-29T15:35:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:35:34", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百"}
+{"ts": "2026-11-29T15:36:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:36:09", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百"}
+{"ts": "2026-11-29T15:36:40", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:36:43", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百"}
+{"ts": "2026-11-29T15:37:14", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:37:18", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百"}
+{"ts": "2026-11-29T15:37:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:37:53", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百"}
+{"ts": "2026-11-29T15:38:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:38:29", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...完成后【提交任务】,或【放弃任务】百...15:01表:@邪【提交任务】【放弃任务】【前往#编号】【探索地"}
+{"ts": "2026-11-29T15:39:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:39:04", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百"}
+{"ts": "2026-11-29T15:39:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:39:38", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百"}
+{"ts": "2026-11-29T15:40:09", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:40:13", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百"}
+{"ts": "2026-11-29T15:40:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:40:55", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...本地探索:3/3坐骑速度:400境内无时限百...15:01【枯木禅师】采集长生木纹×5(2/5)表:@邪"}
+{"ts": "2026-11-29T15:41:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:41:38", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...本地探索:3/3坐骑速度:400境内无时限百...15:01【枯木禅师】采集长生木纹×5(2/5)表:@邪"}
+{"ts": "2026-11-29T15:42:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:42:14", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百"}
+{"ts": "2026-11-29T15:42:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:43:05", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T15:43:17", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:43:33", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T15:43:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:43:57", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...任务:完成地点探索×5(可接)完成奖励:百...15:01金币×1,200,000表:@邪阴阳阵砂×30【"}
+{"ts": "2026-11-29T15:44:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:44:48", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T15:45:02", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:45:10", "event": "mission", "level": "warn", "detail": "界域校正 → 巫界（状态回复显示实际界域）"}
+{"ts": "2026-11-29T15:45:22", "event": "mission", "level": "info", "detail": "已发送：今日秘境巫界"}
+{"ts": "2026-11-29T15:45:35", "event": "mission", "level": "info", "detail": "巫界 探索分布：{9: 3, 11: 3, 12: 3, 13: 3, 14: 3, 15: 3, 16: 3, 17: 3, 18: 3, 19: 3, 20: 3}（已探索 0/11 点（共 33/44 次，还差 11 点））"}
+{"ts": "2026-11-29T15:45:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:45:59", "event": "mission", "level": "warn", "detail": "状态回复未识别：@.9.本地探索:3/3坐骑速度:400境内无时限百...15:01【枯木禅师】采集长生木纹×5(2/5)表:@邪.提示"}
+{"ts": "2026-11-29T15:46:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:46:35", "event": "mission", "level": "warn", "detail": "状态回复未识别：@.9.【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百..."}
+{"ts": "2026-11-29T15:47:06", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:47:10", "event": "mission", "level": "warn", "detail": "状态回复未识别：@.9.【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百..."}
+{"ts": "2026-11-29T15:47:43", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:48:00", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T15:48:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:48:20", "event": "mission", "level": "warn", "detail": "状态回复未识别：@。9...提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3完成后【提交任务】,或【放弃任务】【提交任"}
+{"ts": "2026-11-29T15:48:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:48:58", "event": "mission", "level": "warn", "detail": "状态回复未识别：@。9...【提交任务】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境】"}
+{"ts": "2026-11-29T15:49:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:49:35", "event": "mission", "level": "warn", "detail": "状态回复未识别：@。9.本地探索:3/3坐骑速度:400群...15:49境内无时限表:@龙.【枯木禅师】采集长生木纹×5(2/5)提示"}
+{"ts": "2026-11-29T15:50:07", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:50:24", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T15:50:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:50:55", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T15:51:07", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:51:16", "event": "mission", "level": "warn", "detail": "状态回复未识别：地点:【志小早】(u)黑水潭面如墨,投石没有回音。备用...15:51"}
+{"ts": "2026-11-29T15:51:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:52:03", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T15:52:17", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:52:28", "event": "mission", "level": "warn", "detail": "状态回复未识别：【提交任务】【放弃任务】【前往#编号】【探索地点】备用..15:52"}
+{"ts": "2026-11-29T15:53:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:53:19", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T15:53:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:53:45", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T15:53:55", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:53:59", "event": "mission", "level": "warn", "detail": "状态回复未识别：界域:巫界·蛮荒巫域·上古祭天备用...15:53"}
+{"ts": "2026-11-29T15:54:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:54:47", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T15:54:59", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:55:14", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T15:55:24", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:55:41", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T15:55:52", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:56:10", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T15:56:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:56:39", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T15:56:39", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T15:56:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:57:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:57:39", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T15:57:51", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T15:58:09", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:58:26", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T15:58:36", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T15:58:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:58:59", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T15:59:12", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T15:59:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T15:59:48", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T15:59:59", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#1"}
+{"ts": "2026-11-29T16:00:23", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:00:41", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:00:53", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T16:01:07", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:01:27", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:01:27", "event": "mission", "level": "warn", "detail": "自愈第 1 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T16:01:59", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:02:17", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T16:02:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:02:47", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T16:02:59", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:03:07", "event": "mission", "level": "warn", "detail": "状态回复未识别：地点:【志小早】(u)黑水潭面如墨,投石没有回音。备用...16:02"}
+{"ts": "2026-11-29T16:03:39", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:03:59", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T16:04:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:04:15", "event": "mission", "level": "warn", "detail": "状态回复未识别：界域:巫界·蛮荒巫域·上古祭天备用...16:04"}
+{"ts": "2026-11-29T16:04:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:05:05", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T16:05:17", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:05:34", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T16:05:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:06:01", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T16:06:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:06:29", "event": "mission", "level": "warn", "detail": "状态回复未识别：探索地点备用...16:06"}
+{"ts": "2026-11-29T16:07:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:07:21", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T16:07:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:07:48", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T16:08:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:08:19", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T16:08:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:08:45", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T16:08:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:09:17", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T16:09:17", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T16:09:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:09:43", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:09:58", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:10:10", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T16:10:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:10:45", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:10:55", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T16:11:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:11:18", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:11:28", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T16:11:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:12:16", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:12:29", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#3"}
+{"ts": "2026-11-29T16:12:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:13:14", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:13:25", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T16:13:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:14:06", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:14:06", "event": "mission", "level": "warn", "detail": "自愈第 2 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T16:14:39", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:14:54", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T16:15:06", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:15:22", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T16:15:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:15:53", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T16:16:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:16:22", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T16:16:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:16:50", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T16:16:50", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T16:17:04", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:17:23", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:17:45", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:18:01", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T16:18:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:18:33", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:18:45", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T16:19:04", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:19:08", "event": "mission", "level": "win", "detail": "自愈成功：「接受任务」后状态已恢复，回到正常流程"}
+{"ts": "2026-11-29T16:19:20", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-11-29T16:19:40", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：空），忽略常驻「任务已完成」行"}
+{"ts": "2026-11-29T16:19:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:20:03", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...本地探索:3/3坐骑速度:400境内无时限百...16:11【枯木禅师】采集长生木纹×5(2/5):@提示"}
+{"ts": "2026-11-29T16:20:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:20:37", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百"}
+{"ts": "2026-11-29T16:21:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:25:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:25:30", "event": "mission", "level": "warn", "detail": "状态回复未识别：@8...提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3完成后【提交任务】,或【放弃任务】【提交任务"}
+{"ts": "2026-11-29T16:26:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:26:07", "event": "mission", "level": "warn", "detail": "状态回复未识别：@8...完成后【提交任务】,或【放弃任务】【提交任务】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境】昨"}
+{"ts": "2026-11-29T16:26:38", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:26:42", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百"}
+{"ts": "2026-11-29T16:27:14", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:27:18", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...完成后【提交任务】,或【放弃任务】【提交任务】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境"}
+{"ts": "2026-11-29T16:27:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:27:54", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...完成后【提交任务】,或【放弃任务】【提交任务】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境"}
+{"ts": "2026-11-29T16:28:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:28:30", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...完成后【提交任务】,或【放弃任务】【提交任务】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境"}
+{"ts": "2026-11-29T16:29:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:29:09", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-11-29T16:29:09", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3完成后【提交任务】,或【放弃任务】【提交"}
+{"ts": "2026-11-29T16:29:41", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:29:45", "event": "mission", "level": "warn", "detail": "状态回复未识别：@hyg...本地探索:3/3坐骑速度:400百...16:29境内无时限表:@康.【枯木禅师】采集长生木纹×5(2/5"}
+{"ts": "2026-11-29T16:30:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:30:26", "event": "mission", "level": "warn", "detail": "状态回复未识别：环系地点备用..16:30"}
+{"ts": "2026-11-29T16:30:59", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:31:14", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T16:31:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:31:44", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T16:31:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:32:15", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T16:32:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:32:42", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T16:32:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:33:08", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T16:33:08", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T16:33:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:33:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:33:52", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:34:02", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T16:34:23", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:34:41", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:34:54", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T16:35:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:35:27", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:35:38", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T16:36:06", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:36:27", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:36:43", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#6"}
+{"ts": "2026-11-29T16:37:16", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:37:31", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:37:43", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T16:37:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:38:16", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:38:16", "event": "mission", "level": "warn", "detail": "自愈第 3 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T16:38:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:39:02", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T16:39:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:39:33", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T16:39:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:40:00", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T16:40:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:40:17", "event": "mission", "level": "warn", "detail": "状态回复未识别：界域:巫界·蛮荒巫域·上古祭天备用...16:40"}
+{"ts": "2026-11-29T16:40:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:41:08", "event": "mission", "level": "warn", "detail": "消息区只读到 @龙霸天 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T16:41:08", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T16:41:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:41:40", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T16:41:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:42:08", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T16:42:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:42:40", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T16:42:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:43:11", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T16:43:11", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T16:43:24", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:43:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:44:13", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:44:24", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T16:44:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:45:04", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:45:16", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T16:45:35", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:45:53", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:46:04", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T16:46:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:46:52", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:47:05", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#1"}
+{"ts": "2026-11-29T16:47:36", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:47:54", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:48:06", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T16:48:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:48:36", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:48:36", "event": "mission", "level": "warn", "detail": "自愈第 4 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T16:49:10", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:49:26", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T16:49:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:49:56", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T16:50:09", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:50:26", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T16:50:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:50:40", "event": "mission", "level": "warn", "detail": "状态回复未识别：界域:巫界·蛮荒巫域·上古祭天备用...16:50"}
+{"ts": "2026-11-29T16:51:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:51:29", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T16:51:40", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:51:55", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T16:52:08", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:52:23", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T16:52:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:52:53", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T16:53:08", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:53:24", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T16:53:24", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T16:53:35", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:54:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:54:30", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:54:43", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T16:55:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:55:38", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:55:51", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T16:56:10", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:56:26", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:56:37", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T16:57:04", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:57:21", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:57:34", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#3"}
+{"ts": "2026-11-29T16:58:01", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:58:12", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:58:24", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T16:58:38", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:58:49", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T16:58:49", "event": "mission", "level": "warn", "detail": "自愈第 5 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T16:59:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T16:59:23", "event": "mission", "level": "warn", "detail": "状态回复未识别：@aaa...【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百"}
+{"ts": "2026-11-29T16:59:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:00:02", "event": "mission", "level": "warn", "detail": "状态回复未识别：@aaa...【枯木禅师】采集长生木纹×5(2/5)提示:前往【天雷古道】(18),抵达后【搜索资源】必得长生木纹×3百"}
+{"ts": "2026-11-29T17:00:35", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:00:54", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T17:01:07", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:01:11", "event": "mission", "level": "warn", "detail": "状态回复未识别：界域:巫界·蛮荒巫域·上古祭天备用..17:01"}
+{"ts": "2026-11-29T17:01:44", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:02:03", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T17:02:16", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:02:36", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T17:02:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:03:04", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T17:03:16", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:03:25", "event": "mission", "level": "warn", "detail": "状态回复未识别：【提交任务】【放弃任务】【前往#编号】【探索地点】备用..17:03"}
+{"ts": "2026-11-29T17:04:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:04:20", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T17:04:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:04:52", "event": "mission", "level": "warn", "detail": "消息区只读到 @丙戌黄钟 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T17:04:52", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T17:05:04", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:05:22", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T17:05:36", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:05:54", "event": "mission", "level": "warn", "detail": "消息区只读到 @好运气 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T17:05:54", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T17:06:04", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:06:11", "event": "mission", "level": "warn", "detail": "状态回复未识别：备用...17:06界域:巫界·蛮荒巫域·上古祭天"}
+{"ts": "2026-11-29T17:06:44", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:06:48", "event": "mission", "level": "warn", "detail": "状态回复未识别：界域:巫界·蛮荒巫域·上古祭天备用...17:06"}
+{"ts": "2026-11-29T17:07:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:07:37", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T17:07:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:08:07", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T17:08:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:08:38", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T17:08:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:09:07", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T17:09:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:09:36", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T17:09:36", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T17:09:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:10:16", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:10:32", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:10:43", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T17:11:02", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:11:18", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:11:29", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T17:11:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:12:05", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:12:17", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T17:12:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:13:05", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:13:18", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#6"}
+{"ts": "2026-11-29T17:13:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:14:03", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:14:14", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T17:14:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:14:33", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:14:33", "event": "mission", "level": "warn", "detail": "自愈第 6 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T17:15:04", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:21:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:21:50", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T17:22:01", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:22:05", "event": "mission", "level": "warn", "detail": "状态回复未识别：界域:巫界·蛮荒巫域·上古祭天备用...17:22"}
+{"ts": "2026-11-29T17:22:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:22:53", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T17:23:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:23:25", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T17:23:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:23:52", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T17:24:04", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:24:20", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T17:24:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:24:51", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T17:24:51", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T17:25:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:25:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:25:51", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:26:04", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T17:26:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:26:40", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:26:50", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T17:27:07", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:27:17", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:27:29", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T17:27:55", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:28:14", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:28:25", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#1"}
+{"ts": "2026-11-29T17:28:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:29:06", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:29:18", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T17:29:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:29:49", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:29:49", "event": "mission", "level": "warn", "detail": "自愈第 7 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T17:30:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:30:25", "event": "mission", "level": "warn", "detail": "状态回复未识别：@a--..本地探索:3/3坐骑速度:400群...17:30境内无时限"}
+{"ts": "2026-11-29T17:30:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:31:12", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T17:31:24", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:31:38", "event": "mission", "level": "warn", "detail": "状态回复未识别：【提交任务】【放弃任务】【前往#编号】【探索地点】备用..17:31"}
+{"ts": "2026-11-29T17:32:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:32:29", "event": "mission", "level": "info", "detail": "地点5 探索 3/3 已满，按路线前往#09"}
+{"ts": "2026-11-29T17:32:45", "event": "mission", "level": "info", "detail": "已发送：前往#09"}
+{"ts": "2026-11-29T17:37:42", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:38:00", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T17:38:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:38:46", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T17:38:59", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:39:17", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T17:39:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:39:44", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T17:39:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:40:15", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T17:40:15", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T17:40:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:40:45", "event": "mission", "level": "warn", "detail": "消息区只读到 @丙戌黄钟 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T17:40:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:41:15", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:41:28", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T17:41:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:42:18", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:42:30", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T17:42:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:43:07", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:43:19", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T17:43:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:44:03", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:44:13", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#3"}
+{"ts": "2026-11-29T17:44:39", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:44:55", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:45:07", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T17:45:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:45:39", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:45:39", "event": "mission", "level": "warn", "detail": "自愈第 8 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T17:46:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:46:27", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T17:46:40", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:46:55", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T17:47:06", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:47:22", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T17:47:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:47:51", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T17:48:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:48:07", "event": "mission", "level": "warn", "detail": "状态回复未识别：界域:巫界·蛮荒巫域·上古祭天备用...17:48"}
+{"ts": "2026-11-29T17:48:42", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:49:02", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T17:49:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:49:33", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T17:49:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:50:06", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T17:50:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:50:35", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T17:50:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:51:06", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T17:51:06", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T17:51:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:51:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:52:01", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:52:12", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T17:52:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:52:48", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:53:01", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T17:53:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:53:39", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:53:52", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T17:54:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:54:36", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:54:48", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#6"}
+{"ts": "2026-11-29T17:55:15", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:55:34", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:55:46", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T17:56:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:56:17", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T17:56:17", "event": "mission", "level": "warn", "detail": "自愈第 9 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T17:56:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:57:08", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T17:57:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:57:23", "event": "mission", "level": "warn", "detail": "状态回复未识别：地点:【母务】(u)毒雾沼能见度不过三步。备用..17:57"}
+{"ts": "2026-11-29T17:57:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:58:06", "event": "mission", "level": "warn", "detail": "状态回复未识别：【提交任务】【放弃任务】【前往#编号】【探索地点】备用..17:58"}
+{"ts": "2026-11-29T17:58:36", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:58:53", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T17:59:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:59:21", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T17:59:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T17:59:48", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T17:59:59", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:00:17", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T18:00:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:00:52", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T18:00:52", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T18:01:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:01:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:01:37", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:01:48", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T18:02:06", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:02:20", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:02:33", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T18:02:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:03:10", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:03:21", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T18:03:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:04:06", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:04:18", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#1"}
+{"ts": "2026-11-29T18:04:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:05:05", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:05:18", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T18:05:39", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:05:57", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:05:57", "event": "mission", "level": "warn", "detail": "自愈第 10 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T18:06:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:06:45", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T18:06:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:07:17", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T18:07:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:07:49", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T18:08:01", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:08:21", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T18:08:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:08:50", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T18:08:50", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T18:09:02", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:09:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:09:37", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:09:49", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T18:10:07", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:10:26", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:10:39", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T18:10:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:11:02", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:11:15", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T18:11:41", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:11:58", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:12:08", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#3"}
+{"ts": "2026-11-29T18:12:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:12:51", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:13:03", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T18:13:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:13:37", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:13:37", "event": "mission", "level": "warn", "detail": "自愈第 11 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T18:14:10", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:14:14", "event": "mission", "level": "warn", "detail": "状态回复未识别：界域:巫界·蛮荒巫域·上古祭天备用...18:14"}
+{"ts": "2026-11-29T18:14:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:15:02", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T18:15:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:15:28", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T18:15:39", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:15:55", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T18:16:07", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:16:22", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T18:16:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:16:50", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T18:16:50", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T18:17:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:17:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:17:45", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:17:56", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T18:18:14", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:18:31", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:18:44", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T18:19:04", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:19:19", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:19:30", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T18:20:02", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:20:18", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:20:29", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#6"}
+{"ts": "2026-11-29T18:21:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:21:07", "event": "mission", "level": "win", "detail": "自愈成功：「挑战镇魂」后状态已恢复，回到正常流程"}
+{"ts": "2026-11-29T18:26:36", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:26:55", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T18:27:10", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:27:31", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T18:27:44", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:28:01", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T18:28:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:28:32", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T18:28:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:29:04", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T18:29:04", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T18:29:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:29:52", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:30:10", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:30:24", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T18:30:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:31:06", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:31:20", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T18:31:39", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:31:56", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:32:09", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T18:32:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:32:58", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:33:11", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#1"}
+{"ts": "2026-11-29T18:33:42", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:34:01", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:34:14", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T18:34:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:34:51", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:34:51", "event": "mission", "level": "warn", "detail": "自愈第 12 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T18:35:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:40:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:41:13", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T18:41:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:41:43", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T18:41:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:42:13", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T18:42:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:42:43", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T18:42:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:43:16", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T18:43:16", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T18:43:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:43:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:44:04", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:44:18", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T18:44:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:45:05", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:45:17", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T18:45:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:45:52", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:46:03", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T18:46:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:46:46", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:46:57", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#3"}
+{"ts": "2026-11-29T18:47:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:47:44", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:47:55", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T18:48:24", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:48:42", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:48:42", "event": "mission", "level": "warn", "detail": "自愈第 13 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T18:49:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:49:30", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T18:49:40", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:49:57", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T18:50:08", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:50:27", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T18:50:40", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:50:59", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T18:51:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:51:28", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T18:51:28", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T18:51:41", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:51:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:52:15", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:52:26", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T18:52:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:53:10", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T18:53:22", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T18:53:41", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:53:46", "event": "mission", "level": "win", "detail": "自愈成功：「接受任务」后状态已恢复，回到正常流程"}
+{"ts": "2026-11-29T18:58:59", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:59:15", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T18:59:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T18:59:42", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T18:59:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:00:10", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T19:00:23", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:00:41", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T19:00:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:01:06", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T19:01:06", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T19:01:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:01:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:02:05", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:02:17", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T19:02:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:02:52", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:03:07", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T19:03:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:03:46", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:03:58", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T19:04:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:04:51", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:05:05", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#6"}
+{"ts": "2026-11-29T19:05:38", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:06:00", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:06:14", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T19:06:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:06:45", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:06:45", "event": "mission", "level": "warn", "detail": "自愈第 14 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T19:07:17", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:07:49", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-11-29T19:08:17", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-11-29T19:08:47", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-11-29T19:09:13", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-11-29T19:09:43", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-11-29T19:10:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:10:29", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T19:10:44", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:11:02", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T19:11:15", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:11:30", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T19:11:41", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:11:56", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T19:12:09", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:12:13", "event": "mission", "level": "warn", "detail": "界域校正 → 道界（状态回复显示实际界域）"}
+{"ts": "2026-11-29T19:12:25", "event": "mission", "level": "info", "detail": "已发送：今日秘境道界"}
+{"ts": "2026-11-29T19:12:35", "event": "mission", "level": "info", "detail": "道界 探索分布：{1: 0}（已探索 0/1 点（共 0/3 次，还差 1 点））"}
+{"ts": "2026-11-29T19:12:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:12:58", "event": "mission", "level": "warn", "detail": "状态回复未识别：乔域:坐乔·虫而坐吨上白宗天地点:【毒雾沼】(09)★★☆☆☆备用..19:12"}
+{"ts": "2026-11-29T19:13:35", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:13:50", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T19:14:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:14:22", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T19:14:36", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:14:52", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T19:15:06", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:15:23", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T19:15:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:15:56", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T19:15:56", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T19:16:09", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:16:39", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:16:55", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:17:05", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T19:17:35", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:17:39", "event": "mission", "level": "win", "detail": "自愈成功：「探索地点」后状态已恢复，回到正常流程"}
+{"ts": "2026-11-29T19:17:55", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-11-29T19:18:24", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-11-29T19:18:57", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-11-29T19:19:23", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-11-29T19:19:51", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-11-29T19:20:20", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-11-29T19:20:51", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-11-29T19:21:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:21:39", "event": "mission", "level": "warn", "detail": "消息区只读到 @好运气 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T19:21:39", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T19:21:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:22:14", "event": "mission", "level": "warn", "detail": "消息区只读到 @波妞 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T19:22:14", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T19:22:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:22:43", "event": "mission", "level": "warn", "detail": "消息区只读到 @好运气 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T19:22:43", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T19:22:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:23:16", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T19:23:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:23:45", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T19:23:45", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T19:23:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:24:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:24:44", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:24:55", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T19:25:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:25:43", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:25:54", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T19:26:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:26:41", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:26:55", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T19:27:11", "event": "mission", "level": "warn", "detail": "消息区只读到 @波妞 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T19:27:23", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:27:40", "event": "mission", "level": "warn", "detail": "消息区只读到 @好运气 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T19:27:40", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:27:51", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#1"}
+{"ts": "2026-11-29T19:28:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:28:40", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:28:52", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T19:29:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:29:38", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:29:38", "event": "mission", "level": "warn", "detail": "自愈第 15 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T19:30:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:30:33", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T19:30:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:31:07", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T19:31:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:31:39", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T19:31:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:32:08", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T19:32:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:32:37", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T19:32:37", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T19:32:52", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:33:24", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:33:41", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:33:55", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T19:34:11", "event": "mission", "level": "warn", "detail": "消息区只读到 @波妞 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T19:34:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:34:47", "event": "mission", "level": "warn", "detail": "消息区只读到 @好运气 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T19:34:47", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:34:58", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T19:35:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:35:46", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:35:57", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T19:36:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:36:46", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:36:59", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#3"}
+{"ts": "2026-11-29T19:37:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:37:45", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:37:59", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T19:38:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:38:44", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:38:44", "event": "mission", "level": "warn", "detail": "自愈第 16 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T19:39:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:39:39", "event": "mission", "level": "warn", "detail": "消息区只读到 @龙霸... 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T19:39:39", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T19:39:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:40:09", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T19:40:23", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:40:39", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T19:40:52", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:41:13", "event": "mission", "level": "warn", "detail": "消息区只读到 @好运气 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T19:41:13", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T19:41:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:41:47", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T19:41:47", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T19:42:02", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:42:25", "event": "mission", "level": "warn", "detail": "消息区只读到 @龙霸... 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T19:42:41", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:42:56", "event": "mission", "level": "warn", "detail": "消息区只读到 @龙霸天 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T19:42:56", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:43:06", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T19:43:23", "event": "mission", "level": "warn", "detail": "消息区只读到 @龙霸... 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T19:43:38", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:43:53", "event": "mission", "level": "warn", "detail": "消息区只读到 @好运气 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T19:43:53", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:44:04", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T19:44:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:44:50", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:45:05", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T19:45:36", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:45:54", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:46:05", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#6"}
+{"ts": "2026-11-29T19:46:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:46:51", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:47:02", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T19:47:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:47:45", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:47:45", "event": "mission", "level": "warn", "detail": "自愈第 17 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T19:48:16", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:48:35", "event": "mission", "level": "warn", "detail": "消息区只读到 @龙霸天 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T19:48:35", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T19:48:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:49:03", "event": "mission", "level": "warn", "detail": "消息区只读到 @好运气 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T19:49:03", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T19:49:15", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:49:36", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T19:49:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:50:06", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T19:50:17", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:50:39", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T19:50:39", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T19:50:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:51:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:51:44", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:51:55", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T19:52:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:52:41", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:52:54", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T19:53:24", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:53:45", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:53:59", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T19:54:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:54:42", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:54:57", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#1"}
+{"ts": "2026-11-29T19:55:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:55:40", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:55:54", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T19:56:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:56:41", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T19:56:41", "event": "mission", "level": "warn", "detail": "自愈第 18 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T19:57:14", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:57:34", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T19:57:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:58:01", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T19:58:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:58:30", "event": "mission", "level": "warn", "detail": "消息区只读到 @龙霸.. 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T19:58:30", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T19:58:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:59:05", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T19:59:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T19:59:39", "event": "mission", "level": "warn", "detail": "消息区只读到 @好运气 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T19:59:39", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T19:59:39", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T19:59:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:00:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:00:45", "event": "mission", "level": "warn", "detail": "消息区只读到 @龙霸.. 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T20:00:45", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:00:59", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T20:01:15", "event": "mission", "level": "warn", "detail": "消息区只读到 @好运气 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T20:01:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:01:47", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:02:01", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T20:02:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:02:51", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:03:05", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T20:03:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:03:51", "event": "mission", "level": "warn", "detail": "消息区只读到 @龙霸.. 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T20:03:51", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:04:04", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#3"}
+{"ts": "2026-11-29T20:04:19", "event": "mission", "level": "warn", "detail": "消息区只读到 @好运气 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T20:04:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:04:48", "event": "mission", "level": "warn", "detail": "消息区只读到 @龙霸.. 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T20:04:48", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:04:59", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T20:05:19", "event": "mission", "level": "warn", "detail": "消息区只读到 @好运气 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T20:05:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:05:47", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:05:47", "event": "mission", "level": "warn", "detail": "自愈第 19 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T20:06:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:06:41", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T20:06:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:07:18", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T20:07:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:07:53", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T20:08:07", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:08:25", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T20:08:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:08:55", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T20:08:55", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T20:09:09", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:09:40", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:09:58", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:10:12", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T20:10:44", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:11:02", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:11:15", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T20:11:41", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:11:59", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:12:13", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T20:12:42", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:13:00", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:13:15", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#6"}
+{"ts": "2026-11-29T20:13:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:14:03", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:14:18", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T20:14:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:15:02", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:15:02", "event": "mission", "level": "warn", "detail": "自愈第 20 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T20:15:36", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:15:55", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T20:16:09", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:16:28", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T20:16:42", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:17:02", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T20:17:17", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:17:36", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T20:17:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:18:08", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T20:18:08", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T20:18:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:18:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:19:14", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:19:28", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T20:19:59", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:20:16", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:20:27", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T20:20:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:21:15", "event": "mission", "level": "warn", "detail": "消息区只读到 @龙霸天 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T20:21:15", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:21:30", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T20:22:01", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:22:18", "event": "mission", "level": "warn", "detail": "消息区只读到 @好运气 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T20:22:18", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:22:32", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#1"}
+{"ts": "2026-11-29T20:23:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:23:19", "event": "mission", "level": "warn", "detail": "消息区只读到 @龙霸天 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T20:23:19", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:23:31", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T20:23:49", "event": "mission", "level": "warn", "detail": "消息区只读到 @好运气 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T20:24:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:24:15", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:24:15", "event": "mission", "level": "warn", "detail": "自愈第 21 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T20:24:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:25:05", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T20:25:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:25:35", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T20:25:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:26:10", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T20:26:24", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:26:43", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T20:26:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:27:13", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T20:27:13", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T20:27:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:27:59", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:28:17", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:28:31", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T20:28:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:29:17", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:29:31", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T20:30:02", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:30:17", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:30:29", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T20:30:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:31:15", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:31:26", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#3"}
+{"ts": "2026-11-29T20:31:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:32:16", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:32:29", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T20:32:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:33:15", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:33:15", "event": "mission", "level": "warn", "detail": "自愈第 22 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T20:33:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:34:05", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T20:34:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:34:37", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T20:34:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:35:07", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T20:35:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:35:37", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T20:35:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:36:11", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T20:36:11", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T20:36:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:37:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:37:19", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:37:33", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T20:38:01", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:38:18", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:38:31", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T20:39:02", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:39:21", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:39:35", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T20:40:06", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:40:23", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:40:36", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#6"}
+{"ts": "2026-11-29T20:41:08", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:41:24", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:41:35", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T20:42:04", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:42:20", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:42:20", "event": "mission", "level": "warn", "detail": "自愈第 23 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T20:42:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:43:10", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T20:43:24", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:43:42", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T20:43:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:44:12", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T20:44:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:44:45", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T20:45:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:45:16", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T20:45:16", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T20:45:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:46:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:46:21", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:46:34", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T20:47:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:47:19", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:47:32", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T20:48:01", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:48:20", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:48:34", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T20:49:04", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:49:21", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:49:34", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#1"}
+{"ts": "2026-11-29T20:50:04", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:50:21", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:50:34", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T20:51:04", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:51:21", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:51:21", "event": "mission", "level": "warn", "detail": "自愈第 24 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T20:51:52", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:52:08", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T20:52:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:52:39", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T20:52:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:53:06", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T20:53:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:53:39", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T20:53:52", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:54:11", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T20:54:11", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T20:54:24", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:54:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:55:17", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:55:31", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T20:55:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:56:14", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:56:28", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T20:56:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:57:17", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:57:30", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T20:57:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:58:20", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:58:34", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#3"}
+{"ts": "2026-11-29T20:59:01", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T20:59:18", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T20:59:29", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T20:59:55", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:00:12", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:00:12", "event": "mission", "level": "warn", "detail": "自愈第 25 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T21:00:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:01:04", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T21:01:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:01:39", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T21:01:52", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:02:08", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T21:02:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:02:38", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T21:02:52", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:03:07", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T21:03:07", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T21:03:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:03:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:04:05", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:04:19", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T21:04:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:05:06", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:05:17", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T21:05:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:06:05", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:06:16", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T21:06:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:07:02", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:07:13", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#6"}
+{"ts": "2026-11-29T21:07:44", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:08:00", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:08:13", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T21:08:40", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:08:56", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:08:56", "event": "mission", "level": "warn", "detail": "自愈第 26 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T21:09:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:09:45", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T21:09:59", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:10:17", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T21:10:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:10:49", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T21:11:02", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:11:19", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T21:11:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:11:53", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T21:11:53", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T21:12:06", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:12:23", "event": "mission", "level": "warn", "detail": "消息区只读到 @吴西迪西·Zero 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T21:12:35", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:12:53", "event": "mission", "level": "warn", "detail": "消息区只读到 @好运气 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-11-29T21:12:53", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:13:07", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T21:13:35", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:13:52", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:14:05", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T21:14:35", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:14:54", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:15:08", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T21:15:36", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:15:54", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:16:05", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#1"}
+{"ts": "2026-11-29T21:16:36", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:16:53", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:17:06", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T21:17:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:17:52", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:17:52", "event": "mission", "level": "warn", "detail": "自愈第 27 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T21:18:23", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:18:39", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T21:18:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:19:08", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T21:19:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:19:40", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T21:19:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:20:13", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T21:20:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:20:44", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T21:20:44", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T21:20:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:21:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:21:47", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:21:58", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T21:22:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:22:48", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:23:02", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T21:23:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:23:50", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:24:01", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T21:24:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:24:52", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:25:06", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#3"}
+{"ts": "2026-11-29T21:25:35", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:25:54", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:26:07", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T21:26:39", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:26:57", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:26:57", "event": "mission", "level": "warn", "detail": "自愈第 28 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T21:27:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:27:48", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T21:28:02", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:28:20", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T21:28:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:28:50", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T21:29:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:29:22", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T21:29:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:29:51", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T21:29:51", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T21:30:02", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:30:36", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:30:53", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:31:06", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T21:31:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:31:36", "event": "mission", "level": "win", "detail": "自愈成功：「探索地点」后状态已恢复，回到正常流程"}
+{"ts": "2026-11-29T21:33:22", "event": "ui", "action": "mission_cfg", "detail": "修改回复识别称呼：{\"mentions\": [\"@好运气\"], \"source\": \"ui\", \"defaults\": [\"@sky\"], \"from\": [\"黑神话\"]}"}
+{"ts": "2026-11-29T21:33:31", "event": "ui", "action": "mission", "detail": "秘境任务已在运行"}
+{"ts": "2026-11-29T21:33:37", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-11-29T21:33:37", "event": "ui", "action": "mission", "detail": "秘境任务已在运行，自动启动跳过"}
+{"ts": "2026-11-29T21:34:07", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\213406-after-zhengba_a.png", "status": "skipped", "why": "今日未应援无法进攻，等明日 08:00 应援后自动恢复"}
+{"ts": "2026-11-29T21:34:07", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "今日未应援无法进攻，等明日 08:00 应援后自动恢复"}
+{"ts": "2026-11-29T21:37:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:37:50", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T21:41:12", "event": "act_failed", "task": "worldboss_loop", "reason": "输入框校验失败：期望 'boss#e'，实际 '%??白发送v8:21'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9552，微信 pid=9552）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\214112-act-fail.png"}
+{"ts": "2026-11-29T21:41:12", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "输入框校验失败：期望 'boss#e'，实际 '%??白发送v8:21'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9552，微信 pid=9552）"}
+{"ts": "2026-11-29T21:41:57", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "short-unreadable", "confirm": {"ok": true, "matched_text": false, "attempts": 2}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\214156-after-wealth_snapshot.png"}
+{"ts": "2026-11-29T21:42:09", "event": "reply", "task": "wealth_snapshot", "blob": "部落4~15本1群{详略公告}(165) 公....(共3条)> aaa.群管理玉帝: 21:41 黑神话星辰 @所有人 @好运气 21:41 ======我的财富==== 金币:67,954,222 钻石:203 精粹:18 21:41 轮回石:0/0 g 副本经验加成0% 21:38 20:32", "winner_hint": null, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\214208-reply-wealth_snapshot.png", "parsed": {"金币": 67954222, "钻石": 203, "轮回石": 0, "轮回石上限": 0}}
+{"ts": "2026-11-29T21:42:09", "event": "task_fire", "task": "wealth_snapshot", "status": "sent", "why": null}
+{"ts": "2026-11-29T21:42:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:43:08", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T21:43:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:44:13", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T21:51:01", "event": "act_failed", "task": "garden_care", "reason": "输入框校验失败：期望 '查探灵植园'，实际 '%??白发送v8:21'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9552，微信 pid=9552）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\215101-act-fail.png"}
+{"ts": "2026-11-29T21:51:01", "event": "task_fire", "task": "garden_care", "status": "failed", "why": "输入框校验失败：期望 '查探灵植园'，实际 '%??白发送v8:21'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9552，微信 pid=9552）"}
+{"ts": "2026-11-29T21:51:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:52:03", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-11-29T21:52:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:53:03", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-11-29T21:53:03", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T21:55:29", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\215529-after-dungeon_loop.png", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-11-29T21:55:29", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-11-29T21:56:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:56:35", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\215634-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-11-29T21:56:38", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-11-29T21:57:16", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:57:42", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T21:58:56", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-11-29T21:58:56", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-11-29T21:59:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T21:59:51", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T22:01:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T22:01:15", "event": "mission", "level": "warn", "detail": "界域校正 → 巫界（状态回复显示实际界域）"}
+{"ts": "2026-11-29T22:01:41", "event": "auto_switch", "task": null, "target": "部落4~15本2群", "ok": false, "why": "标题区没命中目标会话。识别到: '<空>' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻']。已拒绝发送。 备用区域也没命中: ['<空>', '<空>', '<空>']", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\220141-wrong-chat-switch.png"}
+{"ts": "2026-11-29T22:01:59", "event": "auto_switch", "task": null, "target": "部落4~15本2群", "ok": false, "why": "标题区没命中目标会话。识别到: '<空>' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻']。已拒绝发送。 备用区域也没命中: ['<空>', '<空>', '<空>']", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\220158-wrong-chat-switch.png"}
+{"ts": "2026-11-29T22:02:00", "event": "act_failed", "task": "garden_care", "reason": "会话校验失败：标题区没命中目标会话。识别到: '<空>' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻']。已拒绝发送。 备用区域也没命中: ['<空>', '<空>', '<空>']", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\220159-act-fail.png"}
+{"ts": "2026-11-29T22:02:00", "event": "task_fire", "task": "garden_care", "status": "failed", "why": "会话校验失败：标题区没命中目标会话。识别到: '<空>' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻']。已拒绝发送。 备用区域也没命中: ['<空>', '<空>', '<空>']"}
+{"ts": "2026-11-29T22:02:17", "event": "auto_switch", "task": null, "target": "部落4~15本2群", "ok": false, "why": "标题区没命中目标会话。识别到: '<空>' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻']。已拒绝发送。 备用区域也没命中: ['<空>', '<空>', '<空>']", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\220217-wrong-chat-switch.png"}
+{"ts": "2026-11-29T22:02:34", "event": "auto_switch", "task": null, "target": "部落4~15本2群", "ok": false, "why": "标题区没命中目标会话。识别到: '<空>' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻']。已拒绝发送。 备用区域也没命中: ['<空>', '<空>', '<空>']", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\220233-wrong-chat-switch.png"}
+{"ts": "2026-11-29T22:02:35", "event": "act_failed", "task": "worldboss_loop", "reason": "会话校验失败：标题区没命中目标会话。识别到: '<空>' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻']。已拒绝发送。 备用区域也没命中: ['<空>', '<空>', '<空>']", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\220234-act-fail.png"}
+{"ts": "2026-11-29T22:02:35", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "会话校验失败：标题区没命中目标会话。识别到: '<空>' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻']。已拒绝发送。 备用区域也没命中: ['<空>', '<空>', '<空>']"}
+{"ts": "2026-11-29T22:03:46", "event": "mission", "level": "info", "detail": "已发送：今日秘境巫界"}
+{"ts": "2026-11-29T22:04:04", "event": "mission", "level": "info", "detail": "巫界 探索分布：{1: 3, 2: 3, 3: 3, 4: 3, 5: 3, 6: 3, 7: 3, 8: 3, 9: 3, 10: 3, 11: 3, 12: 3, 13: 3, 14: 3, 15: 3, 16: 3, 17: 3, 18: 3, 19: 3, 20: 3}（全部⭐，已探索 20/20 点（共 60/60 次，全部⭐））"}
+{"ts": "2026-11-29T22:04:04", "event": "mission", "level": "win", "detail": "离开切换下一界域（连续 1 次全⭐）"}
+{"ts": "2026-11-29T22:05:06", "event": "mission", "level": "info", "detail": "已发送：离开秘境"}
+{"ts": "2026-11-29T22:07:19", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\220718-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（6.8/12h）"}
+{"ts": "2026-11-29T22:07:19", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（6.8/12h）"}
+{"ts": "2026-11-29T22:08:20", "event": "mission", "level": "info", "detail": "已发送：今日秘境收益"}
+{"ts": "2026-11-29T22:08:35", "event": "mission", "level": "win", "detail": "今日秘境收益（离开巫界）：金币 398,239；材料 巽风砂×3、艮山石纹×2、风灵羽×1、厚土晶×1、震雷符片×1、紫电晶石×1"}
+{"ts": "2026-11-29T22:08:35", "event": "mission", "level": "info", "detail": "巫界 → 逐件发升级阵法查缺哪个秘境（10 件：#10、#3、#1、#2、#4、#5、#6、#7、#8、#9）"}
+{"ts": "2026-11-29T22:11:45", "event": "mission", "level": "error", "detail": "发送 '升级阵法#10' 失败：输入框校验失败：期望 '升级阵法#10'，实际 '转到\"设置\"以激活window帮...%白发送の'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9552，微信 pid=9552）"}
+{"ts": "2026-11-29T22:11:45", "event": "mission", "level": "warn", "detail": "查升级阵法失败：ActError('输入框校验失败：期望 \\'升级阵法#10\\'，实际 \\'转到\"设置\"以激活window帮...%白发送の\\'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9552，微信 pid=9552）')（不影响探索）"}
+{"ts": "2026-11-29T22:11:45", "event": "mission", "level": "warn", "detail": "切换界域 → 妖界（探索完成，离开切换下一界域）"}
+{"ts": "2026-11-29T22:12:17", "event": "auto_switch", "task": null, "target": "部落4~15本2群", "ok": false, "why": "切群失败：左侧会话列表里没看到「部落4~15本2群」（上下翻过列表也没有）"}
+{"ts": "2026-11-29T22:12:17", "event": "act_failed", "task": "daguai", "reason": "会话校验失败：标题区没命中目标会话。识别到: '<空>' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻']。已拒绝发送。 备用区域也没命中: ['@所有人', '有人', '<空>']", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\221217-act-fail.png"}
+{"ts": "2026-11-29T22:12:17", "event": "task_fire", "task": "daguai", "status": "failed", "why": "会话校验失败：标题区没命中目标会话。识别到: '<空>' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻']。已拒绝发送。 备用区域也没命中: ['@所有人', '有人', '<空>']"}
+{"ts": "2026-11-29T22:15:21", "event": "mission", "level": "error", "detail": "发送 '进入秘境#九尾妖界' 失败：输入框校验失败：期望 '进入秘境#九尾妖界'，实际 '转到\"设置\"以激活window帮...%白发送の'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9552，微信 pid=9552）"}
+{"ts": "2026-11-29T22:15:21", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '进入秘境#九尾妖界'，实际 '转到\"设置\"以激活window帮...%白发送の'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9552，微信 pid=9552）"}
+{"ts": "2026-11-29T22:20:48", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-11-29T22:20:48", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-11-29T22:23:18", "event": "mission", "level": "info", "detail": "已发送：今日秘境妖界"}
+{"ts": "2026-11-29T22:23:36", "event": "mission", "level": "warn", "detail": "今日秘境妖界 回复读不到（失败 1/3），本轮停手"}
+{"ts": "2026-11-29T22:24:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T22:24:22", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T22:33:32", "event": "mission", "level": "info", "detail": "已发送：今日秘境妖界"}
+{"ts": "2026-11-29T22:33:49", "event": "mission", "level": "warn", "detail": "今日秘境妖界 回复读不到（失败 2/3），本轮停手"}
+{"ts": "2026-11-29T22:38:03", "event": "garden", "steps": [{"step": "page", "page": 1, "mature": 0, "growing": 0, "pest": false, "lands": null, "cap": null, "reply": "@龙霸天[小程序帮..除虫成功,1块生长中的土地剩余成熟时间变为90%"}]}
+{"ts": "2026-11-29T22:38:03", "event": "routine", "task": "garden_care", "routine": "garden", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\223803-after-garden_care.png", "status": "sent", "steps": [{"step": "page", "page": 1, "mature": 0, "growing": 0, "pest": false, "lands": null, "cap": null, "reply": "@龙霸天[小程序帮..除虫成功,1块生长中的土地剩余成熟时间变为90%"}], "why": "灵植园护理：page"}
+{"ts": "2026-11-29T22:38:03", "event": "task_fire", "task": "garden_care", "status": "sent", "why": "灵植园护理：page"}
+{"ts": "2026-11-29T22:45:06", "event": "worldboss_attack", "commands": [], "count": 8, "parsed": {"status": "alive", "hp": 3996268, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@好运气【狐火燎原】造成131528点伤害!暴击!黑22:40敌人:3996268/10000000以[草稿]你:87880/87880你对boss累计伤害:928118(15.5%)部落常...22:36[36条]黑神文件传输助...黑神话星辰@好运气部落4...22:17x【狐影刺】造成128790点伤害!暴击!黑神话星辰:敌人:3867478/10000000sky20:32你:87880/87880[小程序帮..你对boss累计伤害:1056908(17.2%)"}
+{"ts": "2026-11-29T22:45:06", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\224506-after-worldboss_loop.png", "status": "sent", "command": "", "hp": 3996268, "count": 8}
+{"ts": "2026-11-29T22:45:09", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-11-29T22:45:10", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T22:45:26", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T22:47:01", "event": "mission", "level": "info", "detail": "已发送：今日秘境妖界"}
+{"ts": "2026-11-29T22:47:19", "event": "mission", "level": "warn", "detail": "今日秘境妖界 回复读不到（失败 3/3），本轮停手"}
+{"ts": "2026-11-29T22:48:38", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\224837-after-dungeon_loop.png", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-11-29T22:48:38", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-11-29T22:48:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T22:49:03", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T22:49:03", "event": "mission", "level": "warn", "detail": "自愈启动（连续 3 轮界域状态读不出/进不去）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T22:49:07", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\224907-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-11-29T22:49:10", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-11-29T22:49:14", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T22:49:43", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T22:50:00", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T22:51:20", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\225120-after-dungeon_close.png", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-11-29T22:51:20", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-11-29T22:52:51", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T22:54:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T22:54:54", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-11-29T22:54:54", "event": "mission", "level": "win", "detail": "自愈成功：「探索地点」后状态已恢复，回到正常流程"}
+{"ts": "2026-11-29T22:56:45", "event": "daguai_pre", "step": "dual_end", "command": "结束双修", "ok": false, "raw": "@好运气双修结束(7小时36分钟)经验亲密度+0%(无上限)/金币+0%;未满12小时无随机亲密度当前亲密度:12【好运气】经验+77,575,214金币+38,027"}
+{"ts": "2026-11-29T22:58:18", "event": "mission", "level": "info", "detail": "已发送：背包#秘境"}
+{"ts": "2026-11-29T22:58:27", "event": "mission", "level": "info", "detail": "背包已有秘境通行令 ×8，本次不买，直接消耗进秘境"}
+{"ts": "2026-11-29T23:01:17", "event": "mission", "level": "info", "detail": "已发送：进入秘境#九尾妖界"}
+{"ts": "2026-11-29T23:01:39", "event": "mission", "level": "warn", "detail": "进入 妖界 失败（回复读不到）：；累计失败，继续尝试其它动作（不停机）"}
+{"ts": "2026-11-29T23:03:34", "event": "daguai_pre", "step": "enter", "command": "进入副本#1", "layer": 1, "ok": false, "note": "角色等级读不出，沿用上次第 1 层", "retried": "", "raw": "@好运气×该副本对你来说太简单了,请挑战更高层数"}
+{"ts": "2026-11-29T23:05:08", "event": "mission", "level": "info", "detail": "已发送：今日秘境妖界"}
+{"ts": "2026-11-29T23:05:24", "event": "mission", "level": "warn", "detail": "今日秘境妖界 回复读不到（失败 3/3），本轮停手"}
+{"ts": "2026-11-29T23:05:50", "event": "daguai_summon", "ok": false, "summoned": false, "raw": ""}
+{"ts": "2026-11-29T23:05:50", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\230550-after-daguai.png", "status": "sent", "command": "打怪", "summoned": false, "skills": [], "why": "打怪召唤回复读不到怪物档案，本轮不接技能"}
+{"ts": "2026-11-29T23:05:50", "event": "task_fire", "task": "daguai", "status": "sent", "why": "打怪召唤回复读不到怪物档案，本轮不接技能"}
+{"ts": "2026-11-29T23:05:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T23:06:10", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T23:06:10", "event": "mission", "level": "warn", "detail": "自愈启动（连续 3 轮界域状态读不出/进不去）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T23:06:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T23:07:58", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\230758-after-progress_probe.png", "status": "sent", "daguai": 1, "daguai_cap": 8, "hehuan": 0, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-11-29T23:07:58", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
+{"ts": "2026-11-29T23:08:07", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T23:08:25", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T23:10:00", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-11-29T23:11:36", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "short-unreadable", "confirm": {"ok": false, "matched_text": false, "attempts": 3, "composer": "", "note": "超时未确认，请人工核对"}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\231136-after-wealth_snapshot.png"}
+{"ts": "2026-11-29T23:11:46", "event": "reply", "task": "wealth_snapshot", "blob": "部落4~15本2群(详阅公告)(41) 常驻请发:创建角色.> 19.妖神遗迹【探索0次×】 20.扶摇风魂殿【探索0次×】 48条新消息 探索地点 黑神话星辰 @好运气 寻常一巡 【青丘山】没有波澜。 青丘山桃花未谢,有狐香。 你走了一圈,只拾到些散碎金银。 获得: 金币×42,999", "winner_hint": null, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\231145-reply-wealth_snapshot.png", "parsed": {}}
+{"ts": "2026-11-29T23:11:49", "event": "task_fire", "task": "wealth_snapshot", "status": "sent-unconfirmed", "why": null}
+{"ts": "2026-11-29T23:11:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T23:12:13", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T23:18:44", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#a"], "count": 11, "parsed": {"status": "alive", "hp": 3338494, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@好运气【狐火燎原】造成131298点伤害!暴击!@好运气x【狐影刺】造成128790点伤害!¥暴击!敌人:3338494/10000000你:87880/87880你对boss累计伤害:1585892(23.8%)"}
+{"ts": "2026-11-29T23:18:44", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\231844-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#a", "hp": 3338494, "count": 11}
+{"ts": "2026-11-29T23:18:44", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-11-29T23:20:13", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-11-29T23:21:41", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\232140-after-dungeon_loop.png", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-11-29T23:21:41", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-11-29T23:21:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T23:22:07", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T23:22:11", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\232211-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-11-29T23:22:11", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-11-29T23:23:36", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-11-29T23:25:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T23:25:37", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T23:29:01", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#1"}
+{"ts": "2026-11-29T23:31:07", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\233107-after-dungeon_close.png", "status": "sent", "phase": "dual", "steps": [{"command": "双修", "ok": true, "verified": "wide"}], "why": "状态显示当前未在副本挂机，开始双修"}
+{"ts": "2026-11-29T23:31:07", "event": "task_fire", "task": "dungeon_close", "status": "sent", "why": "状态显示当前未在副本挂机，开始双修"}
+{"ts": "2026-11-29T23:32:38", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T23:32:54", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T23:34:29", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-11-29T23:36:24", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\233624-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（0.1/12h）（已按游戏状态纠正本地记录）"}
+{"ts": "2026-11-29T23:36:24", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（0.1/12h）（已按游戏状态纠正本地记录）"}
+{"ts": "2026-11-29T23:36:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T23:37:12", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-11-29T23:37:12", "event": "mission", "level": "warn", "detail": "自愈第 1 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-11-29T23:38:33", "event": "worldboss_heal", "hp": [87880, 878801], "raw": "@好运气====我的状态==双修中(与【秋叶】)持续时长5分钟自当前血量:87880/878801开始时间:11/2923:30:50亲密度:12发送【结束双修】结算奖励2世界boss:今日已进攻5/24场双倍经验卡生效中(剩余205小时51分钟)【回血】可用"}
+{"ts": "2026-11-29T23:40:24", "event": "daguai_pre", "step": "dual_end", "command": "结束双修", "ok": false, "raw": "@好运气双修结束(9分钟)经验亲密度+0%(无上限)/金币+0%;未满12小时无随机亲密度当前亲密度:12【好运气】经验+1,571,697金币+770"}
+{"ts": "2026-11-29T23:41:56", "event": "mission", "level": "info", "detail": "已发送：今日秘境妖界"}
+{"ts": "2026-11-29T23:42:14", "event": "mission", "level": "warn", "detail": "今日秘境妖界 回复读不到（失败 1/3），本轮停手"}
+{"ts": "2026-11-29T23:48:41", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 15, "parsed": {"status": "alive", "hp": 2808740, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@好运气x【狐影刺】造成128790点伤害!¥暴击!敌人:2808740/10000000你:87880/87880你对boss累计伤害:2115646(29.4%)"}
+{"ts": "2026-11-29T23:48:42", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\234842-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "hp": 2808740, "count": 15}
+{"ts": "2026-11-29T23:48:42", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-11-29T23:50:04", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T23:50:20", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-11-29T23:52:04", "event": "daguai_pre", "step": "enter", "command": "进入副本#1", "layer": 1, "ok": false, "note": "角色等级读不出，沿用上次第 1 层", "retried": "", "raw": "@好运气×该副本对你来说太简单了,请挑战更高层数"}
+{"ts": "2026-11-29T23:53:37", "event": "mission", "level": "info", "detail": "已发送：今日秘境妖界"}
+{"ts": "2026-11-29T23:53:53", "event": "mission", "level": "warn", "detail": "今日秘境妖界 回复读不到（失败 2/3），本轮停手"}
+{"ts": "2026-11-29T23:54:19", "event": "daguai_summon", "ok": false, "summoned": false, "raw": ""}
+{"ts": "2026-11-29T23:54:19", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\235419-after-daguai.png", "status": "sent", "command": "打怪", "summoned": false, "skills": [], "why": "打怪召唤回复读不到怪物档案，本轮不接技能"}
+{"ts": "2026-11-29T23:54:22", "event": "task_fire", "task": "daguai", "status": "sent", "why": "打怪召唤回复读不到怪物档案，本轮不接技能"}
+{"ts": "2026-11-29T23:54:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T23:54:39", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-11-29T23:56:10", "event": "mission", "level": "info", "detail": "已发送：今日秘境妖界"}
+{"ts": "2026-11-29T23:56:27", "event": "mission", "level": "warn", "detail": "今日秘境妖界 回复读不到（失败 3/3），本轮停手"}
+{"ts": "2026-11-29T23:57:48", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261129\\235747-after-progress_probe.png", "status": "sent", "daguai": 2, "daguai_cap": 8, "hehuan": 0, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-11-29T23:57:48", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
+{"ts": "2026-11-29T23:57:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T23:58:12", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-11-29T23:58:12", "event": "mission", "level": "warn", "detail": "自愈启动（连续 3 轮界域状态读不出/进不去）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-11-29T23:58:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T23:58:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-11-29T23:59:07", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}

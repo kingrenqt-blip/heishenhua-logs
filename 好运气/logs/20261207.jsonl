@@ -1,0 +1,582 @@
+{"ts": "2026-12-07T00:00:04", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T00:00:21", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T00:02:07", "event": "task_fire", "task": "spend_zhaixing", "status": "failed", "why": "属性查询无回复"}
+{"ts": "2026-12-07T00:02:17", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-07T00:03:47", "event": "routine", "task": "lunhui_boss", "routine": "lunhui_boss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261207\\000347-after-lunhui_boss.png", "status": "failed", "why": "财富读不出，本轮不召唤（宽限期内重试）"}
+{"ts": "2026-12-07T00:03:47", "event": "task_fire", "task": "lunhui_boss", "status": "failed", "why": "财富读不出，本轮不召唤（宽限期内重试）"}
+{"ts": "2026-12-07T00:04:21", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-07T00:04:48", "event": "daguai_pre", "step": "dual_end", "command": "结束双修", "ok": false, "raw": ""}
+{"ts": "2026-12-07T00:04:58", "event": "mission", "level": "info", "detail": "已发送：今日秘境#妖界"}
+{"ts": "2026-12-07T00:06:28", "event": "mission", "level": "warn", "detail": "今日秘境妖界 回复读不到（失败 1/3），本轮停手"}
+{"ts": "2026-12-07T00:06:53", "event": "daguai_pre", "step": "enter", "command": "进入副本#10", "layer": 10, "ok": false, "note": "角色等级 104 → 第 10 层", "retried": "", "raw": ""}
+{"ts": "2026-12-07T00:06:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T00:07:23", "event": "daguai_summon", "ok": false, "summoned": false, "raw": ""}
+{"ts": "2026-12-07T00:07:23", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261207\\000723-after-daguai.png", "status": "skipped", "command": "打怪", "summoned": false, "skills": [], "why": "打怪指令未确认发出，本轮不计次数，下轮重试"}
+{"ts": "2026-12-07T00:07:26", "event": "task_fire", "task": "daguai", "status": "skipped", "why": "打怪指令未确认发出，本轮不计次数，下轮重试"}
+{"ts": "2026-12-07T00:07:28", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-07T00:07:39", "event": "mission", "level": "info", "detail": "已发送：今日秘境#妖界"}
+{"ts": "2026-12-07T00:07:58", "event": "mission", "level": "info", "detail": "妖界 探索分布：{1: 3, 2: 3, 3: 3, 4: 0, 5: 3, 6: 3, 7: 3, 8: 0, 9: 3, 10: 3, 11: 3, 12: 3, 13: 3, 14: 3, 15: 3, 16: 3, 17: 3, 18: 3, 19: 3}（已探索 17/19 点（共 51/57 次，还差 2 点））"}
+{"ts": "2026-12-07T00:08:08", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T00:08:51", "event": "worldboss_probe", "status": "alive", "raw": "黑神话星辰@好运气海面黑潮翻涌,滔天煞气席卷群聊疆域!【好运气】成功召唤出全域强敌【每日魔王】等级参考:lv.104boss生命:10000000/10000000物攻436物防1击杀奖励池:经验20000000(按伤害分配)本群今日剩余召唤:99/1001召唤冷却1小时;今日24:00前未击杀则boss消失本群玩家可发送【boss#a】【boss#q/w/e】参与"}
+{"ts": "2026-12-07T00:08:51", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261207\\000851-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-07T00:08:54", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-07T00:09:20", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261207\\000920-after-dungeon_loop.png", "status": "skipped", "why": "副本中 0.0/12h，打怪未完/合欢未完 未都做完（已按游戏状态纠正本地记录）"}
+{"ts": "2026-12-07T00:09:20", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 0.0/12h，打怪未完/合欢未完 未都做完（已按游戏状态纠正本地记录）"}
+{"ts": "2026-12-07T00:09:25", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261207\\000924-after-dungeon_close.png", "status": "skipped", "why": "刚切换过双修/副本，300 秒内不重复执行"}
+{"ts": "2026-12-07T00:09:27", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-07T00:09:28", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "刚切换过双修/副本，300 秒内不重复执行"}
+{"ts": "2026-12-07T00:09:38", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T00:10:07", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T00:11:30", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T00:12:29", "event": "log_upload", "status": "failed", "why": "找不到 git", "instance": "好运气", "files": 10, "committed": false}
+{"ts": "2026-12-07T00:13:45", "event": "routine", "task": "zhaixing_tower", "routine": "zhaixing_tower", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261207\\001344-after-zhaixing_tower.png", "status": "sent-unconfirmed", "why": "查「背包 摘星」没有回复，没确认有无摘星令，下轮再查"}
+{"ts": "2026-12-07T00:13:45", "event": "task_fire", "task": "zhaixing_tower", "status": "sent-unconfirmed", "why": "查「背包 摘星」没有回复，没确认有无摘星令，下轮再查"}
+{"ts": "2026-12-07T00:14:04", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-07T00:16:01", "event": "worldboss_heal", "hp": [91655, 916551], "raw": "黑神话星辰@好运气======我的状态==副本探索中持续时长7分钟自当前血量:91655/916551开始时间:12/0700:06:36i打怪冷却22分46秒世界boss:今日已进攻0/24场双倍经验卡生效中(剩余37小时13分钟)"}
+{"ts": "2026-12-07T00:16:12", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-07T00:17:22", "event": "worldboss_attack", "commands": [], "count": 0, "parsed": null, "cooling": ["q"], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-07T00:17:23", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261207\\001723-after-worldboss_loop.png", "status": "sent", "command": "", "count": 0, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-07T00:17:26", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-07T00:17:34", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "wide", "confirm": {"ok": false, "matched_text": false, "attempts": 1, "composer": "", "note": "超时未确认，请人工核对"}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261207\\001734-after-wealth_snapshot.png"}
+{"ts": "2026-12-07T00:17:46", "event": "reply", "task": "wealth_snapshot", "blob": "aaa.群管理玉帝:公告已发布(共3条)> @好运气 315条新消息 【金刚怒目】造成179938点伤害!¥暴击! 佛教【六字言】暴击后伤害×129%(110%~200%)(179938点) 龙骨守卫被击败! 经验+6136000 金币+650000 专属强化石+11 今日打怪1/8 宗门lv.18经验+18% 双倍经验卡生效中(剩余37小时11分钟) 经验进度:2621820528/5000000000 boss#w boss#a 黑神话星辰 @好运气 【伏魔掌】造成152149点伤害!¥暴击! 佛教【六字言】暴击后伤害×114%(110%~200%)(152149点) 敌人:9847851/10000000 你:91655/91655 你对boss累计伤害:152149(100.0%) 财富 黑神话星辰 @好运气 ======我的财富=== 金币:59,296,050 钻石:375 精粹:5 轮回石:0/0", "winner_hint": "佛教【六字言】暴击后伤害×129%(110%~200%)(179938点)", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261207\\001745-reply-wealth_snapshot.png", "parsed": {"金币": 59296050, "钻石": 375, "轮回石额度": 0, "轮回石数量": 0}}
+{"ts": "2026-12-07T00:17:46", "event": "sched_crash", "why": "UnicodeEncodeError: 'gbk' codec can't encode character '\\xa5' in position 258: illegal multibyte sequence"}
+{"ts": "2026-12-07T00:17:55", "event": "mission", "level": "info", "detail": "已发送：秘境#e"}
+{"ts": "2026-12-07T00:18:22", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T00:18:42", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T00:19:01", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-07T00:19:15", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T00:19:34", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-07T00:19:38", "event": "mission", "level": "info", "detail": "血量 91655/916551 低于阈值，已发「回血」"}
+{"ts": "2026-12-07T00:19:51", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-07T00:20:19", "event": "mission", "level": "info", "detail": "已发送：秘境#e"}
+{"ts": "2026-12-07T00:20:43", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T00:21:01", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T00:21:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T00:21:40", "event": "mission", "level": "info", "detail": "地点12 探索 3/3 已满，按路线前往#08"}
+{"ts": "2026-12-07T00:21:51", "event": "mission", "level": "info", "detail": "已发送：前往#08"}
+{"ts": "2026-12-07T00:28:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T00:36:08", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T00:36:27", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T00:36:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T00:37:09", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T00:37:27", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-07T00:37:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T00:38:06", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T00:38:25", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T00:38:38", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T00:38:58", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T00:39:06", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-07T00:39:14", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T00:39:21", "event": "mission", "level": "info", "detail": "地点8 探索 3/3 已满，按路线前往#04"}
+{"ts": "2026-12-07T00:39:33", "event": "mission", "level": "info", "detail": "已发送：前往#04"}
+{"ts": "2026-12-07T00:46:36", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T00:53:39", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T00:53:52", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T00:54:12", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-07T00:54:24", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-07T00:54:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T00:54:51", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T00:55:08", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-07T00:55:12", "event": "mission", "level": "info", "detail": "血量 91655/916551 低于阈值，已发「回血」"}
+{"ts": "2026-12-07T00:55:21", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T00:55:37", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T00:55:46", "event": "mission", "level": "warn", "detail": "任务进度 1/20（需击杀 20 只，超过 5 只），按用户规则发「秘境逃跑」"}
+{"ts": "2026-12-07T00:55:57", "event": "mission", "level": "info", "detail": "已发送：秘境逃跑"}
+{"ts": "2026-12-07T00:56:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T00:56:35", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T00:56:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T00:57:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T00:57:29", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-07T00:57:44", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-07T00:57:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T00:58:15", "event": "mission", "level": "info", "detail": "已发送：提交物品"}
+{"ts": "2026-12-07T00:58:26", "event": "mission", "level": "info", "detail": "上交任务 雷击木×15：背包 47 ≥ 15，已发送「提交物品」"}
+{"ts": "2026-12-07T00:58:35", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T00:58:39", "event": "mission", "level": "warn", "detail": "状态回复未识别：任务完成你将事情交代给了【九黎祭司】。「祭坛缺柴,十五根雷击木。」获得:金币×1,000,000紫电晶石×15震雷符片×"}
+{"ts": "2026-12-07T00:59:10", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T00:59:30", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-07T00:59:47", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：空），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-07T00:59:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:00:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:00:21", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-12-07T01:00:30", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T01:00:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:00:52", "event": "mission", "level": "info", "detail": "地点4 探索 3/3 已满，按路线前往#08"}
+{"ts": "2026-12-07T01:01:01", "event": "mission", "level": "info", "detail": "已发送：今日秘境#妖界"}
+{"ts": "2026-12-07T01:01:10", "event": "mission", "level": "win", "detail": "妖界 全部探索完成（全⭐），离开切换界域"}
+{"ts": "2026-12-07T01:01:20", "event": "mission", "level": "info", "detail": "已发送：离开秘境"}
+{"ts": "2026-12-07T01:01:39", "event": "mission", "level": "info", "detail": "已发送：今日秘境收益"}
+{"ts": "2026-12-07T01:01:50", "event": "mission", "level": "win", "detail": "今日秘境收益（离开妖界）：金币 1,848,575；材料 紫电晶石×15、震雷符片×10、泽海阵灵×1、地脉砂×1、兑纹玉×1、风灵羽×1"}
+{"ts": "2026-12-07T01:01:50", "event": "mission", "level": "info", "detail": "妖界 → 逐件发升级阵法查缺哪个秘境（10 件：#10、#3、#1、#2、#4、#5、#6、#7、#8、#9）"}
+{"ts": "2026-12-07T01:02:00", "event": "mission", "level": "info", "detail": "已发送：升级阵法#10"}
+{"ts": "2026-12-07T01:02:09", "event": "mission", "level": "info", "detail": "升级阵法#10 → 需要前往 神界、道界"}
+{"ts": "2026-12-07T01:02:18", "event": "mission", "level": "info", "detail": "已发送：升级阵法#3"}
+{"ts": "2026-12-07T01:02:24", "event": "mission", "level": "info", "detail": "升级阵法#3 → 需要前往 神界、道界"}
+{"ts": "2026-12-07T01:02:36", "event": "mission", "level": "info", "detail": "已发送：升级阵法#1"}
+{"ts": "2026-12-07T01:02:42", "event": "mission", "level": "info", "detail": "升级阵法#1 → 需要前往 佛界、妖界"}
+{"ts": "2026-12-07T01:02:52", "event": "mission", "level": "info", "detail": "已发送：升级阵法#2"}
+{"ts": "2026-12-07T01:02:56", "event": "mission", "level": "info", "detail": "升级阵法#2 → 需要前往 龙界"}
+{"ts": "2026-12-07T01:03:07", "event": "mission", "level": "info", "detail": "已发送：升级阵法#4"}
+{"ts": "2026-12-07T01:03:19", "event": "mission", "level": "info", "detail": "升级阵法#4 → 需要前往 龙界、妖界"}
+{"ts": "2026-12-07T01:03:29", "event": "mission", "level": "info", "detail": "已发送：升级阵法#5"}
+{"ts": "2026-12-07T01:03:34", "event": "mission", "level": "info", "detail": "升级阵法#5 → 需要前往 龙界、妖界"}
+{"ts": "2026-12-07T01:03:43", "event": "mission", "level": "info", "detail": "已发送：升级阵法#6"}
+{"ts": "2026-12-07T01:03:54", "event": "mission", "level": "info", "detail": "升级阵法#6 → 需要前往 巫界"}
+{"ts": "2026-12-07T01:04:06", "event": "mission", "level": "info", "detail": "已发送：升级阵法#7"}
+{"ts": "2026-12-07T01:04:11", "event": "mission", "level": "info", "detail": "升级阵法#7 → 需要前往 巫界"}
+{"ts": "2026-12-07T01:04:22", "event": "mission", "level": "info", "detail": "已发送：升级阵法#8"}
+{"ts": "2026-12-07T01:04:26", "event": "mission", "level": "info", "detail": "升级阵法#8 → 需要前往 道界、巫界、妖界"}
+{"ts": "2026-12-07T01:04:37", "event": "mission", "level": "info", "detail": "已发送：升级阵法#9"}
+{"ts": "2026-12-07T01:04:41", "event": "mission", "level": "info", "detail": "升级阵法#9 → 需要前往 神界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 虚空晶砂 现有 58/120（缺 62，2 件阵法合计）→ 神界、道界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 逆转符骨 现有 4/20（缺 16，2 件阵法合计）→ 神界、道界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 混沌灵石 现有 6/20（缺 14，2 件阵法合计）→ 神界、道界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 扫荡破界天魂 现有 1/2（缺 1）→ 界域未读到"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 破界天魂 现有 1/2（缺 1）→ 需传送阵（不参与秘境优先）"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 地脉砂 现有 16/60（缺 44）→ 佛界、妖界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 灵壤晶 现有 17/60（缺 43）→ 佛界、妖界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 坤地符土 现有 24/60（缺 36）→ 佛界、妖界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 息壤碎片 现有 0/10（缺 10）→ 佛界、妖界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 大地灵髓 现有 3/10（缺 7）→ 佛界、妖界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 大地母魂 现有 0/2（缺 2）→ 需传送阵（不参与秘境优先）"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 玄冰晶 现有 34/60（缺 26）→ 龙界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 寒潭玉 现有 54/60（缺 6）→ 龙界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 坎水符石 现有 44/60（缺 16）→ 龙界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 万载玄冰髓 现有 4/10（缺 6）→ 龙界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 北冥寒珠 现有 0/10（缺 10）→ 界域未读到"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 玄冥水魂 现有 0/2（缺 2）→ 需传送阵（不参与秘境优先）"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 泽灵晶 现有 10/120（缺 110，2 件阵法合计）→ 龙界、妖界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 兑纹玉 现有 10/120（缺 110，2 件阵法合计）→ 界域未读到"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 万年寒泽珠 现有 0/20（缺 20，2 件阵法合计）→ 龙界、妖界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 龙纹水晶 现有 6/20（缺 14，2 件阵法合计）→ 龙界、妖界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 雷击木 现有 32/120（缺 88，2 件阵法合计）→ 巫界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 万年雷木 现有 2/20（缺 18，2 件阵法合计）→ 巫界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 九霄雷珠 现有 0/20（缺 20，2 件阵法合计）→ 巫界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 巽风砂 现有 44/60（缺 16）→ 道界、巫界、妖界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 万年扶风木 现有 5/10（缺 5）→ 界域未读到"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 天羽灵翎 现有 3/10（缺 7）→ 道界、巫界、妖界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 扶摇风魂 现有 1/2（缺 1）→ 需传送阵（不参与秘境优先）"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 炎灵石 现有 26/60（缺 34）→ 神界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 赤焰砂 现有 24/60（缺 36）→ 神界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 离火符灰 现有 30/60（缺 30）→ 神界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 九阳火晶 现有 0/10（缺 10）→ 神界"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "阵法材料 凤凰火羽 现有 1/10（缺 9）→ 需传送阵（不参与秘境优先）"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "win", "detail": "阵法材料需求界域：妖界(缺307)、神界(缺202)、龙界(缺198)、巫界(缺149)、佛界(缺140)、道界(缺115)（下次进入优先）"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "按阵法材料需求优先去 神界（阵法还缺 202 件材料；探索完成，离开切换下一界域）"}
+{"ts": "2026-12-07T01:04:42", "event": "mission", "level": "warn", "detail": "切换界域 → 神界（探索完成，离开切换下一界域）"}
+{"ts": "2026-12-07T01:04:52", "event": "mission", "level": "info", "detail": "已发送：进入秘境#神界"}
+{"ts": "2026-12-07T01:05:13", "event": "mission", "level": "info", "detail": "已发送：骑乘#1"}
+{"ts": "2026-12-07T01:05:39", "event": "mission", "level": "info", "detail": "已发送：进入秘境#神界"}
+{"ts": "2026-12-07T01:06:00", "event": "mission", "level": "info", "detail": "已发送：今日秘境#神界"}
+{"ts": "2026-12-07T01:06:09", "event": "mission", "level": "info", "detail": "神界 探索分布：{1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0, 9: 0, 10: 0, 11: 0, 12: 0, 13: 0, 14: 0, 15: 0, 16: 0, 17: 0, 18: 0, 19: 0, 20: 0}（已探索 0/20 点（共 0/60 次，还差 20 点））"}
+{"ts": "2026-12-07T01:06:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:06:26", "event": "mission", "level": "warn", "detail": "地点 04→01 突变（上次前往目标 4），先复核状态再按路线走"}
+{"ts": "2026-12-07T01:06:35", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:06:42", "event": "mission", "level": "info", "detail": "地点 01 连续两轮读到，确认换点"}
+{"ts": "2026-12-07T01:06:53", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T01:07:09", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:07:31", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T01:07:53", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-07T01:07:56", "event": "mission", "level": "info", "detail": "血量 91655/916551 低于阈值，已发「回血」"}
+{"ts": "2026-12-07T01:08:06", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T01:08:20", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T01:08:29", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-07T01:08:39", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:08:55", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T01:09:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:09:38", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-07T01:09:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:10:19", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T01:10:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:10:47", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T01:11:03", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T01:11:11", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-07T01:11:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:11:27", "event": "mission", "level": "info", "detail": "地点1 探索 3/3 已满，按路线前往#02"}
+{"ts": "2026-12-07T01:11:40", "event": "mission", "level": "info", "detail": "已发送：前往#02"}
+{"ts": "2026-12-07T01:16:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:20:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:20:35", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T01:20:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:21:24", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T01:21:40", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:21:57", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T01:22:16", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-07T01:22:20", "event": "mission", "level": "info", "detail": "血量 91655/916551 低于阈值，已发「回血」"}
+{"ts": "2026-12-07T01:22:29", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T01:22:41", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T01:22:49", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-07T01:22:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:23:15", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T01:23:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:23:38", "event": "mission", "level": "info", "detail": "地点2 探索 3/3 已满，按路线前往#06"}
+{"ts": "2026-12-07T01:23:53", "event": "mission", "level": "info", "detail": "已发送：前往#06"}
+{"ts": "2026-12-07T01:28:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:33:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:33:29", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T01:33:45", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-07T01:33:49", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-07T01:33:59", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:34:15", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T01:34:31", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-07T01:34:37", "event": "mission", "level": "info", "detail": "血量 91655/916551 低于阈值，已发「回血」"}
+{"ts": "2026-12-07T01:34:46", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T01:34:59", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T01:35:14", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-07T01:35:28", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-07T01:35:32", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-07T01:35:40", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:35:59", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-07T01:36:10", "event": "mission", "level": "info", "detail": "已发送「提交任务」：任务完成你将事情交代给了【灵兽猎人】。「三只里先打一只精英给我看。]获得:金币×"}
+{"ts": "2026-12-07T01:36:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:36:41", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-07T01:36:58", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：空），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-07T01:37:07", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:37:23", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:37:39", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T01:37:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:38:07", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-07T01:38:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:38:36", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T01:38:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:39:07", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-07T01:39:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:39:28", "event": "mission", "level": "info", "detail": "地点6 探索 3/3 已满，按路线前往#07"}
+{"ts": "2026-12-07T01:39:39", "event": "mission", "level": "info", "detail": "已发送：前往#07"}
+{"ts": "2026-12-07T01:46:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:53:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:54:09", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T01:54:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:54:36", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T01:54:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:55:05", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T01:55:21", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-12-07T01:55:37", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#7"}
+{"ts": "2026-12-07T01:55:55", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T01:56:07", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T01:56:25", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T01:56:43", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-07T01:56:57", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T01:57:13", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-07T01:57:34", "event": "mission", "level": "info", "detail": "已发送：秘境#e"}
+{"ts": "2026-12-07T01:57:49", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T01:58:06", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-07T01:58:10", "event": "mission", "level": "info", "detail": "血量 91655/916551 低于阈值，已发「回血」"}
+{"ts": "2026-12-07T01:58:19", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T01:58:32", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T01:58:59", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-07T01:59:25", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-07T01:59:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T01:59:57", "event": "mission", "level": "info", "detail": "地点7 探索 3/3 已满，按路线前往#03"}
+{"ts": "2026-12-07T02:00:09", "event": "mission", "level": "info", "detail": "已发送：前往#03"}
+{"ts": "2026-12-07T02:05:01", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:09:52", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:10:04", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T02:10:15", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:10:32", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T02:10:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:11:07", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-07T02:11:10", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-07T02:11:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:11:42", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T02:12:02", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T02:12:18", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-07T02:12:22", "event": "mission", "level": "info", "detail": "血量 91655/916551 低于阈值，已发「回血」"}
+{"ts": "2026-12-07T02:12:31", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T02:12:43", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T02:12:50", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-07T02:12:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:13:07", "event": "mission", "level": "info", "detail": "地点3 探索 3/3 已满，按路线前往#05"}
+{"ts": "2026-12-07T02:13:20", "event": "mission", "level": "info", "detail": "已发送：前往#05"}
+{"ts": "2026-12-07T02:18:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:24:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:24:46", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T02:25:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:25:16", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T02:25:34", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-07T02:25:39", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-07T02:25:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:26:10", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T02:26:30", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T02:26:45", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-07T02:26:50", "event": "mission", "level": "info", "detail": "血量 91655/916551 低于阈值，已发「回血」"}
+{"ts": "2026-12-07T02:26:58", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T02:27:12", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T02:27:19", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-07T02:27:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:27:35", "event": "mission", "level": "info", "detail": "地点5 探索 3/3 已满，按路线前往#09"}
+{"ts": "2026-12-07T02:27:46", "event": "mission", "level": "info", "detail": "已发送：前往#09"}
+{"ts": "2026-12-07T02:34:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:40:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:40:50", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T02:41:06", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:41:23", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-07T02:41:39", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:41:56", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T02:42:12", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-12-07T02:42:30", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#8"}
+{"ts": "2026-12-07T02:42:47", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T02:42:59", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T02:43:15", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T02:43:32", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-07T02:43:47", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T02:43:58", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-07T02:44:24", "event": "mission", "level": "info", "detail": "已发送：秘境#e"}
+{"ts": "2026-12-07T02:44:38", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T02:44:56", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-07T02:45:00", "event": "mission", "level": "info", "detail": "血量 91655/916551 低于阈值，已发「回血」"}
+{"ts": "2026-12-07T02:45:10", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T02:45:24", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T02:45:49", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-07T02:46:14", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-07T02:46:39", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:46:57", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T02:47:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:47:44", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-07T02:47:48", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-07T02:48:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:48:07", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-12-07T02:48:17", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-07T02:48:34", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-07T02:48:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:49:03", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T02:49:22", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T02:49:44", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-07T02:49:58", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-07T02:50:25", "event": "mission", "level": "info", "detail": "已发送：秘境#e"}
+{"ts": "2026-12-07T02:50:41", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T02:50:58", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T02:51:07", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-07T02:51:07", "event": "mission", "level": "info", "detail": "任务进度 2/3 未完成，立刻继续打下一只"}
+{"ts": "2026-12-07T02:51:18", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T02:51:34", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T02:52:02", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-07T02:52:11", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-07T02:52:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:52:36", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-07T02:52:47", "event": "mission", "level": "info", "detail": "已发送「提交任务」：任务完成你将事情交代给了【九黎战魂】。「三场精英,战魂才肯让路。」获得:金币×2"}
+{"ts": "2026-12-07T02:52:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:53:14", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-07T02:53:32", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：空），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-07T02:53:41", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:53:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T02:54:01", "event": "mission", "level": "info", "detail": "地点9 探索 3/3 已满，按路线前往#13"}
+{"ts": "2026-12-07T02:54:13", "event": "mission", "level": "info", "detail": "已发送：前往#13"}
+{"ts": "2026-12-07T03:00:10", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:06:06", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:06:18", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T03:06:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:06:46", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-07T03:06:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:07:13", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T03:07:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:07:43", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-07T03:07:52", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-07T03:08:01", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:08:21", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T03:08:43", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T03:08:59", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-07T03:09:03", "event": "mission", "level": "info", "detail": "血量 91655/916551 低于阈值，已发「回血」"}
+{"ts": "2026-12-07T03:09:11", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T03:09:24", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T03:09:32", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-07T03:09:41", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:09:48", "event": "mission", "level": "info", "detail": "地点13 探索 3/3 已满，按路线前往#11"}
+{"ts": "2026-12-07T03:10:00", "event": "mission", "level": "info", "detail": "已发送：前往#11"}
+{"ts": "2026-12-07T03:15:52", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:21:42", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:21:57", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T03:22:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:22:30", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T03:22:54", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-07T03:23:02", "event": "mission", "level": "info", "detail": "血量 91655/916551 低于阈值，已发「回血」"}
+{"ts": "2026-12-07T03:23:12", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T03:23:27", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T03:23:34", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-07T03:23:43", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:24:00", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T03:24:17", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-07T03:24:38", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:24:54", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T03:25:07", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:25:29", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-07T03:25:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:25:53", "event": "mission", "level": "info", "detail": "地点11 探索 3/3 已满，按路线前往#10"}
+{"ts": "2026-12-07T03:26:08", "event": "mission", "level": "info", "detail": "已发送：前往#10"}
+{"ts": "2026-12-07T03:32:44", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:39:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:39:33", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T03:39:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:40:14", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T03:40:37", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-07T03:40:44", "event": "mission", "level": "info", "detail": "血量 91655/916551 低于阈值，已发「回血」"}
+{"ts": "2026-12-07T03:40:53", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T03:41:08", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T03:41:15", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-07T03:41:23", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:41:40", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T03:41:55", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:42:11", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T03:42:31", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T03:42:42", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-07T03:42:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:43:10", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T03:43:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:43:33", "event": "mission", "level": "info", "detail": "地点10 探索 3/3 已满，按路线前往#14"}
+{"ts": "2026-12-07T03:43:45", "event": "mission", "level": "info", "detail": "已发送：前往#14"}
+{"ts": "2026-12-07T03:48:42", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:53:39", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:53:56", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T03:54:15", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:54:36", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-12-07T03:54:54", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#9"}
+{"ts": "2026-12-07T03:55:14", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T03:55:31", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-07T03:55:35", "event": "mission", "level": "info", "detail": "血量 91655/916551 低于阈值，已发「回血」"}
+{"ts": "2026-12-07T03:55:44", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T03:55:58", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T03:56:14", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-07T03:56:29", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-07T03:56:46", "event": "mission", "level": "info", "detail": "已发送：秘境#e"}
+{"ts": "2026-12-07T03:57:01", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T03:57:17", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T03:57:43", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-07T03:58:08", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-07T03:58:35", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:58:51", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T03:59:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:59:20", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-07T03:59:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T03:59:50", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T04:00:10", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-07T04:00:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T04:00:40", "event": "mission", "level": "info", "detail": "地点14 探索 3/3 已满，按路线前往#15"}
+{"ts": "2026-12-07T04:00:51", "event": "mission", "level": "info", "detail": "已发送：前往#15"}
+{"ts": "2026-12-07T04:07:10", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T04:13:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T04:13:40", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T04:13:58", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-07T04:14:02", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-07T04:14:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T04:14:28", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T04:14:42", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T04:15:00", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T04:15:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T04:15:40", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-07T04:15:44", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-07T04:15:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T04:16:09", "event": "mission", "level": "info", "detail": "地点15 探索 3/3 已满，按路线前往#17"}
+{"ts": "2026-12-07T04:16:20", "event": "mission", "level": "info", "detail": "已发送：前往#17"}
+{"ts": "2026-12-07T04:23:40", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T04:30:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T04:31:10", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T04:31:29", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-12-07T04:31:45", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#10"}
+{"ts": "2026-12-07T04:32:00", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T04:32:16", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-07T04:32:21", "event": "mission", "level": "info", "detail": "血量 91655/916551 低于阈值，已发「回血」"}
+{"ts": "2026-12-07T04:32:30", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T04:32:43", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T04:32:59", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-07T04:33:14", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-07T04:33:26", "event": "mission", "level": "info", "detail": "已发送：秘境#e"}
+{"ts": "2026-12-07T04:33:41", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T04:34:07", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T04:34:33", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-07T04:34:57", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-07T04:35:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T04:35:40", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T04:36:00", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-07T04:36:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T04:36:34", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T04:36:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T04:37:07", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-07T04:37:14", "event": "mission", "level": "info", "detail": "已发送「提交任务」：任务完成你将事情交代给了【北冥使者】。「北冥要珠,一枚。]获得:金币×1,200"}
+{"ts": "2026-12-07T04:37:23", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T04:37:41", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-07T04:37:58", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：空），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-07T04:38:07", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T04:38:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T04:38:28", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-12-07T04:38:28", "event": "mission", "level": "info", "detail": "地点17 探索 3/3 已满，按路线前往#19"}
+{"ts": "2026-12-07T04:38:40", "event": "mission", "level": "info", "detail": "已发送：前往#19"}
+{"ts": "2026-12-07T04:43:16", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T04:47:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T04:47:55", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-12-07T04:48:04", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T04:48:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T04:48:38", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T04:48:55", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T04:49:11", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T04:49:33", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T04:49:51", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-07T04:49:55", "event": "mission", "level": "info", "detail": "血量 91655/916551 低于阈值，已发「回血」"}
+{"ts": "2026-12-07T04:50:04", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-07T04:50:19", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-07T04:50:25", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-07T04:50:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T04:50:41", "event": "mission", "level": "info", "detail": "地点19 探索 3/3 已满，按路线前往#20"}
+{"ts": "2026-12-07T04:50:53", "event": "mission", "level": "info", "detail": "已发送：前往#20"}
+{"ts": "2026-12-07T05:03:36", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-07T05:03:36", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-07T05:03:36", "event": "log_upload", "status": "failed", "why": "找不到 git", "instance": "好运气", "files": 10, "committed": false}
+{"ts": "2026-12-07T05:04:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T05:05:15", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-07T05:05:19", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "ocr", "confirm": {"ok": false, "matched_text": false, "attempts": 0, "composer": "", "note": "超时未确认，请人工核对"}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261207\\050519-after-wealth_snapshot.png"}
+{"ts": "2026-12-07T05:05:35", "event": "reply", "task": "wealth_snapshot", "blob": "aaa.群管理玉帝:公告已发布(共3条)> 315条新消息 @hygge 【hygge】与【康】开始双修 基础最长12小时(合道契可延长至24/36/48小时);亲密度991,026 双修基础500万经验/时;亲密度经验+991%(无上限);金币+100%(上限100%) 宗门经验加成:你+18%/对方+18% 发送【结束双修】结算(结束方消耗合道契) 05:04 秘境 黑神话星辰 @好运气 神界秘境 界域:神界·九天神域·雷霆天宫 地点:【天罡战魂殿】(20)★★★★★ 战魂殿门开,十方镇魂的气息扑面而来。 本地探索:0/3 坐骑速度:400 境内无时限 【北冥使者】任务已完成 【前往#编号】【探索地点】【秘境地图】【离开秘境】 财富 黑神话星辰 @好运气 ======我的财富=== 金币:71,136,551 钻石:75 精粹:5 轮回石:0/0", "winner_hint": null, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261207\\050534-reply-wealth_snapshot.png", "parsed": {"金币": 71136551, "钻石": 75, "轮回石额度": 0, "轮回石数量": 0}}
+{"ts": "2026-12-07T05:05:38", "event": "task_fire", "task": "wealth_snapshot", "status": "sent", "why": null}
+{"ts": "2026-12-07T05:06:04", "event": "worldboss_probe", "status": "alive", "raw": "黑神话星辰@好运气群内boss战进行中【每日魔王】生命:9847851/10000000发送【boss#a】或【boss#q/w/e】参与战斗(若你正在打自己的怪,会优先打自己的战斗)"}
+{"ts": "2026-12-07T05:06:05", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261207\\050604-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-07T05:06:05", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-07T05:06:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T05:06:50", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261207\\050649-after-dungeon_loop.png", "status": "skipped", "why": "副本中 5.0/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-07T05:06:51", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-07T05:06:53", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 5.0/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-07T05:07:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T05:08:44", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261207\\050843-after-hehuan_mozhu.png", "status": "skipped", "why": "召唤回复读不出，跳过本轮攻击"}
+{"ts": "2026-12-07T05:08:45", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-12-07T05:08:47", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "召唤回复读不出，跳过本轮攻击"}
+{"ts": "2026-12-07T05:08:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T05:09:27", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261207\\050927-after-dungeon_close.png", "status": "skipped", "why": "副本中 5.0/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-07T05:09:29", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-12-07T05:09:30", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "副本中 5.0/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-07T05:09:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T05:10:05", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-12-07T05:10:05", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-07T05:10:07", "event": "daguai_pre", "step": "dual_end", "command": "结束双修", "ok": false, "raw": ""}
+{"ts": "2026-12-07T05:10:15", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T05:12:05", "event": "daguai_pre", "step": "enter", "command": "进入副本#10", "layer": 10, "ok": false, "note": "角色等级 104 → 第 10 层", "retried": "", "raw": ""}
+{"ts": "2026-12-07T05:12:10", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T05:12:33", "event": "daguai_summon", "ok": false, "summoned": false, "raw": ""}
+{"ts": "2026-12-07T05:12:34", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261207\\051233-after-daguai.png", "status": "skipped", "command": "打怪", "summoned": false, "skills": [], "why": "打怪指令未确认发出，本轮不计次数，下轮重试"}
+{"ts": "2026-12-07T05:12:36", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-12-07T05:12:37", "event": "task_fire", "task": "daguai", "status": "skipped", "why": "打怪指令未确认发出，本轮不计次数，下轮重试"}
+{"ts": "2026-12-07T05:12:45", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T05:13:21", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261207\\051320-after-progress_probe.png", "status": "sent", "daguai": 0, "daguai_cap": 8, "hehuan": 0, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-12-07T05:13:21", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
+{"ts": "2026-12-07T05:13:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T05:13:41", "event": "mission", "level": "win", "detail": "自愈成功：「探索地点」后状态已恢复，回到正常流程"}
+{"ts": "2026-12-07T05:13:58", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-07T05:14:34", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：空），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-07T05:15:53", "event": "worldboss_heal", "hp": [91655, 916551], "raw": "黑神话星辰@好运气======我的状态===副本探索中持续时长5小时7分钟自当前血量:91655/916551开始时间:12/0700:06:36i打怪冷却28分10秒世界boss:今日已进攻1/24场双倍经验卡生效中(剩余32小时13分钟)"}
+{"ts": "2026-12-07T05:15:54", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261207\\051553-after-worldboss_loop.png", "status": "stopped", "why": "已点停止"}
+{"ts": "2026-12-07T05:15:57", "event": "task_fire", "task": "worldboss_loop", "status": "stopped", "why": "已点停止"}
+{"ts": "2026-12-07T05:16:00", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境（秘境当前动作收尾中）"}
+{"ts": "2026-12-07T05:16:07", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：发送前微信窗口不在前台，已放弃操作"}
+{"ts": "2026-12-07T05:16:07", "event": "mission", "level": "error", "detail": "动作失败：发送前微信窗口不在前台，已放弃操作"}
+{"ts": "2026-12-07T05:16:48", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-07T05:16:48", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-07T05:16:49", "event": "log_upload", "status": "failed", "why": "找不到 git", "instance": "好运气", "files": 10, "committed": false}
+{"ts": "2026-12-07T05:17:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T05:18:26", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261207\\051825-after-dungeon_loop.png", "status": "skipped", "why": "副本中 5.2/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-07T05:18:29", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 5.2/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-07T05:18:31", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-07T05:18:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T05:19:19", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-07T05:19:37", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：空），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-07T05:19:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T05:20:21", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境（秘境当前动作收尾中）"}
+{"ts": "2026-12-07T05:20:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T05:20:31", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-07T05:26:08", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-07T05:26:08", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
