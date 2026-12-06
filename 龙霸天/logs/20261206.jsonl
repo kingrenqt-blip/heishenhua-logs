@@ -4549,3 +4549,10 @@
 {"ts": "2026-12-06T22:16:17", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
 {"ts": "2026-12-06T22:16:18", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
 {"ts": "2026-12-06T22:16:33", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:17:14", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:17:21", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261206/221718-after-worldboss_loop.png", "status": "skipped", "why": "召唤查询 38 秒前刚发过"}
+{"ts": "2026-12-06T22:17:21", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤查询 38 秒前刚发过"}
+{"ts": "2026-12-06T22:17:43", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-06T22:18:04", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:18:34", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-06T22:18:34", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
