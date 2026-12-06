@@ -25613,3 +25613,7 @@ subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '39806',
 [00:47:23] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
 [00:48:01] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
 [00:48:18] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[00:48:29] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[00:48:55] 已发送：秘境
+[00:49:20] 发「秘境」没读到状态回复（1/5）
+[00:50:36] 已发送：秘境
