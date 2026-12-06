@@ -4799,3 +4799,5 @@
 {"ts": "2026-12-06T23:17:21", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
 {"ts": "2026-12-06T23:17:39", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-06T23:17:39", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-06T23:21:59", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-06T23:21:59", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
