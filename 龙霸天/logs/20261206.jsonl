@@ -4556,3 +4556,108 @@
 {"ts": "2026-12-06T22:18:04", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
 {"ts": "2026-12-06T22:18:34", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-06T22:18:34", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-06T22:18:35", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:18:35", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-06T22:18:36", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-06T22:18:57", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 9, "committed": true}
+{"ts": "2026-12-06T22:19:02", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:19:29", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:19:57", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:20:25", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-06T22:20:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-06T22:20:47", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:21:14", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:21:42", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:22:09", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:22:22", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-06T22:22:23", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-06T22:22:25", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:22:26", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261206/222224-after-worldboss_loop.png", "status": "skipped", "why": "召唤查询 344 秒前刚发过"}
+{"ts": "2026-12-06T22:22:26", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤查询 344 秒前刚发过"}
+{"ts": "2026-12-06T22:22:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:23:20", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:23:47", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:24:15", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:24:42", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:25:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-06T22:25:38", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-12-06T22:25:53", "event": "mission", "level": "warn", "detail": "传送阵入口未确认（回复：空），仍按用户规则挑战镇魂"}
+{"ts": "2026-12-06T22:25:56", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261206/222555-after-dungeon_loop.png", "status": "skipped", "phase": "waiting_dual", "steps": [{"command": "双修", "ok": true, "verified": "ocr"}], "why": "本号已退出副本，等待对方结束副本；双修仍被占用"}
+{"ts": "2026-12-06T22:25:57", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "本号已退出副本，等待对方结束副本；双修仍被占用"}
+{"ts": "2026-12-06T22:25:58", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-06T22:26:12", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:26:40", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:27:07", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:27:35", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:28:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-06T22:28:15", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261206/222813-after-worldboss_loop.png", "status": "skipped", "why": "召唤查询 33 秒前刚发过"}
+{"ts": "2026-12-06T22:28:15", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤查询 33 秒前刚发过"}
+{"ts": "2026-12-06T22:28:37", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261206/222835-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（0.0/12h）（已按游戏状态纠正本地记录）"}
+{"ts": "2026-12-06T22:28:37", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（0.0/12h）（已按游戏状态纠正本地记录）"}
+{"ts": "2026-12-06T22:28:38", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-06T22:28:39", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-06T22:28:40", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-06T22:28:55", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:29:23", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:29:50", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:30:18", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:30:45", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:31:12", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:31:40", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:32:08", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:32:36", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:33:03", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:33:31", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:33:38", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261206/223336-after-worldboss_loop.png", "status": "skipped", "why": "召唤查询 356 秒前刚发过"}
+{"ts": "2026-12-06T22:33:38", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤查询 356 秒前刚发过"}
+{"ts": "2026-12-06T22:33:55", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-06T22:34:00", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261206/223358-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-06T22:34:00", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-06T22:34:14", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-06T22:34:18", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261206/223416-after-progress_probe.png", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-06T22:34:18", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-06T22:34:36", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:35:04", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:35:31", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:35:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-06T22:36:22", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-06T22:36:40", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261206/223639-after-dungeon_loop.png", "status": "skipped", "phase": "waiting_dual", "steps": [{"command": "双修", "ok": true, "verified": "ocr"}], "why": "打怪/合欢当天都做完，只等双修；双修仍被占用，等待对方结束副本"}
+{"ts": "2026-12-06T22:36:40", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "打怪/合欢当天都做完，只等双修；双修仍被占用，等待对方结束副本"}
+{"ts": "2026-12-06T22:36:53", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:37:21", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:37:49", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:38:16", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:38:44", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:39:24", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:39:31", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261206/223928-after-worldboss_loop.png", "status": "skipped", "why": "召唤查询 39 秒前刚发过"}
+{"ts": "2026-12-06T22:39:31", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤查询 39 秒前刚发过"}
+{"ts": "2026-12-06T22:39:51", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:40:19", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:40:47", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:41:14", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:41:42", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:42:10", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:42:38", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:43:06", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:43:34", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-06T22:44:15", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-06T22:44:30", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-06T22:44:33", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261206/224432-after-dungeon_close.png", "status": "skipped", "phase": "waiting_dual", "steps": [{"command": "双修", "ok": true, "verified": "ocr"}], "why": "本号已退出副本，等待对方结束副本；双修仍被占用"}
+{"ts": "2026-12-06T22:44:33", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "本号已退出副本，等待对方结束副本；双修仍被占用"}
+{"ts": "2026-12-06T22:44:34", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-06T22:44:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-06T22:44:49", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-12-06T22:44:50", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境"}
+{"ts": "2026-12-06T22:44:53", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261206/224452-after-worldboss_loop.png", "status": "skipped", "why": "召唤查询 363 秒前刚发过"}
+{"ts": "2026-12-06T22:44:53", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤查询 363 秒前刚发过"}
+{"ts": "2026-12-06T22:47:45", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-06T22:47:45", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-06T22:47:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-06T22:48:14", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "ocr", "confirm": {"ok": true, "matched_text": true, "attempts": 1}, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261206/224813-after-wealth_snapshot.png"}
+{"ts": "2026-12-06T22:48:23", "event": "reply", "task": "wealth_snapshot", "blob": "@龙霸天 ^26条新消息 啊太古龙界秘境 界域:太古龙界•万古龙域•东海龙宫 地点:【深海遗迹】(10)大大大六六 深海遗迹屋脊露出水面,门朝下。 本地探索:2/3 坐骑速度:428 境内无时限 【百鬼使者】探索百鬼坡(0/1) 提示:前往【寒龙洞】(12),抵达即可完成探访 完成后【提交任务】,或【放弃任务】 【提交任务】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境】 财富 神话-凌阙 @龙霸天 ======我的财富==== 5金市:10,275,539 钻石:9,281 精粹:2 c轮回石:0/0 副本经验加成0%", "winner_hint": null, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261206/224823-reply-wealth_snapshot.png", "parsed": {"金币": 10275539, "钻石": 9281, "轮回石额度": 0, "轮回石数量": 0}}
+{"ts": "2026-12-06T22:48:24", "event": "task_fire", "task": "wealth_snapshot", "status": "sent", "why": null}
+{"ts": "2026-12-06T22:48:36", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-06T22:49:12", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-06T22:49:27", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-06T22:49:31", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261206/224929-after-dungeon_loop.png", "status": "skipped", "phase": "waiting_dual", "steps": [{"command": "双修", "ok": true, "verified": "ocr"}], "why": "本号已退出副本，等待对方结束副本；双修仍被占用"}
+{"ts": "2026-12-06T22:49:31", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "本号已退出副本，等待对方结束副本；双修仍被占用"}
