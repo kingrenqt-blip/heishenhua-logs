@@ -26521,3 +26521,31 @@ subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '495', '
 [15:18:53] 已发送：秘境
 [15:19:23] 已发送：接受任务
 [15:19:31] 接受任务（所有任务都不放弃）
+[15:19:50] 已发送：秘境
+[15:20:06] 发「秘境」没读到状态回复（1/5）
+[15:20:22] 已发送：秘境
+[15:21:19] 已发送：探索地点
+[15:21:39] 已发送：秘境
+[15:22:00] 已发送：接受任务
+[15:22:10] 接受任务（所有任务都不放弃）
+[15:23:31] 已发送：秘境
+[15:25:18] 发「秘境」没读到状态回复（1/5）
+[15:25:35] 已发送：秘境
+[15:25:51] 发「秘境」没读到状态回复（2/5）
+[15:26:03] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[15:27:58] 已发送：秘境
+[15:29:12] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[15:30:13] 已发送：秘境
+[15:31:05] 发「秘境」没读到状态回复（3/5）
+[15:31:21] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[15:32:15] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[15:34:23] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[15:35:52] 已发送：秘境
+[15:36:19] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[15:36:30] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[15:36:49] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[15:37:17] 已发送：秘境
+[15:37:24] 状态回复未识别：【慈肌便者】完成地点探索×3(0/3)
+[15:38:14] 已发送：秘境
+[15:38:21] 状态回复未识别：@龙霸天======我的财富====金币:15,370,768钻石:1,281精粹:2〇轮回石:0/0副本经验加成0%蓝
+[15:39:14] 已发送：秘境
