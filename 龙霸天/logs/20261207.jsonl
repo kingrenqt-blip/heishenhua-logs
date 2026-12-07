@@ -1597,3 +1597,11 @@
 {"ts": "2026-12-07T15:39:19", "event": "task_error", "task": "progress_probe", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
 {"ts": "2026-12-07T15:39:31", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-07T15:39:31", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-07T15:39:51", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 10, "committed": true}
+{"ts": "2026-12-07T15:39:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T15:41:00", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/154059-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（9.8/12h）"}
+{"ts": "2026-12-07T15:41:00", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（9.8/12h）"}
+{"ts": "2026-12-07T15:41:21", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-07T15:43:39", "event": "ui", "action": "mission", "detail": "秘境任务已在运行"}
+{"ts": "2026-12-07T15:45:03", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-07T15:45:03", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
