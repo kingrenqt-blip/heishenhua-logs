@@ -1804,3 +1804,8 @@
 {"ts": "2026-12-07T18:18:20", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
 {"ts": "2026-12-07T18:19:40", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-07T18:19:40", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-07T18:19:54", "event": "restore_window", "ok": true, "detail": "reveal: 已激活微信"}
+{"ts": "2026-12-07T18:20:05", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 10, "committed": true}
+{"ts": "2026-12-07T18:20:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T18:21:32", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-07T18:21:32", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
