@@ -1845,3 +1845,432 @@
 {"ts": "2026-12-07T18:41:48", "event": "sched_crash", "why": "TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '495', '/var/folders/_j/6j9y_jf52c17vjkcgxfs7tp40000gn/T/wxmacro_cap_qd0_amca.png']' timed out after 15 seconds"}
 {"ts": "2026-12-07T18:53:42", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-07T18:53:42", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-07T18:53:51", "event": "ui", "action": "mission", "detail": "秘境任务已在运行"}
+{"ts": "2026-12-07T18:53:56", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 10, "committed": true}
+{"ts": "2026-12-07T18:54:06", "event": "mission", "level": "error", "detail": "未预期异常：TimeoutExpired(['screencapture', '-x', '-R', '540,99,1175,811', '/var/folders/_j/6j9y_jf52c17vjkcgxfs7tp40000gn/T/wxmacro_scr_dekmmp3a.png'], 15)\nTraceback (most recent call last):\n  File \"/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py\", line 1932, in _run\n    self._step()\n    ~~~~~~~~~~^^\n  File \"/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py\", line 2053, in _step\n    b = self.send_wait(\"秘境\", accept=_accept_status, allow_stale=True)\n        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py\", line 1838, in send_wait\n    self._type(text)\n    ~~~~~~~~~~^^^^^^\n  File \"/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py\", line 1804, in _type\n    win, img, scale = scheduler.prepare(self.cfg, None)\n                      ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/scheduler.py\", line 1523, in prepare\n    return _prepare_unlocked(cfg, state, pin)\n  File \"/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/scheduler.py\", line 1568, in _prepare_unlocked\n    img = capture.capture(win)\n  File \"/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/capture.py\", line 271, in capture\n    return _capture_by_rect(win)\n  File \"/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/capture.py\", line 318, in _capture_by_rect\n    proc = subprocess.run(\n        [\"screencapture\", \"-x\", \"-R\", rect, path],\n        capture_output=True,\n        timeout=SCREENCAP_TIMEOUT,\n    )\n  File \"/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py\", line 556, in run\n    stdout, stderr = process.communicate(input, timeout=timeout)\n                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py\", line 1222, in communicate\n    stdout, stderr = self._communicate(input, endtime, timeout)\n                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py\", line 2155, in _communicate\n    self._check_timeout(endtime, orig_timeout, stdout, stderr)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py\", line 1269, in _check_timeout\n    raise TimeoutExpired(\n    ...<2 lines>...\n            stderr=b''.join(stderr_seq) if stderr_seq else None)\nsubprocess.TimeoutExpired: Command '['screencapture', '-x', '-R', '540,99,1175,811', '/var/folders/_j/6j9y_jf52c17vjkcgxfs7tp40000gn/T/wxmacro_scr_dekmmp3a.png']' timed out after 15 seconds\n"}
+{"ts": "2026-12-07T18:56:10", "event": "mission", "level": "info", "detail": "已发送：今日秘境收益"}
+{"ts": "2026-12-07T18:56:35", "event": "mission", "level": "warn", "detail": "消息区只读到 orphan-fallback 的回复，不是发给我（@龙霸天）的，已跳过"}
+{"ts": "2026-12-07T18:56:35", "event": "mission", "level": "warn", "detail": "「今日秘境收益」没读到回复（控制台手动），跳过这条查询"}
+{"ts": "2026-12-07T18:58:58", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/185850-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（0.9/12h）"}
+{"ts": "2026-12-07T18:58:58", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（0.9/12h）"}
+{"ts": "2026-12-07T19:01:58", "event": "worldboss_attack", "commands": ["boss#e", "boss#w"], "count": 64, "parsed": {"status": "alive", "hp": 3974774, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@龙霸天【狮子吼】造成564956点伤害!兴暴击!2佛教【六字箴言】暴击后伤害×153%(110%~200%)(564956点)敌人:3974774/10000000你:179051/179051你对boss累计伤害:4048184(67.2%)19:01@龙霸天x【伏魔掌】造成538883点伤害!光暴击!佛教【六字箴言】暴击后伤害×148%(110%~200%)(538883点)敌人:3435891/10000000你:179051/179051il你对boss累计伤害:4587067(69.9%)"}
+{"ts": "2026-12-07T19:02:06", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/190158-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w", "hp": 3974774, "count": 64}
+{"ts": "2026-12-07T19:02:06", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-12-07T19:02:11", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/190201-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-07T19:02:11", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-07T19:02:11", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:02:11", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:02:11", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:02:11", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:02:45", "event": "auto_switch", "task": "luandou_a", "target": "部落常驻", "ok": true, "title": "百级群(64)部落常驻黑神话186目、部落常驻俞禁黄赌毒百级群"}
+{"ts": "2026-12-07T19:06:25", "event": "luandou", "action": "fire", "fired": [{"skill": "a", "ok": false}, {"skill": "q", "ok": true}, {"skill": "w", "ok": false}, {"skill": "e", "ok": false}], "cooling": [], "round": 1, "reply": ""}
+{"ts": "2026-12-07T19:06:29", "event": "routine", "task": "luandou_a", "routine": "luandou", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/190625-after-luandou_a.png", "status": "sent", "fired": [{"skill": "a", "ok": false}, {"skill": "q", "ok": true}, {"skill": "w", "ok": false}, {"skill": "e", "ok": false}], "cooling": [], "why": "已连发 乱斗#a、乱斗#q、乱斗#w、乱斗#e"}
+{"ts": "2026-12-07T19:06:29", "event": "task_fire", "task": "luandou_a", "status": "sent", "why": "已连发 乱斗#a、乱斗#q、乱斗#w、乱斗#e"}
+{"ts": "2026-12-07T19:06:29", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:06:29", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:06:29", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:06:29", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:06:29", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:06:29", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:06:37", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:06:37", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:06:37", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:06:37", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:06:37", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:06:37", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:06:43", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:06:43", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:06:43", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:06:43", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:06:43", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:06:43", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:06:50", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:06:50", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:06:50", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:06:50", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:06:50", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:06:50", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:06:55", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:06:55", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:06:55", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:06:55", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:06:55", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:06:55", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:02", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:07:02", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:02", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:07:02", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:07:02", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:02", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:07:02", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:02", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:08", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:07:08", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:08", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:07:08", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:07:08", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:08", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:07:08", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:08", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:12", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:07:12", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:12", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:07:12", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:07:12", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:12", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:07:12", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:12", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:16", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:07:16", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:16", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:07:16", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:07:16", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:16", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:07:16", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:16", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:21", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:07:21", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:21", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:07:21", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:07:21", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:21", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:07:21", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:21", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:25", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:07:25", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:25", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:07:25", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:07:25", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:25", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:07:25", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:26", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:30", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:07:30", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:30", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:07:30", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:07:30", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:30", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:07:30", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:31", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:35", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:07:35", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:36", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:07:36", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:07:36", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:36", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:07:36", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:36", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:40", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:07:40", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:40", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:07:40", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:07:40", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:40", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:07:40", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:40", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:46", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:07:46", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:47", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:07:47", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:07:47", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:47", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:07:47", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:47", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:53", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:07:53", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:53", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:07:53", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:07:53", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:53", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:07:53", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:53", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:59", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:07:59", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:59", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:07:59", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:07:59", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:59", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:07:59", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:07:59", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:08:05", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:08:05", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:08:05", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:08:05", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:08:05", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:08:05", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:08:05", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:08:05", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:08:11", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:08:11", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:08:11", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:08:11", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:08:11", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:08:11", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:08:11", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:08:11", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:08:17", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:08:17", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:08:17", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:08:17", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:08:17", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:08:17", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:08:17", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:08:17", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:08:23", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:08:23", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:08:23", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:08:23", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:08:23", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:08:23", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:08:23", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:08:23", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:08:29", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:08:29", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:08:29", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:08:29", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:09:46", "event": "luandou", "action": "fire", "fired": [{"skill": "a", "ok": false}], "cooling": ["q", "w", "e"], "round": 2, "reply": ""}
+{"ts": "2026-12-07T19:09:51", "event": "routine", "task": "luandou_a", "routine": "luandou", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/190946-after-luandou_a.png", "status": "failed", "why": "技能连发一条都没发出去（输入框校验失败）"}
+{"ts": "2026-12-07T19:09:51", "event": "task_fire", "task": "luandou_a", "status": "failed", "why": "技能连发一条都没发出去（输入框校验失败）"}
+{"ts": "2026-12-07T19:09:51", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:09:51", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:09:51", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:09:51", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:09:51", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:09:51", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:09:58", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:09:58", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:09:58", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:09:58", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:09:58", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:09:58", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:09:58", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:09:58", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:09:58", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:09:58", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:02", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:10:02", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:02", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:10:02", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:10:02", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:02", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:10:02", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:02", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:10:02", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:02", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:06", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:10:06", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:06", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:10:06", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:10:06", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:06", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:10:06", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:06", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:10:06", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:06", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:12", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:10:12", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:12", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:10:12", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:10:12", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:12", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:10:12", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:12", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:10:12", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:12", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:17", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:10:17", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:18", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:10:18", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:10:18", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:18", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:10:18", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:18", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:10:18", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:18", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:23", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:10:23", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:23", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:10:23", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:10:23", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:23", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:10:23", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:23", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:10:23", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:24", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:29", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:10:29", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:29", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:10:29", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:10:29", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:29", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:10:29", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:29", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:10:29", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:29", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:34", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:10:34", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:34", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:10:34", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:10:34", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:34", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:34", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:10:34", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:35", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:10:35", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:39", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:10:39", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:39", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:10:39", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:10:39", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:39", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:10:39", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:39", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:10:39", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:39", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:44", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:10:44", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:44", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:10:44", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:10:44", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:44", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:10:44", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:44", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:10:44", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:44", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:47", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:10:47", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:47", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:10:47", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:10:47", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:47", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:10:47", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:47", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:10:47", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:47", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:51", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:10:51", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:51", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:10:51", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:10:51", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:51", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:10:51", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:51", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:10:51", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:51", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:56", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:10:56", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:56", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:10:56", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:10:56", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:56", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:10:56", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:56", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:10:56", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:10:56", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:01", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:11:01", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:01", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:11:01", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:11:01", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:01", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:11:01", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:01", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:11:01", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:01", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:05", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:11:05", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:05", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:11:05", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:11:05", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:05", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:11:05", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:05", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:11:05", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:05", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:08", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:11:08", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:08", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:11:08", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:11:08", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:08", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:11:08", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:08", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:11:08", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:08", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:13", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:11:13", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:13", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:11:13", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:11:13", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:13", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:11:13", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:13", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:11:13", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:13", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:20", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:11:20", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:20", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:11:20", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:11:20", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:20", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:11:20", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:20", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:11:20", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:20", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:25", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:11:25", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:25", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:11:25", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:11:25", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:25", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:11:25", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:25", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:11:25", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:25", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:29", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:11:29", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:30", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:11:30", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:11:30", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:30", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:11:30", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:30", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:11:30", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:30", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:34", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:11:34", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:34", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:11:34", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:11:34", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:34", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:11:34", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:34", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:11:34", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:34", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:38", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:11:38", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:38", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:11:38", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:11:38", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:38", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:11:38", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:38", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:11:38", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:38", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:42", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:11:42", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:42", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:11:42", "event": "luandou_priority", "task": "dungeon_loop"}
+{"ts": "2026-12-07T19:11:42", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:42", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-07T19:11:42", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:42", "event": "luandou_priority", "task": "progress_probe"}
+{"ts": "2026-12-07T19:11:42", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:42", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:47", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:11:47", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:11:47", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:11:47", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:15:08", "event": "luandou", "action": "fire", "fired": [{"skill": "a", "ok": false}, {"skill": "q", "ok": false}, {"skill": "w", "ok": false}, {"skill": "e", "ok": false}], "cooling": [], "round": 3, "reply": ""}
+{"ts": "2026-12-07T19:25:03", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-07T19:25:03", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
