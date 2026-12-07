@@ -1506,3 +1506,30 @@
 {"ts": "2026-12-08T04:31:43", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
 {"ts": "2026-12-08T04:31:45", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
 {"ts": "2026-12-08T04:31:52", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T04:31:56", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-08T04:31:56", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-08T04:32:04", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-08T04:32:05", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 11, "committed": true}
+{"ts": "2026-12-08T04:32:14", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T04:32:18", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-08T04:32:18", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-08T04:32:26", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-08T04:32:36", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T04:32:40", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-08T04:32:40", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-08T04:32:48", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-08T04:32:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T04:33:03", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-08T04:33:03", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-08T04:33:08", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-08T04:33:10", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-08T04:33:17", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T04:33:23", "event": "mission", "level": "info", "detail": "地点2 探索 3/3 已满，按路线前往#06"}
+{"ts": "2026-12-08T04:33:25", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-08T04:33:25", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-08T04:33:32", "event": "mission", "level": "info", "detail": "已发送：前往#06"}
+{"ts": "2026-12-08T04:33:47", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-08T04:33:47", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-08T04:33:47", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-08T04:34:10", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-08T04:34:10", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
