@@ -2274,3 +2274,20 @@
 {"ts": "2026-12-07T19:15:08", "event": "luandou", "action": "fire", "fired": [{"skill": "a", "ok": false}, {"skill": "q", "ok": false}, {"skill": "w", "ok": false}, {"skill": "e", "ok": false}], "cooling": [], "round": 3, "reply": ""}
 {"ts": "2026-12-07T19:25:03", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-07T19:25:03", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-07T19:25:07", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-07T19:25:08", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:25:08", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-07T19:25:08", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:30），其他任务让路"}
+{"ts": "2026-12-07T19:25:16", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 10, "committed": true}
+{"ts": "2026-12-07T19:25:17", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T19:25:17", "event": "mission", "level": "warn", "detail": "消息区只读到 orphan-fallback 的回复，不是发给我（@龙霸天）的，已跳过"}
+{"ts": "2026-12-07T19:25:17", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-07T19:25:18", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境"}
+{"ts": "2026-12-07T19:25:45", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境"}
+{"ts": "2026-12-07T19:26:25", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境"}
+{"ts": "2026-12-07T19:27:00", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境"}
+{"ts": "2026-12-07T19:27:05", "event": "luandou", "action": "fire", "fired": [{"skill": "a", "ok": false}, {"skill": "q", "ok": false}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "cooling": [], "round": 4, "reply": "\n"}
+{"ts": "2026-12-07T19:27:06", "event": "routine", "task": "luandou_a", "routine": "luandou", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/192705-after-luandou_a.png", "status": "sent", "fired": [{"skill": "a", "ok": false}, {"skill": "q", "ok": false}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "cooling": [], "why": "已连发 乱斗#a、乱斗#q、乱斗#w、乱斗#e"}
+{"ts": "2026-12-07T19:27:06", "event": "task_fire", "task": "luandou_a", "status": "sent", "why": "已连发 乱斗#a、乱斗#q、乱斗#w、乱斗#e"}
+{"ts": "2026-12-07T20:31:49", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-07T20:31:49", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
