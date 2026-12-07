@@ -2291,3 +2291,147 @@
 {"ts": "2026-12-07T19:27:06", "event": "task_fire", "task": "luandou_a", "status": "sent", "why": "已连发 乱斗#a、乱斗#q、乱斗#w、乱斗#e"}
 {"ts": "2026-12-07T20:31:49", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-07T20:31:49", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-07T20:31:56", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '3ii目门調~g<...q搜索chat-macro' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻']。已拒绝发送。"}
+{"ts": "2026-12-07T20:32:02", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 10, "committed": true}
+{"ts": "2026-12-07T20:32:08", "event": "restore_window", "ok": true, "detail": "reveal: 已激活微信"}
+{"ts": "2026-12-07T20:32:10", "event": "restore_window", "ok": true, "detail": "已通过 Dock 还原 '微信'"}
+{"ts": "2026-12-07T20:32:13", "event": "auto_switch", "task": "worldboss_loop", "target": "部落常驻", "ok": false, "why": "切群失败：左侧会话列表里没看到「部落常驻」（上下翻过列表也没有）"}
+{"ts": "2026-12-07T20:32:13", "event": "restore_window", "ok": true, "detail": "reveal: 已激活微信"}
+{"ts": "2026-12-07T20:32:13", "event": "guard_wrong_chat", "task": "worldboss_loop", "reason": "标题区没命中目标会话。识别到: '3ii目门調~g<...q搜索chat-macro' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203213-wrong-chat.png"}
+{"ts": "2026-12-07T20:32:13", "event": "task_fire", "task": "worldboss_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '3ii目门調~g<...q搜索chat-macro' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻']。已拒绝发送。"}
+{"ts": "2026-12-07T20:32:14", "event": "auto_switch", "task": "liujie_support", "target": "部落常驻", "ok": false, "why": "切群失败：左侧会话列表里没看到「部落常驻」（上下翻过列表也没有）"}
+{"ts": "2026-12-07T20:32:14", "event": "guard_wrong_chat", "task": "liujie_support", "reason": "标题区没命中目标会话。识别到: '3ii目门調~g<...q搜索chat-macro' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203214-wrong-chat.png"}
+{"ts": "2026-12-07T20:32:14", "event": "task_fire", "task": "liujie_support", "status": "refused", "why": "标题区没命中目标会话。识别到: '3ii目门調~g<...q搜索chat-macro' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻']。已拒绝发送。"}
+{"ts": "2026-12-07T20:32:15", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 38 个在屏窗口 / 全量 170 个窗口里都没找到 微信/WeChat：微信可能没登录，或在另一个 Space。，10 秒后重试"}
+{"ts": "2026-12-07T20:32:17", "event": "restore_window", "ok": true, "detail": "reveal: 已激活微信"}
+{"ts": "2026-12-07T20:32:19", "event": "task_error", "task": "wealth_snapshot", "why": "WindowNotFound: 在 38 个在屏窗口 / 全量 170 个窗口里都没找到 微信/WeChat：微信可能没登录，或在另一个 Space。"}
+{"ts": "2026-12-07T20:32:21", "event": "restore_window", "ok": true, "detail": "reveal: 已激活微信"}
+{"ts": "2026-12-07T20:32:23", "event": "task_error", "task": "dungeon_loop", "why": "WindowNotFound: 在 36 个在屏窗口 / 全量 168 个窗口里都没找到 微信/WeChat：微信可能没登录，或在另一个 Space。"}
+{"ts": "2026-12-07T20:32:24", "event": "restore_window", "ok": true, "detail": "reveal: 已激活微信"}
+{"ts": "2026-12-07T20:32:30", "event": "auto_switch", "task": "hehuan_mozhu", "target": "部落常驻", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-07T20:32:31", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '<空>' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻']。已拒绝发送。"}
+{"ts": "2026-12-07T20:32:31", "event": "guard_wrong_chat", "task": "hehuan_mozhu", "reason": "标题区没命中目标会话。识别到: '<空>' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203230-wrong-chat.png"}
+{"ts": "2026-12-07T20:32:31", "event": "task_fire", "task": "hehuan_mozhu", "status": "refused", "why": "标题区没命中目标会话。识别到: '<空>' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻']。已拒绝发送。"}
+{"ts": "2026-12-07T20:32:43", "event": "act_failed", "task": "dungeon_close", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203242-act-fail.png"}
+{"ts": "2026-12-07T20:32:43", "event": "task_fire", "task": "dungeon_close", "status": "failed", "why": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:32:48", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:32:48", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:32:59", "event": "act_failed", "task": "zhenling_awaken", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203259-act-fail.png"}
+{"ts": "2026-12-07T20:32:59", "event": "task_fire", "task": "zhenling_awaken", "status": "failed", "why": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:33:05", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:33:05", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:33:06", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203306-after-progress_probe.png", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-07T20:33:06", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-07T20:33:19", "event": "act_failed", "task": "worldboss_loop", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203319-act-fail.png"}
+{"ts": "2026-12-07T20:33:19", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:33:29", "event": "act_failed", "task": "liujie_support", "reason": "查六界应援榜失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:33:34", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:33:34", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:33:34", "event": "mission", "level": "warn", "detail": "自愈启动（连续动作失败：微信窗口不在前台（你可能正在用电脑），已放弃操作）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-07T20:33:44", "event": "act_failed", "task": "liujie_support", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:33:44", "event": "task_fire", "task": "liujie_support", "status": "failed", "why": "查我的阵营失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:33:49", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:33:49", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」异常：ActError('微信窗口不在前台（你可能正在用电脑），已放弃操作')，继续下一个"}
+{"ts": "2026-12-07T20:33:55", "event": "mission", "level": "error", "detail": "发送 '今日秘境收益' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:33:55", "event": "mission", "level": "warn", "detail": "查今日收益失败：微信窗口不在前台（你可能正在用电脑），已放弃操作（跳过）"}
+{"ts": "2026-12-07T20:33:55", "event": "mission", "level": "warn", "detail": "「今日秘境收益」没读到回复（控制台手动），跳过这条查询"}
+{"ts": "2026-12-07T20:34:01", "event": "mission", "level": "error", "detail": "发送 '探索地点' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:34:01", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」异常：ActError('微信窗口不在前台（你可能正在用电脑），已放弃操作')，继续下一个"}
+{"ts": "2026-12-07T20:34:04", "event": "act_failed", "task": "wealth_snapshot", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203403-act-fail.png"}
+{"ts": "2026-12-07T20:34:04", "event": "task_fire", "task": "wealth_snapshot", "status": "failed", "why": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:34:10", "event": "mission", "level": "error", "detail": "发送 '接受任务' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:34:10", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」异常：ActError('微信窗口不在前台（你可能正在用电脑），已放弃操作')，继续下一个"}
+{"ts": "2026-12-07T20:34:16", "event": "mission", "level": "error", "detail": "发送 '进入传送阵' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:34:16", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」异常：ActError('微信窗口不在前台（你可能正在用电脑），已放弃操作')，继续下一个"}
+{"ts": "2026-12-07T20:34:26", "event": "act_failed", "task": "dungeon_loop", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203425-act-fail.png"}
+{"ts": "2026-12-07T20:34:26", "event": "task_fire", "task": "dungeon_loop", "status": "failed", "why": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:34:31", "event": "mission", "level": "error", "detail": "发送 '挑战镇魂#1' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:34:31", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」异常：ActError('微信窗口不在前台（你可能正在用电脑），已放弃操作')，继续下一个"}
+{"ts": "2026-12-07T20:34:32", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203432-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-07T20:34:32", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-07T20:34:37", "event": "mission", "level": "error", "detail": "发送 '秘境试炼' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:34:37", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」异常：ActError('微信窗口不在前台（你可能正在用电脑），已放弃操作')，继续下一个"}
+{"ts": "2026-12-07T20:34:37", "event": "mission", "level": "warn", "detail": "自愈第 1 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-07T20:34:48", "event": "act_failed", "task": "dungeon_close", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203447-act-fail.png"}
+{"ts": "2026-12-07T20:34:48", "event": "task_fire", "task": "dungeon_close", "status": "failed", "why": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:35:01", "event": "act_failed", "task": "worldboss_loop", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203500-act-fail.png"}
+{"ts": "2026-12-07T20:35:01", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:35:10", "event": "act_failed", "task": "liujie_support", "reason": "查六界应援榜失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:35:15", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:35:15", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:35:25", "event": "act_failed", "task": "liujie_support", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:35:25", "event": "task_fire", "task": "liujie_support", "status": "failed", "why": "查我的阵营失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:35:30", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:35:30", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:35:34", "event": "act_failed", "task": "wealth_snapshot", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203534-act-fail.png"}
+{"ts": "2026-12-07T20:35:34", "event": "task_fire", "task": "wealth_snapshot", "status": "failed", "why": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:35:45", "event": "act_failed", "task": "dungeon_loop", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203545-act-fail.png"}
+{"ts": "2026-12-07T20:35:45", "event": "task_fire", "task": "dungeon_loop", "status": "failed", "why": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:35:50", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:35:50", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:36:02", "event": "act_failed", "task": "dungeon_close", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203601-act-fail.png"}
+{"ts": "2026-12-07T20:36:02", "event": "task_fire", "task": "dungeon_close", "status": "failed", "why": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:36:07", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:36:07", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:36:19", "event": "act_failed", "task": "worldboss_loop", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203618-act-fail.png"}
+{"ts": "2026-12-07T20:36:19", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:36:28", "event": "act_failed", "task": "liujie_support", "reason": "查六界应援榜失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:36:34", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:36:34", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:36:34", "event": "mission", "level": "warn", "detail": "自愈启动（连续动作失败：微信窗口不在前台（你可能正在用电脑），已放弃操作）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-07T20:36:43", "event": "act_failed", "task": "liujie_support", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:36:43", "event": "task_fire", "task": "liujie_support", "status": "failed", "why": "查我的阵营失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:36:48", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:36:48", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」异常：ActError('微信窗口不在前台（你可能正在用电脑），已放弃操作')，继续下一个"}
+{"ts": "2026-12-07T20:36:55", "event": "mission", "level": "error", "detail": "发送 '探索地点' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:36:55", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」异常：ActError('微信窗口不在前台（你可能正在用电脑），已放弃操作')，继续下一个"}
+{"ts": "2026-12-07T20:36:58", "event": "act_failed", "task": "wealth_snapshot", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203658-act-fail.png"}
+{"ts": "2026-12-07T20:36:58", "event": "task_fire", "task": "wealth_snapshot", "status": "failed", "why": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:37:04", "event": "mission", "level": "error", "detail": "发送 '接受任务' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:37:04", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」异常：ActError('微信窗口不在前台（你可能正在用电脑），已放弃操作')，继续下一个"}
+{"ts": "2026-12-07T20:37:11", "event": "mission", "level": "error", "detail": "发送 '进入传送阵' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:37:11", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」异常：ActError('微信窗口不在前台（你可能正在用电脑），已放弃操作')，继续下一个"}
+{"ts": "2026-12-07T20:37:21", "event": "act_failed", "task": "dungeon_loop", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203720-act-fail.png"}
+{"ts": "2026-12-07T20:37:21", "event": "task_fire", "task": "dungeon_loop", "status": "failed", "why": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:37:26", "event": "mission", "level": "error", "detail": "发送 '挑战镇魂#2' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:37:26", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」异常：ActError('微信窗口不在前台（你可能正在用电脑），已放弃操作')，继续下一个"}
+{"ts": "2026-12-07T20:37:32", "event": "mission", "level": "error", "detail": "发送 '秘境试炼' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:37:32", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」异常：ActError('微信窗口不在前台（你可能正在用电脑），已放弃操作')，继续下一个"}
+{"ts": "2026-12-07T20:37:32", "event": "mission", "level": "warn", "detail": "自愈第 2 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-07T20:37:42", "event": "act_failed", "task": "dungeon_close", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203742-act-fail.png"}
+{"ts": "2026-12-07T20:37:42", "event": "task_fire", "task": "dungeon_close", "status": "failed", "why": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:37:55", "event": "act_failed", "task": "worldboss_loop", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203755-act-fail.png"}
+{"ts": "2026-12-07T20:37:55", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:38:04", "event": "act_failed", "task": "liujie_support", "reason": "查六界应援榜失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:38:10", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:38:10", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:38:19", "event": "act_failed", "task": "liujie_support", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:38:19", "event": "task_fire", "task": "liujie_support", "status": "failed", "why": "查我的阵营失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:38:25", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:38:25", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:38:29", "event": "act_failed", "task": "wealth_snapshot", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203828-act-fail.png"}
+{"ts": "2026-12-07T20:38:29", "event": "task_fire", "task": "wealth_snapshot", "status": "failed", "why": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:38:40", "event": "act_failed", "task": "dungeon_loop", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203840-act-fail.png"}
+{"ts": "2026-12-07T20:38:40", "event": "task_fire", "task": "dungeon_loop", "status": "failed", "why": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:38:45", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:38:45", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:38:56", "event": "act_failed", "task": "dungeon_close", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203856-act-fail.png"}
+{"ts": "2026-12-07T20:38:56", "event": "task_fire", "task": "dungeon_close", "status": "failed", "why": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:39:02", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:39:02", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:39:13", "event": "act_failed", "task": "worldboss_loop", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203913-act-fail.png"}
+{"ts": "2026-12-07T20:39:13", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:39:22", "event": "act_failed", "task": "liujie_support", "reason": "查六界应援榜失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:39:27", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:39:27", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:39:27", "event": "mission", "level": "warn", "detail": "自愈启动（连续动作失败：微信窗口不在前台（你可能正在用电脑），已放弃操作）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-07T20:39:37", "event": "act_failed", "task": "liujie_support", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:39:37", "event": "task_fire", "task": "liujie_support", "status": "failed", "why": "查我的阵营失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:39:42", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:39:42", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」异常：ActError('微信窗口不在前台（你可能正在用电脑），已放弃操作')，继续下一个"}
+{"ts": "2026-12-07T20:39:47", "event": "mission", "level": "error", "detail": "发送 '探索地点' 失败：微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:39:47", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」异常：ActError('微信窗口不在前台（你可能正在用电脑），已放弃操作')，继续下一个"}
+{"ts": "2026-12-07T20:39:50", "event": "act_failed", "task": "wealth_snapshot", "reason": "微信窗口不在前台（你可能正在用电脑），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/203950-act-fail.png"}
+{"ts": "2026-12-07T20:39:50", "event": "task_fire", "task": "wealth_snapshot", "status": "failed", "why": "微信窗口不在前台（你可能正在用电脑），已放弃操作"}
+{"ts": "2026-12-07T20:39:52", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-07T20:39:52", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
