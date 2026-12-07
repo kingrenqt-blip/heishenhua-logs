@@ -1783,3 +1783,13 @@
 {"ts": "2026-12-07T18:15:52", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
 {"ts": "2026-12-07T18:16:42", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-07T18:16:42", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-07T18:16:44", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-07T18:16:44", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T18:16:55", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-07T18:16:59", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 10, "committed": true}
+{"ts": "2026-12-07T18:17:06", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T18:17:07", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-07T18:17:18", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-07T18:17:27", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T18:17:33", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-07T18:17:33", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
