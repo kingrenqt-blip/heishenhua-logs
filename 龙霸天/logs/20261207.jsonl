@@ -1774,3 +1774,12 @@
 {"ts": "2026-12-07T17:52:46", "event": "task_error", "task": "liujie_record", "why": "TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '495', '/var/folders/_j/6j9y_jf52c17vjkcgxfs7tp40000gn/T/wxmacro_cap_m1j5vy8m.png']' timed out after 15 seconds"}
 {"ts": "2026-12-07T18:06:56", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-07T18:06:56", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-07T18:07:09", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 10, "committed": true}
+{"ts": "2026-12-07T18:07:55", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T18:10:18", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-07T18:14:19", "event": "sent", "task": "liujie_support", "command": "应援道教#1000000", "verified": "ocr", "confirm": {"ok": false, "matched_text": false, "attempts": 1, "composer": "", "note": "超时未确认，请人工核对"}, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/181413-after-liujie_support.png"}
+{"ts": "2026-12-07T18:14:19", "event": "task_fire", "task": "liujie_support", "status": "sent-unconfirmed", "why": null}
+{"ts": "2026-12-07T18:15:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-07T18:15:52", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-07T18:16:42", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-07T18:16:42", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}

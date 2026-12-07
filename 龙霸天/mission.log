@@ -26791,3 +26791,7 @@ Traceback (most recent call last):
             stderr=b''.join(stderr_seq) if stderr_seq else None)
 subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '495', '/var/folders/_j/6j9y_jf52c17vjkcgxfs7tp40000gn/T/wxmacro_cap_ikvraz73.png']' timed out after 15 seconds
 
+[18:07:55] 已发送：秘境
+[18:10:18] 已发送：探索地点
+[18:15:29] 已发送：秘境
+[18:15:52] 发「秘境」没读到状态回复（1/5）
