@@ -26565,3 +26565,73 @@ subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '495', '
 [15:59:36] 没有可提交的任务（回执：@龙霸天x没有可提交的秘境任务。发送【接受任务】接取,或【放），忽略常驻「任务已完成」行
 [16:00:02] 已发送：秘境
 [16:00:29] 已发送：探索地点
+[16:18:02] 已发送：秘境
+[16:19:36] 已发送：接受任务
+[16:19:44] 接受任务（所有任务都不放弃）
+[16:20:05] 已发送：秘境
+[16:20:13] 地点4 探索 3/3 已满，按路线前往#08
+[16:21:07] 已发送：今日秘境#神界
+[16:21:15] 神界 全部探索完成（全⭐），离开切换界域
+[16:21:37] 已发送：离开秘境
+[16:22:11] 已发送：今日秘境收益
+[16:22:34] 消息区只读到 orphan-fallback 的回复，不是发给我（@龙霸天）的，已跳过
+[16:22:34] 「今日秘境收益」没读到回复（离开神界），跳过这条查询
+[16:22:34] 神界 → 逐件发升级阵法查缺哪个秘境（10 件：#10、#3、#1、#2、#4、#5、#6、#7、#8、#9）
+[16:23:00] 已发送：升级阵法#10
+[16:23:04] 升级阵法#10 → 需要前往 神界、道界
+[16:23:43] 已发送：升级阵法#3
+[16:23:51] 升级阵法#3 → 需要前往 佛界、妖界
+[16:24:53] 已发送：升级阵法#1
+[16:25:19] 升级阵法#1 → 需要前往 龙界
+[16:28:04] 已发送：升级阵法#2
+[16:36:12] 已发送：升级阵法#4
+[16:36:19] 升级阵法#4 → 需要前往 龙界、妖界
+[16:36:39] 已发送：升级阵法#5
+[16:36:43] 升级阵法#5 → 需要前往 神界
+[16:37:03] 已发送：升级阵法#6
+[16:37:06] 升级阵法#6 → 需要前往 巫界
+[16:37:26] 已发送：升级阵法#7
+[16:37:32] 升级阵法#7 → 需要前往 道界、巫界、妖界
+[16:37:53] 已发送：升级阵法#8
+[16:37:57] 升级阵法#8 → 需要前往 神界
+[16:38:32] 查升级阵法失败：CaptureError('截图失败（screencapture 退出码 1）：could not create image from window')（不影响探索）
+[16:38:32] 按阵法材料需求优先去 巫界（阵法还缺 161 件材料；探索完成，离开切换下一界域）
+[16:38:32] 切换界域 → 巫界（探索完成，离开切换下一界域）
+[16:38:39] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[16:38:54] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[16:59:37] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[17:00:03] 未预期异常：TimeoutExpired(['screencapture', '-x', '-o', '-l', '495', '/var/folders/_j/6j9y_jf52c17vjkcgxfs7tp40000gn/T/wxmacro_cap_jkxxfhw8.png'], 15)
+Traceback (most recent call last):
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 1929, in _run
+    self._seed_counts()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 3074, in _seed_counts
+    b = self.send_wait("今日秘境#%s" % name, accept=_accept_today,
+                       allow_stale=True)
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 1836, in send_wait
+    pre = self.reply_blob()
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 1766, in reply_blob
+    img = capture.capture(win)
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/capture.py", line 265, in capture
+    return _capture_by_window(win)
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/capture.py", line 293, in _capture_by_window
+    proc = subprocess.run(
+        ["screencapture", "-x", "-o", "-l", str(win.id), path],
+        capture_output=True,
+        timeout=SCREENCAP_TIMEOUT,
+    )
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 2155, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 1269, in _check_timeout
+    raise TimeoutExpired(
+    ...<2 lines>...
+            stderr=b''.join(stderr_seq) if stderr_seq else None)
+subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '495', '/var/folders/_j/6j9y_jf52c17vjkcgxfs7tp40000gn/T/wxmacro_cap_jkxxfhw8.png']' timed out after 15 seconds
+
