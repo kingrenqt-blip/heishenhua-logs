@@ -806,3 +806,22 @@
 {"ts": "2026-12-08T03:12:02", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
 {"ts": "2026-12-08T03:12:09", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-08T03:12:09", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-08T03:12:11", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-08T03:12:11", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-08T03:12:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T03:12:20", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 11, "committed": true}
+{"ts": "2026-12-08T03:12:20", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261208/031220-after-worldboss_loop.png", "status": "skipped", "why": "boss 已死，约 8 分钟后可再召唤"}
+{"ts": "2026-12-08T03:12:20", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "boss 已死，约 8 分钟后可再召唤"}
+{"ts": "2026-12-08T03:12:21", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261208/031221-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-08T03:12:21", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-08T03:12:29", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-08T03:12:44", "event": "daguai_pre", "step": "enter", "command": "", "ok": true, "note": "状态=副本探索中，跳过结束双修/进入副本前置"}
+{"ts": "2026-12-08T03:12:45", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：空），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-08T03:13:02", "event": "daguai_summon", "ok": true, "summoned": false, "raw": ""}
+{"ts": "2026-12-08T03:13:48", "event": "zhaixing_tower_done", "why": "已过 03:00，今日摘星任务停止", "floor": 8}
+{"ts": "2026-12-08T03:13:58", "event": "daguai_attack", "task": "daguai", "commands": ["boss#q", "boss#a"], "attempted": ["boss#e", "boss#w", "boss#q", "boss#a"], "cooling": [], "raw": ""}
+{"ts": "2026-12-08T03:13:58", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261208/031358-after-daguai.png", "status": "sent", "command": "打怪+boss#q,boss#a", "summoned": true, "skills": ["boss#q", "boss#a"], "cooling": []}
+{"ts": "2026-12-08T03:13:58", "event": "task_fire", "task": "daguai", "status": "sent", "why": null}
+{"ts": "2026-12-08T03:13:59", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T03:14:03", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-08T03:14:03", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
