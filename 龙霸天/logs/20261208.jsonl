@@ -633,3 +633,65 @@
 {"ts": "2026-12-08T02:42:10", "event": "mission", "level": "info", "detail": "已发送：秘境"}
 {"ts": "2026-12-08T02:42:23", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
 {"ts": "2026-12-08T02:42:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T02:42:45", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-08T02:42:45", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 11, "committed": true}
+{"ts": "2026-12-08T02:43:01", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261208/024300-after-dungeon_close.png", "status": "skipped", "why": "副本中 2.7/12h，打怪未完/合欢已完 未都做完"}
+{"ts": "2026-12-08T02:43:01", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "副本中 2.7/12h，打怪未完/合欢已完 未都做完"}
+{"ts": "2026-12-08T02:43:02", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-08T02:43:09", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T02:43:14", "event": "mission", "level": "info", "detail": "地点14 探索 3/3 已满，按路线前往#15"}
+{"ts": "2026-12-08T02:43:25", "event": "mission", "level": "info", "detail": "已发送：前往#15"}
+{"ts": "2026-12-08T02:43:45", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-08T02:45:03", "event": "worldboss_attack", "commands": ["boss#w"], "count": 47, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-08T02:45:04", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261208/024503-after-worldboss_loop.png", "status": "sent", "command": "boss#w", "count": 47, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-08T02:45:04", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-08T02:45:06", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "ocr", "confirm": {"ok": true, "matched_text": true, "attempts": 1}, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261208/024506-after-wealth_snapshot.png"}
+{"ts": "2026-12-08T02:45:17", "event": "reply", "task": "wealth_snapshot", "blob": "示例:进入秘境#佛界 ^8条新消息 须骑乘坐骑;每次进入消耗1张秘境通行令(金币商店1000万),落地1号地点,境 内无时限。每界每天仅可手动进入一次(当日已扫/已进过的界不可再进)。不占扫荡次 数。离开后再进须再耗令。 10.【秘境地图】 示例:秘境地图 列出当前路线相连地点、距离与坐骑耗时。 共15条,每页10条下一页:查指令#坐骑#2 boss#q boss#a 财富 神话-凌阙 @龙霸天 ======我的财富====== 5金市:8,572,973 钻石:9,281 精粹:2 己轮回石:0/0 副本经验加成0%", "winner_hint": null, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261208/024517-reply-wealth_snapshot.png", "parsed": {"金币": 8572973, "钻石": 9281, "轮回石额度": 0, "轮回石数量": 0}}
+{"ts": "2026-12-08T02:45:17", "event": "task_fire", "task": "wealth_snapshot", "status": "sent", "why": null}
+{"ts": "2026-12-08T02:48:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T02:48:20", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261208/024819-after-dungeon_loop.png", "status": "skipped", "why": "副本中 2.8/12h，打怪未完/合欢已完 未都做完"}
+{"ts": "2026-12-08T02:48:20", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 2.8/12h，打怪未完/合欢已完 未都做完"}
+{"ts": "2026-12-08T02:48:21", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-08T02:48:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T02:48:55", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-08T02:49:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T02:49:15", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-08T02:50:13", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-08T02:50:13", "event": "worldboss_with_zhaixing", "why": "摘星楼进行中，世界boss 按共用冷却池继续", "floor": 8}
+{"ts": "2026-12-08T02:50:19", "event": "routine", "task": "zhaixing_tower", "routine": "zhaixing_tower", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261208/025019-after-zhaixing_tower.png", "status": "sent-unconfirmed", "floor": 8, "why": "连续 3 轮摘星技能无回复，本轮停手（不锁当天，下一轮探状态再续）"}
+{"ts": "2026-12-08T02:50:19", "event": "task_fire", "task": "zhaixing_tower", "status": "sent-unconfirmed", "why": "连续 3 轮摘星技能无回复，本轮停手（不锁当天，下一轮探状态再续）"}
+{"ts": "2026-12-08T02:50:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T02:50:36", "event": "worldboss_probe", "status": "dead", "raw": "@龙霸天x世界boss召唤冷却中,剩余26分33秒"}
+{"ts": "2026-12-08T02:50:37", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261208/025036-after-worldboss_loop.png", "status": "sent", "probe": "dead", "why": "boss 已死/冷却中，30 分钟后召唤"}
+{"ts": "2026-12-08T02:50:37", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 已死/冷却中，30 分钟后召唤"}
+{"ts": "2026-12-08T02:50:38", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-08T02:50:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T02:50:59", "event": "mission", "level": "info", "detail": "已发送：提交物品"}
+{"ts": "2026-12-08T02:51:04", "event": "mission", "level": "info", "detail": "上交任务 灵息草×20：背包 331 ≥ 20，已发送「提交物品」"}
+{"ts": "2026-12-08T02:51:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T02:51:25", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-08T02:51:30", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：@龙霸天x没有可提交的秘境任务。发送【接受任务】接取,或【放），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-08T02:51:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T02:51:49", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-08T02:51:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T02:52:10", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-12-08T02:52:20", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#5"}
+{"ts": "2026-12-08T02:52:33", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-08T02:52:46", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-08T02:52:56", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-08T02:53:10", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-08T02:53:22", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-08T02:53:28", "event": "mission", "level": "warn", "detail": "秘境战败：气血 0，被传送回，停手等回血"}
+{"ts": "2026-12-08T02:53:35", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-08T02:53:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T02:53:58", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-08T02:54:03", "event": "mission", "level": "info", "detail": "气血恢复到 179051/179051，继续战斗"}
+{"ts": "2026-12-08T02:54:11", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-08T02:54:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T02:54:26", "event": "mission", "level": "info", "detail": "地点15 探索 3/3 已满，按路线前往#17"}
+{"ts": "2026-12-08T02:54:36", "event": "mission", "level": "info", "detail": "已发送：前往#17"}
+{"ts": "2026-12-08T02:54:52", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-08T02:54:54", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261208/025453-after-worldboss_loop.png", "status": "skipped", "why": "boss 已死，约 25 分钟后可再召唤"}
+{"ts": "2026-12-08T02:54:54", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "boss 已死，约 25 分钟后可再召唤"}
+{"ts": "2026-12-08T02:57:30", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-08T02:57:30", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
