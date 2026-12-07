@@ -26360,3 +26360,123 @@ Traceback (most recent call last):
             stderr=b''.join(stderr_seq) if stderr_seq else None)
 subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '495', '/var/folders/_j/6j9y_jf52c17vjkcgxfs7tp40000gn/T/wxmacro_cap_s57_pvbr.png']' timed out after 15 seconds
 
+[14:38:56] 微信不在屏幕上，Dock 还原：已通过 Dock 还原 '微信'
+[14:39:42] 未预期异常：TimeoutExpired(['screencapture', '-x', '-o', '-l', '495', '/var/folders/_j/6j9y_jf52c17vjkcgxfs7tp40000gn/T/wxmacro_cap_4n21kh2m.png'], 15)
+Traceback (most recent call last):
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 1932, in _run
+    self._step()
+    ~~~~~~~~~~^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 2053, in _step
+    b = self.send_wait("秘境", accept=_accept_status, allow_stale=True)
+        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 1838, in send_wait
+    self._type(text)
+    ~~~~~~~~~~^^^^^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 1804, in _type
+    win, img, scale = scheduler.prepare(self.cfg, None)
+                      ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/scheduler.py", line 1523, in prepare
+    return _prepare_unlocked(cfg, state, pin)
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/scheduler.py", line 1554, in _prepare_unlocked
+    img = capture.capture(win)
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/capture.py", line 261, in capture
+    proc = subprocess.run(
+        ["screencapture", "-x", "-o", "-l", str(win.id), path],
+        capture_output=True,
+        timeout=SCREENCAP_TIMEOUT,
+    )
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 2155, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 1269, in _check_timeout
+    raise TimeoutExpired(
+    ...<2 lines>...
+            stderr=b''.join(stderr_seq) if stderr_seq else None)
+subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '495', '/var/folders/_j/6j9y_jf52c17vjkcgxfs7tp40000gn/T/wxmacro_cap_4n21kh2m.png']' timed out after 15 seconds
+
+[14:40:46] 未预期异常：TimeoutExpired(['screencapture', '-x', '-o', '-l', '495', '/var/folders/_j/6j9y_jf52c17vjkcgxfs7tp40000gn/T/wxmacro_cap_3ot7308a.png'], 15)
+Traceback (most recent call last):
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 1932, in _run
+    self._step()
+    ~~~~~~~~~~^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 2053, in _step
+    b = self.send_wait("秘境", accept=_accept_status, allow_stale=True)
+        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 1836, in send_wait
+    pre = self.reply_blob()
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 1766, in reply_blob
+    img = capture.capture(win)
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/capture.py", line 261, in capture
+    proc = subprocess.run(
+        ["screencapture", "-x", "-o", "-l", str(win.id), path],
+        capture_output=True,
+        timeout=SCREENCAP_TIMEOUT,
+    )
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 2155, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 1269, in _check_timeout
+    raise TimeoutExpired(
+    ...<2 lines>...
+            stderr=b''.join(stderr_seq) if stderr_seq else None)
+subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '495', '/var/folders/_j/6j9y_jf52c17vjkcgxfs7tp40000gn/T/wxmacro_cap_3ot7308a.png']' timed out after 15 seconds
+
+[14:44:18] 未预期异常：TimeoutExpired(['screencapture', '-x', '-o', '-l', '495', '/var/folders/_j/6j9y_jf52c17vjkcgxfs7tp40000gn/T/wxmacro_cap_kfdk6zqa.png'], 15)
+Traceback (most recent call last):
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 1932, in _run
+    self._step()
+    ~~~~~~~~~~^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 2053, in _step
+    b = self.send_wait("秘境", accept=_accept_status, allow_stale=True)
+        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 1838, in send_wait
+    self._type(text)
+    ~~~~~~~~~~^^^^^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 1806, in _type
+    act.type_into_composer(self.cfg, win, scale, text)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/act.py", line 922, in type_into_composer
+    commit(cfg, info["win"], scale)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/act.py", line 903, in commit
+    hit = _find_button(win, scale, label)
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/act.py", line 961, in _find_button
+    full = _capture(win)
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/act.py", line 951, in _capture
+    return capture(win)
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/capture.py", line 261, in capture
+    proc = subprocess.run(
+        ["screencapture", "-x", "-o", "-l", str(win.id), path],
+        capture_output=True,
+        timeout=SCREENCAP_TIMEOUT,
+    )
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 2155, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 1269, in _check_timeout
+    raise TimeoutExpired(
+    ...<2 lines>...
+            stderr=b''.join(stderr_seq) if stderr_seq else None)
+subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '495', '/var/folders/_j/6j9y_jf52c17vjkcgxfs7tp40000gn/T/wxmacro_cap_kfdk6zqa.png']' timed out after 15 seconds
+
+[14:44:29] 查今日收益失败：截图失败（screencapture 退出码 1）：could not create image from window（跳过）
+[14:44:29] 「今日秘境收益」没读到回复（控制台手动），跳过这条查询
+[14:44:30] 查今日探索程度失败：截图失败（screencapture 退出码 1）：could not create image from window（跳过）
