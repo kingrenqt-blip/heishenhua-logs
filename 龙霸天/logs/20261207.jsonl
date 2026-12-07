@@ -1409,3 +1409,22 @@
 {"ts": "2026-12-07T14:28:39", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（8.6/12h）"}
 {"ts": "2026-12-07T14:28:39", "event": "restore_window", "ok": true, "detail": "已通过 Dock 还原 '微信'"}
 {"ts": "2026-12-07T14:28:40", "event": "task_error", "task": "dungeon_close", "why": "WindowNotFound: 微信窗口 id=495 (1175x811) 在窗口列表里（全量 221 个），但不在屏幕上（在屏仅 23 个）。被最小化/隐藏，或控制台会话被远程接管、锁屏时都会这样。此时按屏幕坐标点击会落到别的应用上，已拒绝操作；调度只会走 Dock 的 AXPress 还原，手动跑请让微信真正显示在屏幕上。"}
+{"ts": "2026-12-07T14:29:14", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 10, "committed": true}
+{"ts": "2026-12-07T14:30:18", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/143015-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（8.7/12h）"}
+{"ts": "2026-12-07T14:30:18", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（8.7/12h）"}
+{"ts": "2026-12-07T14:32:00", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/143156-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-07T14:32:00", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-07T14:34:07", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/143403-after-progress_probe.png", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-07T14:34:07", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-07T14:34:52", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T14:35:13", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T14:35:34", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-07T14:36:22", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261207/143614-after-worldboss_loop.png", "status": "skipped", "why": "召唤查询 87 秒前刚发过"}
+{"ts": "2026-12-07T14:36:23", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤查询 87 秒前刚发过"}
+{"ts": "2026-12-07T14:37:13", "event": "waiting-window", "why": "微信窗口 id=495 (1175x811) 在窗口列表里（全量 217 个），但不在屏幕上（在屏仅 21 个）。被最小化/隐藏，或控制台会话被远程接管、锁屏时都会这样。此时按屏幕坐标点击会落到别的应用上，已拒绝操作；调度只会走 Dock 的 AXPress 还原，手动跑请让微信真正显示在屏幕上。"}
+{"ts": "2026-12-07T14:37:34", "event": "waiting-window", "why": "微信窗口 id=495 (1175x811) 在窗口列表里（全量 217 个），但不在屏幕上（在屏仅 21 个）。被最小化/隐藏，或控制台会话被远程接管、锁屏时都会这样。此时按屏幕坐标点击会落到别的应用上，已拒绝操作；调度只会走 Dock 的 AXPress 还原，手动跑请让微信真正显示在屏幕上。"}
+{"ts": "2026-12-07T14:37:54", "event": "waiting-window", "why": "微信窗口 id=495 (1175x811) 在窗口列表里（全量 217 个），但不在屏幕上（在屏仅 21 个）。被最小化/隐藏，或控制台会话被远程接管、锁屏时都会这样。此时按屏幕坐标点击会落到别的应用上，已拒绝操作；调度只会走 Dock 的 AXPress 还原，手动跑请让微信真正显示在屏幕上。"}
+{"ts": "2026-12-07T14:38:15", "event": "waiting-window", "why": "微信窗口 id=495 (1175x811) 在窗口列表里（全量 217 个），但不在屏幕上（在屏仅 21 个）。被最小化/隐藏，或控制台会话被远程接管、锁屏时都会这样。此时按屏幕坐标点击会落到别的应用上，已拒绝操作；调度只会走 Dock 的 AXPress 还原，手动跑请让微信真正显示在屏幕上。"}
+{"ts": "2026-12-07T14:38:35", "event": "waiting-window", "why": "微信窗口 id=495 (1175x811) 在窗口列表里（全量 217 个），但不在屏幕上（在屏仅 21 个）。被最小化/隐藏，或控制台会话被远程接管、锁屏时都会这样。此时按屏幕坐标点击会落到别的应用上，已拒绝操作；调度只会走 Dock 的 AXPress 还原，手动跑请让微信真正显示在屏幕上。"}
+{"ts": "2026-12-07T14:38:55", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-07T14:38:55", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
