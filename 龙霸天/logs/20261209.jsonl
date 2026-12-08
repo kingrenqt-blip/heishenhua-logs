@@ -117,3 +117,35 @@
 {"ts": "2026-12-09T00:37:23", "event": "mission", "level": "info", "detail": "已发送：状态"}
 {"ts": "2026-12-09T00:37:35", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
 {"ts": "2026-12-09T00:37:51", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-09T00:38:00", "event": "mission", "level": "info", "detail": "已发送：秘境#e"}
+{"ts": "2026-12-09T00:38:05", "event": "mission", "level": "warn", "detail": "秘境战败：气血 0，被传送回，停手等回血"}
+{"ts": "2026-12-09T00:38:08", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 12, "committed": true}
+{"ts": "2026-12-09T00:38:11", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-09T00:38:24", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-09T00:38:26", "event": "mission", "level": "info", "detail": "血量 0/179051 低于阈值，已发「回血」"}
+{"ts": "2026-12-09T00:38:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T00:38:41", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-09T00:38:46", "event": "mission", "level": "warn", "detail": "气血 0（战败被传送回），本场不发技能，等回血"}
+{"ts": "2026-12-09T00:39:40", "event": "routine", "task": "wanling", "routine": "wanling", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261209/003940-after-wanling.png", "status": "sent", "searched": 2, "why": "本次搜寻完成（2/10），1810s 后下一次"}
+{"ts": "2026-12-09T00:39:40", "event": "task_fire", "task": "wanling", "status": "sent", "why": "本次搜寻完成（2/10），1810s 后下一次"}
+{"ts": "2026-12-09T00:40:28", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261209/004027-after-hehuan_mozhu.png", "status": "sent", "summon_replied": true, "killed_in": 1, "skipped_cd": []}
+{"ts": "2026-12-09T00:40:28", "event": "task_fire", "task": "hehuan_mozhu", "status": "sent", "why": null}
+{"ts": "2026-12-09T00:40:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T00:40:45", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-09T00:40:50", "event": "mission", "level": "info", "detail": "气血恢复到 179051/179051，继续战斗"}
+{"ts": "2026-12-09T00:40:56", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-09T00:42:03", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 10, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-09T00:42:03", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261209/004203-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "count": 10, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-09T00:42:03", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-09T00:42:04", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T00:42:19", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261209/004219-after-dungeon_loop.png", "status": "skipped", "why": "对方仍在副本，本号副本挂机 0.9/1h，满 1h 再结束副本重试双修"}
+{"ts": "2026-12-09T00:42:19", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "对方仍在副本，本号副本挂机 0.9/1h，满 1h 再结束副本重试双修"}
+{"ts": "2026-12-09T00:42:20", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-09T00:42:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T00:42:40", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261209/004239-after-dungeon_close.png", "status": "skipped", "why": "对方仍在副本，本号副本挂机 0.9/1h，满 1h 再结束副本重试双修"}
+{"ts": "2026-12-09T00:42:40", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "对方仍在副本，本号副本挂机 0.9/1h，满 1h 再结束副本重试双修"}
+{"ts": "2026-12-09T00:42:54", "event": "daguai_pre", "step": "enter", "command": "", "ok": true, "note": "状态=副本探索中，跳过结束双修/进入副本前置"}
+{"ts": "2026-12-09T00:42:55", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-09T00:43:13", "event": "daguai_summon", "ok": false, "summoned": false, "raw": ""}
+{"ts": "2026-12-09T00:43:58", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-09T00:43:58", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
