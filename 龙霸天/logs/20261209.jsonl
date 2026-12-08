@@ -3240,3 +3240,136 @@
 {"ts": "2026-12-09T06:36:09", "event": "ui", "action": "run", "detail": "手动执行 level_up：skipped"}
 {"ts": "2026-12-09T07:15:30", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-09T07:15:30", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-09T07:15:32", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-09T07:15:33", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:15:33", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:15:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T07:15:43", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 12, "committed": true}
+{"ts": "2026-12-09T07:15:52", "event": "worldboss_probe", "status": "alive", "raw": "@龙霸天9海面黑潮翻涌,滔天煞气席卷群聊疆域!6【龙霸天】成功召唤出全域强敌【每日魔王】等级参考:lv.109boss生命:10000000/10000000x物攻456物防1击杀奖励池:经验20000000(按伤害分配)本群今日剩余召唤:95/100召唤冷却1小时;今日24:00前未击杀则boss消失本群玩家可发送【boss#a】【boss#q/w/e】参与神话-凌阙"}
+{"ts": "2026-12-09T07:15:53", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261209/071552-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-09T07:15:53", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-09T07:15:53", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-09T07:16:00", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "ocr", "confirm": {"ok": true, "matched_text": true, "attempts": 1}, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261209/071559-after-wealth_snapshot.png"}
+{"ts": "2026-12-09T07:16:10", "event": "reply", "task": "wealth_snapshot", "blob": "丙戌黄钟 ^44条新消息 秘境q 神话-凌阙 @龙霸天 ======我的财富==== 每金币:228,867,993 钻石:4,281 精粹:1 c轮回石:0/0 罗副本经验加成0% 神话-凌阙 @丙戌黄钟 x镇魂之战胜利 你施展【狐火燎原】,造成55773点伤害 你击败了【风神守灵】 获得: 菌金币x516,048 扶摇阵灵×1 你被送回【北冥宫】", "winner_hint": null, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261209/071610-reply-wealth_snapshot.png", "attempt": 0, "parsed": {"金币": 228867993, "钻石": 4281, "轮回石额度": 0, "轮回石数量": 0}}
+{"ts": "2026-12-09T07:16:10", "event": "task_fire", "task": "wealth_snapshot", "status": "sent", "why": null}
+{"ts": "2026-12-09T07:16:16", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T07:16:32", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-09T07:16:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T07:17:16", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-12-09T07:17:35", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T07:17:48", "event": "dd_enter", "command": "进入副本#10", "layer": 10, "level": 109, "ok": true, "raw": "@龙霸天已切换到【龙骨废墟】(10层)发送【打怪】开始战斗"}
+{"ts": "2026-12-09T07:17:48", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261209/071748-after-dungeon_loop.png", "status": "sent", "phase": "dungeon", "level": 109, "layer": 10, "steps": [{"command": "结束副本", "ok": true, "verified": "wide"}, {"command": "双修", "ok": true, "verified": "ocr"}, {"command": "开始副本", "ok": false, "verified": "ocr"}, {"command": "进入副本#10", "ok": true, "verified": "ocr"}], "why": "打怪+合欢做完，结束副本后双修仍被对方副本占用；转入副本挂机 1h 后再试"}
+{"ts": "2026-12-09T07:17:48", "event": "task_fire", "task": "dungeon_loop", "status": "sent", "why": "打怪+合欢做完，结束副本后双修仍被对方副本占用；转入副本挂机 1h 后再试"}
+{"ts": "2026-12-09T07:17:50", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261209/071750-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-09T07:17:50", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-09T07:17:52", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-12-09T07:18:07", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261209/071807-after-dungeon_close.png", "status": "skipped", "why": "对方仍在副本，本号副本挂机 0.0/1h，满 1h 再结束副本重试双修"}
+{"ts": "2026-12-09T07:18:07", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "对方仍在副本，本号副本挂机 0.0/1h，满 1h 再结束副本重试双修"}
+{"ts": "2026-12-09T07:18:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T07:18:14", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261209/071814-after-progress_probe.png", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-09T07:18:14", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-09T07:18:24", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-09T07:18:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T07:18:36", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:18:36", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:18:42", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-09T07:18:45", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-09T07:18:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T07:18:59", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:18:59", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:19:03", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-09T07:19:14", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-09T07:19:21", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:19:21", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:19:26", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-09T07:19:31", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-09T07:19:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T07:19:43", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:19:43", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:19:49", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-09T07:19:53", "event": "mission", "level": "info", "detail": "已发送「提交任务」：@龙霸天-任务完成你将事情交代给了【黑龙猎人】。「黑潭里那只,当精英打。」获得:"}
+{"ts": "2026-12-09T07:20:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T07:20:04", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:20:04", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:20:11", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-09T07:20:16", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：@龙霸天x没有可提交的秘境任务。发送【接受任务】接取,或【放），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-09T07:20:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T07:20:26", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:20:26", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:20:31", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-09T07:20:40", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T07:20:47", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:20:47", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:20:51", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-09T07:21:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T07:21:08", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:21:08", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:21:11", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-09T07:21:30", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:21:30", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:21:48", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境（秘境当前动作收尾中）"}
+{"ts": "2026-12-09T07:22:01", "event": "worldboss_attack", "commands": ["boss#e"], "count": 56, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-09T07:22:01", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261209/072201-after-worldboss_loop.png", "status": "sent", "command": "boss#e", "count": 56, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-09T07:22:01", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-09T07:23:30", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-09T07:23:30", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-09T07:23:32", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-09T07:23:34", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:23:34", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:23:55", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:23:55", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:24:02", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T07:24:12", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-09T07:24:15", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-09T07:24:17", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:24:17", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:24:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T07:24:32", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-12-09T07:24:35", "event": "mission", "level": "info", "detail": "当前任务是秘境试炼，已发送「秘境试炼」开始挑战"}
+{"ts": "2026-12-09T07:24:39", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:24:39", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:24:41", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T07:24:50", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-09T07:25:00", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:25:00", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:25:01", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-09T07:25:13", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-09T07:25:22", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:25:22", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:25:23", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-09T07:25:25", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-09T07:25:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T07:25:40", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-09T07:25:43", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:25:43", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:25:45", "event": "mission", "level": "info", "detail": "已发送「提交任务」：@龙霸天任务完成你将事情交代给了【玄冥残魂】。「残魂沉在水底:上来,过试炼。」获"}
+{"ts": "2026-12-09T07:25:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T07:26:02", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-09T07:26:05", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:26:05", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:26:07", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：@龙霸天x没有可提交的秘境任务。发送【接受任务】接取,或【放），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-09T07:26:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-09T07:26:15", "event": "mission", "level": "info", "detail": "地点11 探索 3/3 已满，按路线前往#10"}
+{"ts": "2026-12-09T07:26:24", "event": "mission", "level": "info", "detail": "已发送：前往#10"}
+{"ts": "2026-12-09T07:26:26", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:26:26", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:26:49", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-09T07:26:49", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:26:49", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:27:02", "event": "worldboss_probe", "status": "alive", "raw": "@龙霸天9群内boss战进行中【每日魔王】生命:9442291/10000000发送【boss#a】或【boss#q/w/e】参与战斗(若你正在打自己的怪,会优先打自己的战斗)"}
+{"ts": "2026-12-09T07:27:02", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261209/072702-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-09T07:27:02", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-09T07:27:11", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:27:11", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:27:33", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:27:33", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:27:55", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:27:55", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:28:09", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261209/072809-after-dungeon_loop.png", "status": "skipped", "why": "对方仍在副本，本号副本挂机 0.2/1h，满 1h 再结束副本重试双修"}
+{"ts": "2026-12-09T07:28:09", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "对方仍在副本，本号副本挂机 0.2/1h，满 1h 再结束副本重试双修"}
+{"ts": "2026-12-09T07:28:31", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:28:31", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:28:54", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-09T07:28:54", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-09T07:29:08", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-09T07:29:08", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
