@@ -6842,3 +6842,59 @@
 {"ts": "2026-12-08T22:11:54", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
 {"ts": "2026-12-08T22:11:55", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
 {"ts": "2026-12-08T23:06:24", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:25", "event": "log_upload", "status": "failed", "why": "ssh: connect to host github.com port 22: Undefined error: 0\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.", "instance": "龙霸天", "files": 11, "committed": true}
+{"ts": "2026-12-08T23:06:27", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:27", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-08T23:06:28", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:30", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:31", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:32", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:34", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:35", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:36", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:38", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:39", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-08T23:06:39", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:41", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:42", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:43", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:45", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:46", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:48", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:49", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:50", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-08T23:06:51", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:52", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:54", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:55", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:56", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:58", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:06:59", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:07:01", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:07:01", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-08T23:07:02", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:07:04", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:07:05", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:07:06", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:07:08", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:07:09", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:33:48", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:33:52", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-08T23:33:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T23:34:02", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-12-08T23:34:10", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-08T23:34:10", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-08T23:34:11", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-08T23:34:12", "event": "routine", "task": "wanling", "routine": "wanling", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261208/233411-after-wanling.png", "status": "skipped", "why": "今日万灵探索已停：万灵旗不足"}
+{"ts": "2026-12-08T23:34:12", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "今日万灵探索已停：万灵旗不足"}
+{"ts": "2026-12-08T23:34:57", "event": "act_failed", "task": "worldboss_loop", "reason": "输入框校验失败：期望 '世界boss'，实际 ''（前台进程 pid=1777，微信 pid=1777）", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261208/233457-act-fail.png"}
+{"ts": "2026-12-08T23:34:57", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "输入框校验失败：期望 '世界boss'，实际 ''（前台进程 pid=1777，微信 pid=1777）"}
+{"ts": "2026-12-08T23:34:57", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-08T23:35:09", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "short-unreadable", "confirm": {"ok": false, "matched_text": false, "attempts": 3, "composer": "", "note": "超时未确认，请人工核对"}, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261208/233509-after-wealth_snapshot.png"}
+{"ts": "2026-12-08T23:35:19", "event": "reply", "task": "wealth_snapshot", "blob": "@牛奶doro 307条新消息 k秘境出发 西天佛土•万佛净境 【长生古神殿】(20)【万灵花海】(18) 距离:60 坐骑速度:400 预计到达:19:25(还剩4分29秒) 正在路上,途中不能探索。发送【秘境返程】可立即返回出发点。 概于日天 前往11 黑神话星辰 @善良doro 秘境出发 万妖古域•青丘妖山 【天狐祭坛】(13)【青狐古道)(11) 距离:66 坐骑速度:420 预计到达:19:26(还剩4分42秒) 正在路上,途中不能探索。发送【秘境返程】可立即返回出发点。", "winner_hint": null, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261208/233519-reply-wealth_snapshot.png", "attempt": 0, "parsed": {}}
+{"ts": "2026-12-08T23:35:41", "event": "task_error", "task": "wealth_snapshot", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:35:42", "event": "task_error", "task": "dungeon_loop", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:35:43", "event": "task_error", "task": "hehuan_mozhu", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:35:45", "event": "task_error", "task": "dungeon_close", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:35:46", "event": "task_error", "task": "progress_probe", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-08T23:36:08", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}

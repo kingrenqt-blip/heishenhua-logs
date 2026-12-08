@@ -29718,3 +29718,9 @@ subprocess.TimeoutExpired: Command '['screencapture', '-x', '-R', '540,99,1175,8
 [22:11:25] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
 [22:11:36] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
 [22:11:48] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:06:27] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:06:39] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:06:50] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:07:01] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:33:57] 已发送：秘境
+[23:34:02] 「秘境」回复与上次完全相同（状态没变），按当前状态继续
