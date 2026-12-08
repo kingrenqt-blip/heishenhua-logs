@@ -5241,3 +5241,37 @@
 {"ts": "2026-12-08T14:01:42", "event": "mission", "level": "info", "detail": "地点12 探索 3/3 已满，按路线前往#08"}
 {"ts": "2026-12-08T14:01:46", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-08T14:01:46", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-08T14:01:49", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-08T14:01:55", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T14:01:56", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261208/140156-after-worldboss_loop.png", "status": "skipped", "why": "boss 已死，约 6 分钟后可再召唤"}
+{"ts": "2026-12-08T14:01:56", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "boss 已死，约 6 分钟后可再召唤"}
+{"ts": "2026-12-08T14:01:57", "event": "mission", "level": "info", "detail": "地点12 探索 3/3 已满，按路线前往#08"}
+{"ts": "2026-12-08T14:02:01", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 11, "committed": true}
+{"ts": "2026-12-08T14:02:06", "event": "mission", "level": "info", "detail": "已发送：前往#08"}
+{"ts": "2026-12-08T14:02:32", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-08T14:02:33", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261208/140233-after-worldboss_loop.png", "status": "skipped", "why": "boss 已死，约 6 分钟后可再召唤"}
+{"ts": "2026-12-08T14:02:33", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "boss 已死，约 6 分钟后可再召唤"}
+{"ts": "2026-12-08T14:04:14", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261208/140413-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（7.0/12h）"}
+{"ts": "2026-12-08T14:04:14", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（7.0/12h）"}
+{"ts": "2026-12-08T14:07:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T14:07:40", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-08T14:07:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-08T14:08:00", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-12-08T14:08:01", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261208/140801-after-worldboss_loop.png", "status": "skipped", "why": "boss 已死，约 0 分钟后可再召唤"}
+{"ts": "2026-12-08T14:08:01", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "boss 已死，约 0 分钟后可再召唤"}
+{"ts": "2026-12-08T14:08:08", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#4"}
+{"ts": "2026-12-08T14:08:20", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-08T14:08:28", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-08T14:08:41", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-08T14:08:49", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-08T14:08:58", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-08T14:09:07", "event": "mission", "level": "info", "detail": "已发送：秘境#e"}
+{"ts": "2026-12-08T14:09:18", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-08T14:09:28", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-08T14:09:41", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261208/140941-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（7.0/12h）"}
+{"ts": "2026-12-08T14:09:41", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（7.0/12h）"}
+{"ts": "2026-12-08T14:09:51", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-08T14:10:12", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-08T14:10:28", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境"}
+{"ts": "2026-12-08T14:34:00", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-08T14:34:00", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
