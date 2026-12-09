@@ -1043,3 +1043,9 @@
 {"ts": "2026-12-10T04:15:47", "event": "task_fire", "task": "daguai", "status": "sent", "why": null}
 {"ts": "2026-12-10T04:15:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
 {"ts": "2026-12-10T04:16:03", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-10T04:16:16", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T04:16:26", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 13, "committed": true}
+{"ts": "2026-12-10T04:16:29", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-10T04:16:41", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T04:16:45", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-10T04:16:45", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
