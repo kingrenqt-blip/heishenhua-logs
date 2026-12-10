@@ -4540,3 +4540,37 @@
 {"ts": "2026-12-10T21:05:11", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "reply": "@龙霸天=====××奋勇出击××=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激荡©气运汇聚【妖族】阵营y阵营积分+6666666•获得经验+6666666(硝烟未散,速速继续出击!@龙霸天=====x<奋勇出击×=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激荡2气运汇聚【神族】阵营y阵营积分+6666666获得经验+6666", "ready": []}
 {"ts": "2026-12-10T21:05:11", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/210511-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
 {"ts": "2026-12-10T21:05:11", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-10T21:05:21", "event": "mission", "level": "info", "detail": "已发送：升级阵法#1"}
+{"ts": "2026-12-10T21:05:23", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 13, "committed": true}
+{"ts": "2026-12-10T21:05:26", "event": "mission", "level": "info", "detail": "升级阵法#1 → @龙霸天=11111111发卡羽心妞xll!!==1你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害"}
+{"ts": "2026-12-10T21:05:45", "event": "mission", "level": "info", "detail": "已发送：升级阵法#2"}
+{"ts": "2026-12-10T21:05:55", "event": "mission", "level": "info", "detail": "升级阵法#2 → 缺 玄武山魂"}
+{"ts": "2026-12-10T21:06:16", "event": "mission", "level": "info", "detail": "已发送：升级阵法#4"}
+{"ts": "2026-12-10T21:06:28", "event": "mission", "level": "info", "detail": "升级阵法#4 → 需要前往 龙界、妖界"}
+{"ts": "2026-12-10T21:07:37", "event": "mission", "level": "info", "detail": "已发送：升级阵法#5"}
+{"ts": "2026-12-10T21:08:02", "event": "mission", "level": "info", "detail": "升级阵法#5 → 需要前往 神界"}
+{"ts": "2026-12-10T21:09:43", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/210938-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（3.4/12h）"}
+{"ts": "2026-12-10T21:09:44", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（3.4/12h）"}
+{"ts": "2026-12-10T21:10:39", "event": "mission", "level": "info", "detail": "已发送：升级阵法#6"}
+{"ts": "2026-12-10T21:10:55", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/211050-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-10T21:10:55", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-10T21:11:06", "event": "mission", "level": "info", "detail": "升级阵法#6 → 需要前往 巫界"}
+{"ts": "2026-12-10T21:11:16", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/211110-after-progress_probe.png", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-10T21:11:16", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-10T21:12:20", "event": "mission", "level": "info", "detail": "已发送：升级阵法#7"}
+{"ts": "2026-12-10T21:12:53", "event": "mission", "level": "info", "detail": "升级阵法#7 → 需要前往 道界、巫界、妖界"}
+{"ts": "2026-12-10T21:17:35", "event": "mission", "level": "info", "detail": "已发送：升级阵法#8"}
+{"ts": "2026-12-10T21:22:14", "event": "worldboss_attack", "commands": [], "count": 315, "parsed": {"status": "alive", "hp": 2882047, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@龙霸天【狮子吼】造成504670点伤害!>暴击!2佛教【六字箴言】暴击后伤害×113%(110%~200%)(504670点)敌人:2882047/10000000你:179051/179051i你对boss累计伤害:7117953(100.0%)21:21@龙霸天x【伏魔掌】造成544450点伤害!光暴击!佛教【六字箴言】暴击后伤害×124%(110%~200%)(544450点)敌人:2337597/10000000你:179051/179051il你对boss累计伤害:7662403(100.0%)"}
+{"ts": "2026-12-10T21:22:19", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/212214-after-worldboss_loop.png", "status": "sent", "command": "", "hp": 2882047, "count": 315}
+{"ts": "2026-12-10T21:22:19", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-12-10T21:28:55", "event": "mission", "level": "info", "detail": "升级阵法#8 → @龙霸天=====x<奋勇出击×=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©"}
+{"ts": "2026-12-10T21:29:07", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": false}, {"skill": "q", "ok": false}, {"skill": "w", "ok": false}, {"skill": "e", "ok": false}], "reply": "@龙霸天=====××奋勇出击××=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激荡©气运汇聚【龙族】阵营y阵营积分+6666666•获得经验+6666666(硝烟未散,速速继续出击!@龙霸天=====x<奋勇出击×=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激荡(2气运汇聚【道教】阵营y阵营积分+6666666获得经验+666", "ready": []}
+{"ts": "2026-12-10T21:29:12", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/212907-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": false}, {"skill": "q", "ok": false}, {"skill": "w", "ok": false}, {"skill": "e", "ok": false}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-10T21:29:12", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-10T21:30:04", "event": "mission", "level": "warn", "detail": "查升级阵法失败：CaptureError('截图失败（screencapture 退出码 1）：could not create image from window')（不影响探索）"}
+{"ts": "2026-12-10T21:30:04", "event": "mission", "level": "warn", "detail": "按阵法材料需求优先去 巫界（阵法还缺 12 件材料；探索完成，离开切换下一界域）"}
+{"ts": "2026-12-10T21:30:04", "event": "mission", "level": "warn", "detail": "切换界域 → 巫界（探索完成，离开切换下一界域）"}
+{"ts": "2026-12-10T21:30:13", "event": "task_error", "task": "dungeon_loop", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:39:37", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-10T21:39:39", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-10T21:39:58", "event": "task_error", "task": "dungeon_close", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
