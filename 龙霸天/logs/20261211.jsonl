@@ -780,3 +780,108 @@
 {"ts": "2026-12-11T05:31:42", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
 {"ts": "2026-12-11T05:32:50", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-11T05:32:50", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-11T05:32:52", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-11T05:32:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T05:33:01", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 14, "committed": true}
+{"ts": "2026-12-11T05:33:14", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-11T05:34:16", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 29, "parsed": {"status": "alive", "hp": 1788545, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@龙霸天【狮子吼】造成742753点伤害!暴击!2佛教【六字箴言】暴击后伤害×168%(110%~200%)(742753点)敌人:1788545/10000000你:179051/1790511你对boss累计伤害:8211455(100.0%)@龙霸天x【伏魔掌】造成659362点伤害!暴击!佛教【六字箴言】暴击后伤害×150%(110%~200%)(659362点)敌人:1129183/10000000你:179051/179051il你对boss累计伤害:8870817(100.0%)"}
+{"ts": "2026-12-11T05:34:17", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/053416-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "hp": 1788545, "count": 29}
+{"ts": "2026-12-11T05:34:17", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-12-11T05:36:00", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/053600-after-dungeon_loop.png", "status": "skipped", "why": "副本中 1.4/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-11T05:36:00", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 1.4/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-11T05:38:10", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T05:38:23", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-11T05:38:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T05:38:44", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-12-11T05:38:57", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#2"}
+{"ts": "2026-12-11T05:39:10", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-11T05:39:22", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-11T05:39:36", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-11T05:40:02", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-11T05:40:42", "event": "mission", "level": "warn", "detail": "消息区只读到 orphan-fallback 的回复，不是发给我（@龙霸天）的，已跳过"}
+{"ts": "2026-12-11T05:40:47", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 33, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-11T05:40:47", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/054047-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "count": 33, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-11T05:40:47", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-11T05:40:50", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-11T05:41:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T05:41:25", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-11T05:41:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T05:41:44", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-11T05:41:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T05:41:59", "event": "mission", "level": "warn", "detail": "状态显示战斗进行中，解除技能静默，继续出手"}
+{"ts": "2026-12-11T05:42:07", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-11T05:42:20", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-11T05:42:30", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-11T05:42:35", "event": "mission", "level": "warn", "detail": "任务进度 9/20（需击杀 20 只，超过 5 只），按用户规则发「秘境逃跑」"}
+{"ts": "2026-12-11T05:42:41", "event": "mission", "level": "info", "detail": "已发送：秘境逃跑"}
+{"ts": "2026-12-11T05:42:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T05:43:01", "event": "mission", "level": "info", "detail": "地点20 探索 3/3 已满，按路线前往#18"}
+{"ts": "2026-12-11T05:43:11", "event": "mission", "level": "info", "detail": "已发送：前往#18"}
+{"ts": "2026-12-11T05:43:32", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-11T05:43:48", "event": "worldboss_probe", "status": "dead", "raw": "@龙霸天x世界boss召唤冷却中,剩余33分54秒"}
+{"ts": "2026-12-11T05:43:49", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/054348-after-worldboss_loop.png", "status": "sent", "probe": "dead", "why": "召唤冷却中，2039 秒后重试召唤"}
+{"ts": "2026-12-11T05:43:49", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "召唤冷却中，2039 秒后重试召唤"}
+{"ts": "2026-12-11T05:44:15", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/054414-after-hehuan_mozhu.png", "status": "sent", "summon_replied": true, "killed_in": 1, "skipped_cd": []}
+{"ts": "2026-12-11T05:44:15", "event": "task_fire", "task": "hehuan_mozhu", "status": "sent", "why": null}
+{"ts": "2026-12-11T05:45:13", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/054512-after-dungeon_close.png", "status": "skipped", "why": "副本中 1.6/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-11T05:45:13", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "副本中 1.6/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-11T05:46:33", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/054632-after-dungeon_loop.png", "status": "skipped", "why": "副本中 1.6/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-11T05:46:33", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 1.6/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-11T05:47:09", "event": "daguai_pre", "step": "enter", "command": "", "ok": true, "note": "状态=副本探索中，跳过结束双修/进入副本前置"}
+{"ts": "2026-12-11T05:47:22", "event": "daguai_summon", "ok": true, "summoned": true, "raw": "@龙霸天x阴影中窜出一只凶兽,拦住了你的去路!怪物档案【炎魔使徒】lv.109生命值c54500/54500状态完好,蓄势待发属性详情x物攻1090:攻击凌厉,需小心应对v物防1:防御一般,找准时机输出怪物机制:会依据战况调整攻势,切勿大意自身状态生命值179051/179051【逃跑】【boss#q/w/e】技能【boss#a】普攻"}
+{"ts": "2026-12-11T05:48:15", "event": "daguai_attack", "task": "daguai", "commands": ["boss#e", "boss#a"], "attempted": ["boss#e", "boss#w", "boss#q", "boss#a"], "cooling": [], "raw": "@龙霸天【金刚怒目】造成859191点伤害!暴击!佛教【六字箴言】暴击后伤害×192%(110%~200%)(859191点)?炎魔使徒被击败!经验+5656000$金币+700000•专属强化石+11今日打怪4/8宗门lv.1经验+1%双倍经验卡生效中(剩余672小时29分钟)经验进度:8725763400/10000000000"}
+{"ts": "2026-12-11T05:48:15", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/054815-after-daguai.png", "status": "sent", "command": "打怪+boss#e,boss#a", "summoned": true, "skills": ["boss#e", "boss#a"], "cooling": []}
+{"ts": "2026-12-11T05:48:15", "event": "task_fire", "task": "daguai", "status": "sent", "why": null}
+{"ts": "2026-12-11T05:48:31", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/054831-after-progress_probe.png", "status": "sent", "daguai": 4, "daguai_cap": 8, "hehuan": 4, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-12-11T05:48:31", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
+{"ts": "2026-12-11T05:48:54", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/054854-after-worldboss_loop.png", "status": "skipped", "why": "召唤冷却中，约 1719 秒后重试"}
+{"ts": "2026-12-11T05:48:54", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤冷却中，约 1719 秒后重试"}
+{"ts": "2026-12-11T05:49:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T05:49:43", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-11T05:49:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T05:50:06", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-11T05:50:16", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T05:50:29", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-11T05:50:42", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-11T05:50:54", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-11T05:51:00", "event": "mission", "level": "warn", "detail": "任务进度 10/20（需击杀 20 只，超过 5 只），按用户规则发「秘境逃跑」"}
+{"ts": "2026-12-11T05:51:07", "event": "mission", "level": "info", "detail": "已发送：秘境逃跑"}
+{"ts": "2026-12-11T05:51:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T05:51:32", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-11T05:51:42", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T05:51:54", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-11T05:52:06", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-11T05:52:20", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-11T05:52:25", "event": "mission", "level": "warn", "detail": "任务进度 11/20（需击杀 20 只，超过 5 只），按用户规则发「秘境逃跑」"}
+{"ts": "2026-12-11T05:52:32", "event": "mission", "level": "info", "detail": "已发送：秘境逃跑"}
+{"ts": "2026-12-11T05:52:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T05:52:52", "event": "mission", "level": "info", "detail": "地点18 探索 3/3 已满，按路线前往#16"}
+{"ts": "2026-12-11T05:53:02", "event": "mission", "level": "info", "detail": "已发送：前往#16"}
+{"ts": "2026-12-11T05:53:12", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-11T05:53:14", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/055313-after-worldboss_loop.png", "status": "skipped", "why": "召唤冷却中，约 1459 秒后重试"}
+{"ts": "2026-12-11T05:53:14", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤冷却中，约 1459 秒后重试"}
+{"ts": "2026-12-11T05:57:03", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/055702-after-dungeon_loop.png", "status": "skipped", "why": "副本中 1.8/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-11T05:57:03", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 1.8/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-11T05:58:30", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/055830-after-worldboss_loop.png", "status": "skipped", "why": "召唤冷却中，约 1143 秒后重试"}
+{"ts": "2026-12-11T05:58:30", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤冷却中，约 1143 秒后重试"}
+{"ts": "2026-12-11T05:59:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T05:59:41", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-11T05:59:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T06:00:03", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-11T06:00:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T06:00:24", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-11T06:00:39", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/060038-after-dungeon_close.png", "status": "skipped", "why": "副本中 1.8/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-11T06:00:39", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "副本中 1.8/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-11T06:00:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T06:00:59", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-11T06:01:11", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-11T06:01:24", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-11T06:01:29", "event": "mission", "level": "warn", "detail": "任务进度 12/20（需击杀 20 只，超过 5 只），按用户规则发「秘境逃跑」"}
+{"ts": "2026-12-11T06:01:36", "event": "mission", "level": "info", "detail": "已发送：秘境逃跑"}
+{"ts": "2026-12-11T06:01:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T06:02:03", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-11T06:02:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T06:02:21", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-11T06:02:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T06:02:36", "event": "mission", "level": "info", "detail": "地点16 探索 3/3 已满，按路线前往#12"}
+{"ts": "2026-12-11T06:02:46", "event": "mission", "level": "info", "detail": "已发送：前往#12"}
