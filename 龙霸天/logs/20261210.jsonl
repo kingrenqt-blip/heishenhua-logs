@@ -4574,3 +4574,176 @@
 {"ts": "2026-12-10T21:39:37", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
 {"ts": "2026-12-10T21:39:39", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
 {"ts": "2026-12-10T21:39:58", "event": "task_error", "task": "dungeon_close", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:40:00", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-10T21:40:00", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:40:01", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:40:03", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:40:04", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:40:06", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:40:07", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:40:08", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:40:10", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:40:11", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:40:11", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-10T21:40:13", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:40:14", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:40:15", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:40:17", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:40:18", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:40:19", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 13, "committed": true}
+{"ts": "2026-12-10T21:40:19", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:40:20", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:40:22", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:40:23", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-10T21:40:23", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:40:24", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:41:43", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:41:44", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:41:45", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:41:47", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:41:47", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-10T21:41:48", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:41:49", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:41:51", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:41:52", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:41:55", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:41:57", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:42:00", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-10T21:42:00", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:42:03", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:42:05", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:42:07", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:42:10", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:42:13", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-10T21:42:13", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:42:15", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:42:18", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:42:20", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:42:23", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:42:26", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-10T21:42:26", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:42:29", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-10T21:46:00", "event": "mission", "level": "info", "detail": "已发送：今日秘境#巫界"}
+{"ts": "2026-12-10T21:46:21", "event": "mission", "level": "warn", "detail": "今日秘境巫界 回复读不到（失败 1/3），本轮停手"}
+{"ts": "2026-12-10T21:47:19", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 319, "parsed": {"status": "alive"}, "cooling": [], "cd_left": {}, "raw": "@龙霸天x【伏魔掌】造成820257点伤害!暴击!佛教【六字箴言】暴击后伤害×186%(110%~200%)(820257点)s【每日魔王】被击败!奖励池:i经验20,000,000金币1,000,000—按伤害分配—【龙霸天】伤害100.0%(10,597,381)经验+20,200,000(宗门+200,000)+1,000,000本群今日剩余召唤:94/100群内boss战已结束"}
+{"ts": "2026-12-10T21:47:19", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/214719-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "hp": null, "count": 319}
+{"ts": "2026-12-10T21:47:19", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-12-10T21:47:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T21:48:02", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-10T21:48:07", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "reply": "@龙霸天=====××奋勇出击××=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激荡©气运汇聚【妖族】阵营y阵营积分+6666666•获得经验+6666666(硝烟未散,速速继续出击!@龙霸天=====x<奋勇出击×=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激荡(2气运汇聚【佛教】阵营y阵营积分+6666666获得经验+666", "ready": []}
+{"ts": "2026-12-10T21:48:07", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/214807-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-10T21:48:07", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-10T21:48:10", "event": "mission", "level": "info", "detail": "已发送：今日秘境#巫界"}
+{"ts": "2026-12-10T21:48:23", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "ocr", "confirm": {"ok": false, "matched_text": false, "attempts": 3, "composer": "", "note": "超时未确认，请人工核对"}, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/214822-after-wealth_snapshot.png"}
+{"ts": "2026-12-10T21:48:32", "event": "reply", "task": "wealth_snapshot", "blob": "7.巫骨山【探索0次x】 ^52条新消息 8.蚩尤战场【探索0次x】 9.毒雾沼【探索0次x】 10.雷兽巢【探索0次x】 11.巫魂台【探索0次x】 12.百鬼坡【探索0次】 13.断魂崖【探索0次x】 14.九黎祭坛【探索0次x】 15.万妖林【探索0次x】 16.魔藤谷【探索0次x】 17.巫王墓【探索0次x】 18.天雷古道【探索0次x】 19.上古战场【探索0次x】 20.天雷神魂殿【探索0次x】 财富 神话-凌阙 @龙霸天 ======我的财富====== 5金市:59,391,272 钻石:14,281 精粹:5 c轮回石:0/0 副本经验加成0%", "winner_hint": null, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/214832-reply-wealth_snapshot.png", "attempt": 0, "parsed": {"金币": 59391272, "钻石": 14281, "轮回石额度": 0, "轮回石数量": 0}}
+{"ts": "2026-12-10T21:48:32", "event": "task_fire", "task": "wealth_snapshot", "status": "sent", "why": null}
+{"ts": "2026-12-10T21:48:34", "event": "mission", "level": "warn", "detail": "今日秘境巫界 回复读不到（失败 2/3），本轮停手"}
+{"ts": "2026-12-10T21:48:40", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T21:48:54", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/214854-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（4.1/12h）"}
+{"ts": "2026-12-10T21:48:54", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（4.1/12h）"}
+{"ts": "2026-12-10T21:48:55", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-10T21:48:56", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/214855-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-10T21:48:56", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-10T21:49:02", "event": "mission", "level": "info", "detail": "已发送：今日秘境#巫界"}
+{"ts": "2026-12-10T21:49:20", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/214919-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（4.1/12h）"}
+{"ts": "2026-12-10T21:49:20", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（4.1/12h）"}
+{"ts": "2026-12-10T21:49:21", "event": "mission", "level": "warn", "detail": "今日秘境巫界 回复读不到（失败 3/3），本轮停手"}
+{"ts": "2026-12-10T21:49:22", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/214921-after-progress_probe.png", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-10T21:49:22", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-10T21:49:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T21:49:40", "event": "mission", "level": "info", "detail": "已发送：背包#秘境"}
+{"ts": "2026-12-10T21:49:48", "event": "mission", "level": "info", "detail": "背包已有秘境通行令 ×2，本次不买，直接消耗进秘境"}
+{"ts": "2026-12-10T21:49:57", "event": "mission", "level": "info", "detail": "已发送：进入秘境#巫界"}
+{"ts": "2026-12-10T21:50:01", "event": "mission", "level": "warn", "detail": "进入 巫界 失败（回复不像进入成功）：@龙霸天[19」秘境通行令(2)!背包已使用114/230；累计失败，继续尝试其它动作（不停机）"}
+{"ts": "2026-12-10T21:50:01", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 轮界域状态读不出/进不去）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-10T21:50:07", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T21:50:16", "event": "sent", "task": "liujie_record", "command": "六界榜单", "verified": "ocr", "confirm": {"ok": true, "matched_text": true, "attempts": 2}, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/215016-after-liujie_record.png"}
+{"ts": "2026-12-10T21:50:28", "event": "reply", "task": "liujie_record", "blob": "巫界秘境 — ^52条新消息 界域:巫界•蛮荒巫域•上古祭天 地点:【巫神岭】(01)大六太六 巫神岭图腾林立,鼓点从地底传来。 本地探索:0/3 坐骑速度:408 境内无时限 此行可能遇见【慈航使者】 【接受任务】接取,或【放弃任务】(放弃后需再探索才可能再遇) 【接受任务】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境】 六界榜单 神话-凌阙 @龙霸天 ==i六界实时积分inl== 妖族:8.07亿 龙族:7.87亿 巫教:7.80亿 道教:7.27亿 神族:7.00亿 佛教:6.53亿 ==路六界已结算路==", "winner_hint": "妖族:8.07亿", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/215028-reply-liujie_record.png", "attempt": 0}
+{"ts": "2026-12-10T21:50:28", "event": "liujie_first", "task": "liujie_record", "faction": "妖", "name": "妖族", "score": 807000000, "next_support_exclude": "妖族"}
+{"ts": "2026-12-10T21:50:28", "event": "task_fire", "task": "liujie_record", "status": "sent", "why": null}
+{"ts": "2026-12-10T21:50:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T21:50:44", "event": "mission", "level": "win", "detail": "自愈成功：「秘境」后状态已恢复，回到正常流程"}
+{"ts": "2026-12-10T21:50:44", "event": "mission", "level": "warn", "detail": "地点 04→01 突变（上次前往目标 4），先复核状态再按路线走"}
+{"ts": "2026-12-10T21:50:52", "event": "mission", "level": "info", "detail": "已发送：今日秘境#巫界"}
+{"ts": "2026-12-10T21:50:56", "event": "mission", "level": "info", "detail": "巫界 探索分布：{1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0, 9: 0, 10: 0, 11: 0, 12: 0, 13: 0, 14: 0, 15: 0, 16: 0, 17: 0, 18: 0, 19: 0, 20: 0}（已探索 0/20 点（共 0/60 次，还差 20 点））"}
+{"ts": "2026-12-10T21:51:04", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T21:51:07", "event": "mission", "level": "info", "detail": "地点 01 连续两轮读到，确认换点"}
+{"ts": "2026-12-10T21:51:16", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-10T21:51:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T21:51:39", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-10T21:51:42", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-10T21:51:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T21:51:54", "event": "mission", "level": "warn", "detail": "状态回复未识别：@龙霸天遇见【慈航使者】「渡口风急,请先在附近探索三次再来见我。」任务:完成地点探索×3完成奖励:每金币×300,000"}
+{"ts": "2026-12-10T21:52:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T21:52:50", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-10T21:53:41", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 323, "parsed": null, "cooling": [], "cd_left": {}, "raw": "@龙霸天x世界boss需在召唤它的群内战斗,请回到该群使用【boss#a】或【boss#q/w/e」@龙霸天x世界boss需在召唤它的群内战斗,请回到该群使用【boss#a】或【boss#tq/w/e】@龙霸天x世界boss需在召唤它的群内战斗,请回到该群使用【boss#ta】或【boss#ta/w/e】@龙霸天x世界boss需在召唤它的群内战斗,请回到该群使用【boss#ta】或【boss#a/w/e】"}
+{"ts": "2026-12-10T21:53:41", "event": "worldboss_not_in_group", "why": "本群无 boss，当轮立即自己召唤", "raw": "@龙霸天x世界boss需在召唤它的群内战斗,请回到该群使用【boss#a】或【boss#q/w/e」@龙霸天x世界boss需在召唤它的群内战斗,请回到该群使用【boss#a】或【boss#tq/w/e】@龙霸天x世界boss需在召唤它的群内战斗,请回到该群使用【boss#ta】或【boss#ta/w/e】@龙霸天x世界boss需在召唤它的群内战斗,请回到该群使用【boss#ta】或【boss#a/"}
+{"ts": "2026-12-10T21:53:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T21:54:07", "event": "worldboss_probe", "status": "alive", "raw": "@龙霸天3海面黑潮翻涌,滔天煞气席卷群聊疆域!3【龙霸天】成功召唤出全域强敌【每日魔王】等级参考:lv.109boss生命:10000000/10000000物防1x物攻456击杀奖励池:经验20000000(按伤害分配)本群今日剩余召唤:93/100召唤冷却1小时;今日24:00前未击杀则boss消失本群玩家可发送【boss#a】【boss#q/w/e】参与"}
+{"ts": "2026-12-10T21:54:07", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/215407-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-10T21:54:07", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-10T21:54:09", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-10T21:54:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T21:54:30", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-10T21:54:33", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-10T21:54:42", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T21:54:54", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-12-10T21:54:57", "event": "mission", "level": "info", "detail": "当前任务是秘境试炼，已发送「秘境试炼」开始挑战"}
+{"ts": "2026-12-10T21:55:06", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T21:55:21", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-10T21:55:37", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-10T21:55:50", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-10T21:55:53", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-10T21:56:02", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T21:56:14", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-10T21:56:21", "event": "mission", "level": "info", "detail": "已发送「提交任务」：@龙霸天任务完成你将事情交代给了【龙神使者】。「使者闭眼:试炼过了再睁。」获得:"}
+{"ts": "2026-12-10T21:56:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T21:56:45", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-10T21:56:52", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：@龙霸天x没有可提交的秘境任务。发送【接受任务】接取,或【放），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-10T21:57:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T21:57:16", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-10T21:57:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T21:57:46", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-10T21:57:49", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-10T21:57:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T21:58:10", "event": "mission", "level": "info", "detail": "已发送：提交物品"}
+{"ts": "2026-12-10T21:58:17", "event": "mission", "level": "info", "detail": "上交任务 百炼玄铁×10：背包 58 ≥ 10，已发送「提交物品」"}
+{"ts": "2026-12-10T21:58:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T21:58:41", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-10T21:58:45", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：@龙霸天x没有可提交的秘境任务。发送【接受任务】接取,或【放），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-10T21:58:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T21:58:57", "event": "mission", "level": "info", "detail": "地点1 探索 3/3 已满，按路线前往#02"}
+{"ts": "2026-12-10T21:59:11", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/215911-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（4.3/12h）"}
+{"ts": "2026-12-10T21:59:11", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（4.3/12h）"}
+{"ts": "2026-12-10T21:59:19", "event": "mission", "level": "info", "detail": "已发送：前往#02"}
+{"ts": "2026-12-10T21:59:43", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-10T22:00:38", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 327, "parsed": {"status": "alive", "hp": 7850312, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@龙霸天【狮子吼】造成625118点伤害!暴击!2佛教【六字箴言】暴击后伤害×142%(110%~200%)(625118点)敌人:7850312/10000000你:179051/1790511你对boss累计伤害:2149688(100.0%)@龙霸天x【伏魔掌】造成785415点伤害!暴击!佛教【六字箴言】暴击后伤害×178%(110%~200%)(785415点)敌人:7064897/10000000你:179051/179051i你对boss累计伤害:2935103(100.0%)"}
+{"ts": "2026-12-10T22:00:38", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/220038-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "hp": 7850312, "count": 327}
+{"ts": "2026-12-10T22:00:38", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-12-10T22:04:36", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/220435-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（4.4/12h）"}
+{"ts": "2026-12-10T22:04:36", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（4.4/12h）"}
+{"ts": "2026-12-10T22:04:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T22:04:59", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-10T22:06:14", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 331, "parsed": {"status": "alive", "hp": 5325928, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@龙霸天【狮子吼】造成542336点伤害!暴击!2佛教【六字箴言】暴击后伤害×122%(110%~200%)(542336点)敌人:5325928/10000000你:179051/179051你对boss累计伤害:4674072(100.0%)@龙霸天x【伏魔掌】造成812592点伤害!暴击!佛教【六字箴言】暴击后伤害×184%(110%~200%)(812592点)敌人:4513336/10000000你:179051/179051i你对boss累计伤害:5486664(100.0%)"}
+{"ts": "2026-12-10T22:06:14", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/220614-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "hp": 5325928, "count": 331}
+{"ts": "2026-12-10T22:06:14", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-12-10T22:06:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T22:06:38", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-10T22:06:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T22:07:04", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-10T22:07:20", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-10T22:07:37", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-10T22:07:40", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-10T22:07:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T22:08:03", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-10T22:08:16", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T22:08:31", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-10T22:08:46", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-10T22:09:02", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-10T22:09:06", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-10T22:09:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T22:09:28", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/220927-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（4.5/12h）"}
+{"ts": "2026-12-10T22:09:28", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（4.5/12h）"}
+{"ts": "2026-12-10T22:09:29", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-10T22:09:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T22:09:52", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
