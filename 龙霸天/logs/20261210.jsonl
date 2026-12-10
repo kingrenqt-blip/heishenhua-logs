@@ -2333,3 +2333,24 @@
 {"ts": "2026-12-10T12:03:25", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 214, "parsed": {"status": "alive", "hp": 1726160, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@龙霸天【天帝之怒】造成441388点伤害!暴击!敌人:1726160/10000000你:179057/179057你对boss累计伤害:4446006(53.7%)@龙霸天【神威斩】造成440090点伤害!兴暴击!神族【君临天下】无视敌方80%双防御敌人:1286070/10000000你:179057/179057i你对boss累计伤害:4886096(56.1%)"}
 {"ts": "2026-12-10T12:03:29", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-10T12:03:29", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-10T12:03:31", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-10T12:03:41", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T12:03:44", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 13, "committed": true}
+{"ts": "2026-12-10T12:04:03", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/120403-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（6.5/12h）"}
+{"ts": "2026-12-10T12:04:03", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（6.5/12h）"}
+{"ts": "2026-12-10T12:04:26", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-10T12:05:50", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 218, "parsed": {"status": "alive"}, "cooling": [], "cd_left": {}, "raw": "@龙霸天【天帝之怒】造成443818点伤害!>暴击!【每日魔王】被击败!奖励池:经验20,000,000金市1,000,000—按伤害分配—【龙霸天】伤害61.9%(6,223,892)经验+12,507,564(宗门+123,837)+619,186【龙霸天徒弟king】伤害38.1%(3,827,834)经验+8,987,202(宗门+1,370,929)+380,814本群今日剩余召唤:97/100群内boss战已结束@龙霸天x世界boss需在召唤它的群内战斗,请回到该群使用【boss#a】或【boss#q/w/e】"}
+{"ts": "2026-12-10T12:05:50", "event": "worldboss_not_in_group", "why": "本群无 boss，当轮立即自己召唤", "raw": "@龙霸天【天帝之怒】造成443818点伤害!>暴击!【每日魔王】被击败!奖励池:经验20,000,000金市1,000,000—按伤害分配—【龙霸天】伤害61.9%(6,223,892)经验+12,507,564(宗门+123,837)+619,186【龙霸天徒弟king】伤害38.1%(3,827,834)经验+8,987,202(宗门+1,370,929)+380,814本群今日剩余召唤:97"}
+{"ts": "2026-12-10T12:06:09", "event": "worldboss_probe", "status": "alive", "raw": "@龙霸天3海面黑潮翻涌,滔天煞气席卷群聊疆域!【龙霸天】成功召唤出全域强敌【每日魔王】等级参考:lv.109boss生命:10000000/10000000物防1x物攻456击杀奖励池:经验20000000(按伤害分配)本群今日剩余召唤:96/100召唤冷却1小时;今日24:00前未击杀则boss消失本群玩家可发送【boss#a)"}
+{"ts": "2026-12-10T12:06:09", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/120609-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-10T12:06:09", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-10T12:08:51", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261210/120850-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（6.5/12h）"}
+{"ts": "2026-12-10T12:08:51", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（6.5/12h）"}
+{"ts": "2026-12-10T12:09:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T12:09:19", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-10T12:09:23", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：x没有可提交的秘境任务。发送【接受任务】接取,或【放弃任务】），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-10T12:09:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T12:09:45", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-10T12:09:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-10T12:10:00", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-10T12:10:00", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
