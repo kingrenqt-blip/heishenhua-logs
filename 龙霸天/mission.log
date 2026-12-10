@@ -34739,3 +34739,66 @@ subprocess.TimeoutExpired: Command '['screencapture', '-x', '-R', '540,99,1175,8
 [15:59:24] 已发送：秘境
 [15:59:42] 已发送：接受任务
 [15:59:44] 接受任务（所有任务都不放弃）
+[15:59:56] 已发送：秘境
+[16:00:12] 已发送：秘境试炼
+[16:00:14] 当前任务是秘境试炼，已发送「秘境试炼」开始挑战
+[16:00:26] 已发送：秘境
+[16:00:56] 已发送：状态
+[16:01:39] 已发送：技能
+[16:01:57] 已发送：秘境#a
+[16:02:01] 战斗胜利
+[16:02:12] 已发送：秘境
+[16:02:25] 已发送：提交任务
+[16:02:30] 已发送「提交任务」：任务完成你将事情交代给了【天罡残魂】。「残魂睁眼:过我试炼,阵骨归你。」获得:3
+[16:02:42] 已发送：秘境
+[16:02:57] 已发送：提交任务
+[16:03:00] 没有可提交的任务（回执：x没有可提交的秘境任务。发送【接受任务】接取,或【放弃任务】），忽略常驻「任务已完成」行
+[16:03:10] 已发送：秘境
+[16:03:24] 已发送：秘境
+[16:03:37] 已发送：探索地点
+[16:03:51] 已发送：秘境
+[16:04:08] 已发送：探索地点
+[16:04:43] 已发送：秘境
+[16:04:48] 地点10 探索 3/3 已满，按路线前往#14
+[16:05:01] 已发送：前往#14
+[16:11:38] 未预期异常：TimeoutExpired(['screencapture', '-x', '-o', '-l', '15698', '/var/folders/_j/6j9y_jf52c17vjkcgxfs7tp40000gn/T/wxmacro_cap_b0hrzl9b.png'], 15)
+Traceback (most recent call last):
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 1934, in _run
+    self._step()
+    ~~~~~~~~~~^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 2055, in _step
+    b = self.send_wait("秘境", accept=_accept_status, allow_stale=True)
+        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 1840, in send_wait
+    self._type(text)
+    ~~~~~~~~~~^^^^^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/mission.py", line 1804, in _type
+    win, img, scale = scheduler.prepare(self.cfg, None)
+                      ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/scheduler.py", line 1523, in prepare
+    return _prepare_unlocked(cfg, state, pin)
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/scheduler.py", line 1568, in _prepare_unlocked
+    img = capture.capture(win)
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/capture.py", line 265, in capture
+    return _capture_by_window(win)
+  File "/Users/renqiangtang/Documents/黑神话/wechat-macro/wxmacro/capture.py", line 293, in _capture_by_window
+    proc = subprocess.run(
+        ["screencapture", "-x", "-o", "-l", str(win.id), path],
+        capture_output=True,
+        timeout=SCREENCAP_TIMEOUT,
+    )
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 2155, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/renqiangtang/.workbuddy/binaries/python/versions/3.13.12/lib/python3.13/subprocess.py", line 1269, in _check_timeout
+    raise TimeoutExpired(
+    ...<2 lines>...
+            stderr=b''.join(stderr_seq) if stderr_seq else None)
+subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '15698', '/var/folders/_j/6j9y_jf52c17vjkcgxfs7tp40000gn/T/wxmacro_cap_b0hrzl9b.png']' timed out after 15 seconds
+
