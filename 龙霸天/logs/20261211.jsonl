@@ -774,3 +774,6 @@
 {"ts": "2026-12-11T05:29:35", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
 {"ts": "2026-12-11T05:29:47", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/052947-after-dungeon_close.png", "status": "skipped", "why": "副本中 1.3/12h，打怪未完/合欢未完 未都做完"}
 {"ts": "2026-12-11T05:29:47", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "副本中 1.3/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-11T05:31:03", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 14, "committed": true}
+{"ts": "2026-12-11T05:31:40", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-11T05:31:40", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
