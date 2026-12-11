@@ -2786,3 +2786,6 @@
 {"ts": "2026-12-11T16:42:55", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
 {"ts": "2026-12-11T16:44:52", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-11T16:44:52", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-11T16:44:54", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-11T16:45:09", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-11T16:45:09", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
