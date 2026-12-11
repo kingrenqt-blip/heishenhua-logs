@@ -2912,3 +2912,8 @@
 {"ts": "2026-12-11T17:13:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
 {"ts": "2026-12-11T17:14:39", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-11T17:14:39", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-11T17:14:41", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-11T17:14:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T17:14:51", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 14, "committed": true}
+{"ts": "2026-12-11T17:15:15", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-11T17:15:15", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
