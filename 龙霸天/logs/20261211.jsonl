@@ -1577,3 +1577,6 @@
 {"ts": "2026-12-11T10:00:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
 {"ts": "2026-12-11T10:01:02", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-11T10:01:02", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-11T10:01:04", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-11T10:09:26", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-11T10:09:26", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
