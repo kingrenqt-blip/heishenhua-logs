@@ -2956,3 +2956,46 @@
 {"ts": "2026-12-11T17:23:23", "event": "mission", "level": "info", "detail": "龙界 → 逐件发升级阵法查缺哪个秘境（10 件：#10、#3、#1、#2、#4、#5、#6、#7、#8、#9）"}
 {"ts": "2026-12-11T17:23:25", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-11T17:23:25", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-11T17:23:28", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-11T17:23:35", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T17:23:36", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 14, "committed": true}
+{"ts": "2026-12-11T17:23:37", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/172337-after-zhengba_a.png", "status": "skipped", "why": "本轮已发（每 5 分钟一轮），259 秒后再发"}
+{"ts": "2026-12-11T17:23:37", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "本轮已发（每 5 分钟一轮），259 秒后再发"}
+{"ts": "2026-12-11T17:23:43", "event": "mission", "level": "warn", "detail": "按阵法材料需求优先去 道界（阵法还缺 8 件材料；当前界今日已进过，改试下一界）"}
+{"ts": "2026-12-11T17:23:43", "event": "mission", "level": "warn", "detail": "切换界域 → 道界（当前界今日已进过，改试下一界）"}
+{"ts": "2026-12-11T17:23:49", "event": "mission", "level": "info", "detail": "已发送：背包#秘境"}
+{"ts": "2026-12-11T17:24:00", "event": "mission", "level": "info", "detail": "背包已有秘境通行令 ×2，本次不买，直接消耗进秘境"}
+{"ts": "2026-12-11T17:24:08", "event": "mission", "level": "info", "detail": "已发送：进入秘境#道界"}
+{"ts": "2026-12-11T17:24:12", "event": "mission", "level": "warn", "detail": "进入 道界 失败（回复不像进入成功）：@龙霸天[19」秘境通行令(2)!背包已使用115/230；累计失败，继续尝试其它动作（不停机）"}
+{"ts": "2026-12-11T17:24:17", "event": "mission", "level": "info", "detail": "已发送：今日秘境#道界"}
+{"ts": "2026-12-11T17:24:24", "event": "mission", "level": "info", "detail": "道界 探索分布：{1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0, 9: 0, 10: 0, 11: 0, 12: 0, 13: 0, 14: 0, 15: 0, 16: 0, 17: 0, 18: 0, 19: 0, 20: 0}（已探索 0/20 点（共 0/60 次，还差 20 点））"}
+{"ts": "2026-12-11T17:24:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T17:24:45", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-11T17:24:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T17:25:17", "event": "worldboss_probe", "status": "alive", "raw": "@龙霸天群内boss战进行中【每日魔王】生命:9249522/10000000发送【boss#a】或【boss#q/w/e】参与战斗(若你正在打自己的怪,会优先打自己的战斗)"}
+{"ts": "2026-12-11T17:25:18", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/172517-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-11T17:25:18", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-11T17:25:21", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-11T17:25:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T17:25:42", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-11T17:25:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T17:26:07", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-11T17:26:16", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T17:26:31", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-12-11T17:26:41", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#2"}
+{"ts": "2026-12-11T17:26:56", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-11T17:27:09", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-11T17:27:20", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-11T17:27:33", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-11T17:27:40", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-11T17:27:40", "event": "mission", "level": "win", "detail": "镇魂#2 挑战成功"}
+{"ts": "2026-12-11T17:27:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T17:27:51", "event": "mission", "level": "warn", "detail": "状态回复未识别：@龙霸天x镇魂之战胜利你施展【狮子吼】,造成55679点伤害你击败了【深海龙王】获得:每金币×189,844泽海龙魂×1"}
+{"ts": "2026-12-11T17:28:17", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T17:28:24", "event": "mission", "level": "info", "detail": "地点1 探索 3/3 已满，按路线前往#02"}
+{"ts": "2026-12-11T17:28:35", "event": "mission", "level": "info", "detail": "已发送：前往#02"}
+{"ts": "2026-12-11T17:28:55", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/172855-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（9.2/12h）"}
+{"ts": "2026-12-11T17:28:55", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（9.2/12h）"}
+{"ts": "2026-12-11T17:29:18", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-11T17:30:35", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-11T17:30:35", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
