@@ -36869,3 +36869,7 @@ subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '15698',
 [18:02:07] 已发送：秘境
 [18:02:11] 状态回复未识别：16.天演台【探索0次x】17.古阵墓【探索0次x】18.奇门秘境【探索0次x】19.虚空裂谷【探索0次x】20.天机老
 [18:02:45] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[20:02:58] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[20:03:29] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[20:27:06] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[20:27:34] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
