@@ -1477,3 +1477,10 @@
 {"ts": "2026-12-11T08:39:14", "event": "task_fire", "task": "zhenfa_upgrade", "status": "sent", "why": null}
 {"ts": "2026-12-11T08:39:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
 {"ts": "2026-12-11T08:39:27", "event": "mission", "level": "win", "detail": "自愈成功：「秘境」后状态已恢复，回到正常流程"}
+{"ts": "2026-12-11T08:39:35", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-11T08:39:45", "event": "act_failed", "task": "dungeon_loop", "reason": "控制台已停止：不再把微信切到前台", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/083944-act-fail.png"}
+{"ts": "2026-12-11T08:39:45", "event": "task_fire", "task": "dungeon_loop", "status": "failed", "why": "控制台已停止：不再把微信切到前台"}
+{"ts": "2026-12-11T08:39:46", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 14, "committed": true}
+{"ts": "2026-12-11T08:39:47", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境"}
+{"ts": "2026-12-11T09:40:45", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-11T09:40:45", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
