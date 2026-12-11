@@ -2801,3 +2801,6 @@
 {"ts": "2026-12-11T16:46:58", "event": "reply", "task": "wealth_snapshot", "blob": "敌人:8617270/10000000 你:180867/180867 你对boss累计伤害:1382730(100.0%) boss#q 神话-凌阙 @龙霸天 光暴击! 【狮子吼】造成612633点伤害! 2佛教【六字箴言】暴击后伤害×138%(110%~200%)(612633点) 敌人:8004637/10000000 你:180867/180867 你对boss累计伤害:1995363(100.0%) boss#a 神话-凌阙 @龙霸天 x【伏魔掌】造成781268点伤害!暴击! 佛教【六字箴言】暴击后伤害×177%(110%~200%)(781268点) 敌人:7223369/10000000 你:180867/180867 i你对boss累计伤害:2776631(100.0%)", "winner_hint": "2佛教【六字箴言】暴击后伤害×138%(110%~200%)(612633点)", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/164658-reply-wealth_snapshot.png", "attempt": 1, "parsed": {}}
 {"ts": "2026-12-11T16:47:09", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-11T16:47:09", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-11T16:47:11", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-11T16:48:42", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-11T16:48:42", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
