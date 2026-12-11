@@ -2728,3 +2728,37 @@
 {"ts": "2026-12-11T16:02:13", "event": "task_fire", "task": "liujie_support", "status": "sent", "why": null}
 {"ts": "2026-12-11T16:02:33", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/160233-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（7.7/12h）"}
 {"ts": "2026-12-11T16:02:33", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（7.7/12h）"}
+{"ts": "2026-12-11T16:04:42", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 14, "committed": true}
+{"ts": "2026-12-11T16:06:23", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/160623-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-11T16:06:23", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-11T16:06:25", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/160625-after-daguai.png", "status": "skipped", "command": "打怪", "summoned": false, "skills": [], "why": "游戏回执今日打怪 8/8 已满，不再召唤"}
+{"ts": "2026-12-11T16:06:25", "event": "task_fire", "task": "daguai", "status": "skipped", "why": "游戏回执今日打怪 8/8 已满，不再召唤"}
+{"ts": "2026-12-11T16:06:49", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/160649-after-worldboss_loop.png", "status": "skipped", "why": "召唤冷却中，约 1642 秒后重试"}
+{"ts": "2026-12-11T16:06:49", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤冷却中，约 1642 秒后重试"}
+{"ts": "2026-12-11T16:07:30", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/160730-after-progress_probe.png", "status": "sent", "daguai": 7, "daguai_cap": 8, "hehuan": 5, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-12-11T16:07:30", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
+{"ts": "2026-12-11T16:10:34", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/161034-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（7.9/12h）"}
+{"ts": "2026-12-11T16:10:34", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（7.9/12h）"}
+{"ts": "2026-12-11T16:12:07", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/161206-after-worldboss_loop.png", "status": "skipped", "why": "召唤冷却中，约 1324 秒后重试"}
+{"ts": "2026-12-11T16:12:07", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤冷却中，约 1324 秒后重试"}
+{"ts": "2026-12-11T16:13:10", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/161310-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（7.9/12h）"}
+{"ts": "2026-12-11T16:13:10", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（7.9/12h）"}
+{"ts": "2026-12-11T16:17:20", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/161720-after-worldboss_loop.png", "status": "skipped", "why": "召唤冷却中，约 1011 秒后重试"}
+{"ts": "2026-12-11T16:17:20", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤冷却中，约 1011 秒后重试"}
+{"ts": "2026-12-11T16:22:38", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/162237-after-worldboss_loop.png", "status": "skipped", "why": "召唤冷却中，约 693 秒后重试"}
+{"ts": "2026-12-11T16:22:38", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤冷却中，约 693 秒后重试"}
+{"ts": "2026-12-11T16:23:41", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/162340-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（8.1/12h）"}
+{"ts": "2026-12-11T16:23:41", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（8.1/12h）"}
+{"ts": "2026-12-11T16:25:53", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/162553-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（8.1/12h）"}
+{"ts": "2026-12-11T16:25:53", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（8.1/12h）"}
+{"ts": "2026-12-11T16:27:34", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-11T16:27:51", "event": "mission", "level": "info", "detail": "已发送：今日秘境收益"}
+{"ts": "2026-12-11T16:27:53", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/162753-after-worldboss_loop.png", "status": "skipped", "why": "召唤冷却中，约 378 秒后重试"}
+{"ts": "2026-12-11T16:27:53", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤冷却中，约 378 秒后重试"}
+{"ts": "2026-12-11T16:28:04", "event": "mission", "level": "win", "detail": "今日秘境收益（控制台手动）：金币 27,623,015；材料 灵息草×40、阴阳阵砂×30、厚土晶×20、坎水符石×15、银月水砂×14、虛空晶砂×13"}
+{"ts": "2026-12-11T16:32:38", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-11T16:33:07", "event": "waiting-window", "why": "微信窗口 id=325 (1175x811) 在窗口列表里（全量 166 个），但不在屏幕上（在屏仅 2 个）。被最小化/隐藏，或控制台会话被远程接管、锁屏时都会这样。此时按屏幕坐标点击会落到别的应用上，已拒绝操作；调度只会走 Dock 的 AXPress 还原，手动跑请让微信真正显示在屏幕上。"}
+{"ts": "2026-12-11T16:33:27", "event": "waiting-window", "why": "微信窗口 id=325 (1175x811) 在窗口列表里（全量 166 个），但不在屏幕上（在屏仅 2 个）。被最小化/隐藏，或控制台会话被远程接管、锁屏时都会这样。此时按屏幕坐标点击会落到别的应用上，已拒绝操作；调度只会走 Dock 的 AXPress 还原，手动跑请让微信真正显示在屏幕上。"}
+{"ts": "2026-12-11T16:33:47", "event": "waiting-window", "why": "微信窗口 id=325 (1175x811) 在窗口列表里（全量 166 个），但不在屏幕上（在屏仅 2 个）。被最小化/隐藏，或控制台会话被远程接管、锁屏时都会这样。此时按屏幕坐标点击会落到别的应用上，已拒绝操作；调度只会走 Dock 的 AXPress 还原，手动跑请让微信真正显示在屏幕上。"}
+{"ts": "2026-12-11T16:34:08", "event": "waiting-window", "why": "微信窗口 id=325 (1175x811) 在窗口列表里（全量 166 个），但不在屏幕上（在屏仅 2 个）。被最小化/隐藏，或控制台会话被远程接管、锁屏时都会这样。此时按屏幕坐标点击会落到别的应用上，已拒绝操作；调度只会走 Dock 的 AXPress 还原，手动跑请让微信真正显示在屏幕上。"}
+{"ts": "2026-12-11T16:34:28", "event": "waiting-window", "why": "微信窗口 id=325 (1175x811) 在窗口列表里（全量 166 个），但不在屏幕上（在屏仅 2 个）。被最小化/隐藏，或控制台会话被远程接管、锁屏时都会这样。此时按屏幕坐标点击会落到别的应用上，已拒绝操作；调度只会走 Dock 的 AXPress 还原，手动跑请让微信真正显示在屏幕上。"}
