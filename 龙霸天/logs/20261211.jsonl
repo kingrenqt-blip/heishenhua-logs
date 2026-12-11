@@ -2830,3 +2830,10 @@
 {"ts": "2026-12-11T16:56:31", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
 {"ts": "2026-12-11T16:56:34", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-11T16:56:34", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-11T16:56:36", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-11T16:56:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T16:56:46", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 14, "committed": true}
+{"ts": "2026-12-11T16:57:03", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-11T16:57:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T16:58:26", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-11T16:58:26", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
