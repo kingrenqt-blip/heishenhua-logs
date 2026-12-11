@@ -2881,3 +2881,17 @@
 {"ts": "2026-12-11T17:06:51", "event": "task_fire", "task": "daguai", "status": "skipped", "why": "游戏回执今日打怪 8/8 已满，不再召唤"}
 {"ts": "2026-12-11T17:08:34", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-11T17:08:34", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-11T17:08:36", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-11T17:08:44", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T17:08:45", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 14, "committed": true}
+{"ts": "2026-12-11T17:08:56", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-11T17:10:09", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/171008-after-zhengba_a.png", "status": "skipped", "why": "争霸技能回复读不出，跳过本轮"}
+{"ts": "2026-12-11T17:10:09", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "争霸技能回复读不出，跳过本轮"}
+{"ts": "2026-12-11T17:10:11", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-12-11T17:11:29", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/171128-after-progress_probe.png", "status": "sent", "daguai": 7, "daguai_cap": 8, "hehuan": 5, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-12-11T17:11:29", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
+{"ts": "2026-12-11T17:11:43", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T17:11:50", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-12-11T17:11:52", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-11T17:12:25", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-11T17:12:25", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
