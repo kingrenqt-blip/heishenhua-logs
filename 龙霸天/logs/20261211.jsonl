@@ -2857,3 +2857,27 @@
 {"ts": "2026-12-11T17:03:33", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
 {"ts": "2026-12-11T17:03:35", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-11T17:03:35", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-11T17:03:37", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-11T17:03:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T17:03:46", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 14, "committed": true}
+{"ts": "2026-12-11T17:03:58", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-11T17:04:00", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-11T17:04:02", "event": "ui", "action": "mission", "detail": "秘境任务已在运行"}
+{"ts": "2026-12-11T17:04:10", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T17:04:12", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/170411-after-worldboss_loop.png", "status": "skipped", "why": "召唤查询 333 秒前刚发过"}
+{"ts": "2026-12-11T17:04:12", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤查询 333 秒前刚发过"}
+{"ts": "2026-12-11T17:04:18", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-12-11T17:04:28", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-11T17:04:30", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/170430-after-worldboss_loop.png", "status": "skipped", "why": "召唤查询 352 秒前刚发过"}
+{"ts": "2026-12-11T17:04:30", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤查询 352 秒前刚发过"}
+{"ts": "2026-12-11T17:05:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-11T17:05:56", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-12-11T17:06:01", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-11T17:06:03", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/170602-after-worldboss_loop.png", "status": "skipped", "why": "召唤查询 445 秒前刚发过"}
+{"ts": "2026-12-11T17:06:03", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤查询 445 秒前刚发过"}
+{"ts": "2026-12-11T17:06:49", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/170649-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-11T17:06:49", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-11T17:06:51", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261211/170650-after-daguai.png", "status": "skipped", "command": "打怪", "summoned": false, "skills": [], "why": "游戏回执今日打怪 8/8 已满，不再召唤"}
+{"ts": "2026-12-11T17:06:51", "event": "task_fire", "task": "daguai", "status": "skipped", "why": "游戏回执今日打怪 8/8 已满，不再召唤"}
+{"ts": "2026-12-11T17:08:34", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-11T17:08:34", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
