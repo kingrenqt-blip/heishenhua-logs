@@ -8,3 +8,21 @@
 {"ts": "2026-12-12T00:00:36", "event": "mission", "level": "info", "detail": "已发送：今日秘境#道界"}
 {"ts": "2026-12-12T00:00:42", "event": "mission", "level": "info", "detail": "道界 探索分布：{1: 3, 2: 3, 3: 1, 4: 3, 5: 3, 6: 3, 7: 3, 8: 3, 9: 3, 10: 3, 11: 3, 12: 3, 13: 3, 14: 3, 15: 3, 16: 3, 17: 3, 18: 3, 19: 3, 20: 3}（已探索 19/20 点（共 58/60 次，还差 1 点））"}
 {"ts": "2026-12-12T00:00:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-12T00:00:53", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-12T00:00:59", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-12T00:01:01", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 15, "committed": true}
+{"ts": "2026-12-12T00:01:07", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-12T00:01:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-12T00:01:20", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-12T00:01:24", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-12T00:01:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-12T00:01:31", "event": "mission", "level": "info", "detail": "地点3 探索 3/3 已满，按路线前往#07"}
+{"ts": "2026-12-12T00:01:38", "event": "mission", "level": "info", "detail": "已发送：前往#07"}
+{"ts": "2026-12-12T00:01:54", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-12T00:02:03", "event": "worldboss_probe", "status": "alive", "raw": "@龙霸天3海面黑潮翻涌,滔天煞气席卷群聊疆域!3【龙霸天】成功召唤出全域强敌【每日魔王】等级参考:lv.110boss生命:10000000/10000000x物攻460物防1击杀奖励池:经验20000000(按伤害分配)本群今日剩余召唤:99/100召唤冷却1小时;今日24:00前未击杀则boss消失本群玩家可发送【boss#a】【boss#q/w/e】参与"}
+{"ts": "2026-12-12T00:02:04", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261212/000203-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-12T00:02:04", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-12T00:02:31", "event": "routine", "task": "lunhui_boss", "routine": "lunhui_boss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261212/000231-after-lunhui_boss.png", "status": "sent", "why": "轮回石额度0/数量0→跳过召唤，摘星令6", "stones": 0, "stone_qty": 0, "tokens": 6, "exchanged": false}
+{"ts": "2026-12-12T00:02:31", "event": "task_fire", "task": "lunhui_boss", "status": "sent", "why": "轮回石额度0/数量0→跳过召唤，摘星令6"}
+{"ts": "2026-12-12T00:03:47", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-12T00:03:47", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
