@@ -2721,3 +2721,30 @@
 {"ts": "2026-12-12T13:26:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
 {"ts": "2026-12-12T13:26:57", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
 {"ts": "2026-12-12T13:27:02", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-12T13:27:10", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-12-12T13:27:15", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#6"}
+{"ts": "2026-12-12T13:27:16", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 15, "committed": true}
+{"ts": "2026-12-12T13:27:22", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-12T13:27:29", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-12T13:27:38", "event": "routine", "task": "wanling", "routine": "wanling", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261212/132737-after-wanling.png", "status": "skipped", "searched": 3, "why": "墟域搜寻冷却中（388s），398s 后重试"}
+{"ts": "2026-12-12T13:27:38", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "墟域搜寻冷却中（388s），398s 后重试"}
+{"ts": "2026-12-12T13:27:59", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "reply": "@龙霸天=====××奋勇出击××=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激荡©气运汇聚【神族】阵营y阵营积分+6666666•获得经验+6666666(硝烟未散,速速继续出击!@龙霸天=====x<奋勇出击×=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激荡(2气运汇聚【妖族】阵营y阵营积分+6666666获得经验+666", "ready": []}
+{"ts": "2026-12-12T13:27:59", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261212/132759-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-12T13:27:59", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-12T13:28:00", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-12T13:28:02", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261212/132801-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-12T13:28:02", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-12T13:28:07", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-12T13:28:14", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261212/132813-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（5.7/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-12T13:28:14", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（5.7/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-12T13:28:19", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261212/132818-after-progress_probe.png", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-12T13:28:19", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-12T13:28:27", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-12T13:28:49", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261212/132848-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（5.7/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-12T13:28:49", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（5.7/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-12T13:28:54", "event": "mission", "level": "info", "detail": "已发送：秘境#e"}
+{"ts": "2026-12-12T13:29:15", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-12T13:29:23", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-12T13:29:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-12T13:29:34", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-12T13:29:34", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
