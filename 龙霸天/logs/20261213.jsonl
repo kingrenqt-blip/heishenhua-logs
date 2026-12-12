@@ -2297,3 +2297,12 @@
 {"ts": "2026-12-13T07:16:11", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
 {"ts": "2026-12-13T07:16:33", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
 {"ts": "2026-12-13T07:16:33", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T07:16:54", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T07:16:54", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T07:17:04", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 16, "committed": true}
+{"ts": "2026-12-13T07:17:04", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261213/071704-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（1.2/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-13T07:17:04", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（1.2/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-13T07:17:25", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T07:17:25", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T07:17:47", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-13T07:17:47", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
