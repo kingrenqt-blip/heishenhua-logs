@@ -1917,3 +1917,24 @@
 {"ts": "2026-12-13T06:37:28", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
 {"ts": "2026-12-13T06:37:46", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-13T06:37:46", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-13T06:37:48", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-13T06:37:48", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T06:37:48", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T06:37:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T06:37:56", "event": "mission", "level": "info", "detail": "必做采集任务：主动前往【九重天阶】（02）采集"}
+{"ts": "2026-12-13T06:37:57", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 16, "committed": true}
+{"ts": "2026-12-13T06:38:00", "event": "mission", "level": "info", "detail": "已发送：前往#02"}
+{"ts": "2026-12-13T06:38:10", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T06:38:10", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T06:38:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T06:38:23", "event": "mission", "level": "info", "detail": "必做采集任务：主动前往【九重天阶】（02）采集"}
+{"ts": "2026-12-13T06:38:27", "event": "mission", "level": "info", "detail": "已发送：前往#02"}
+{"ts": "2026-12-13T06:38:32", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T06:38:32", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T06:38:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T06:38:51", "event": "mission", "level": "info", "detail": "必做采集任务：主动前往【九重天阶】（02）采集"}
+{"ts": "2026-12-13T06:38:54", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T06:38:54", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T06:38:55", "event": "mission", "level": "info", "detail": "已发送：前往#02"}
+{"ts": "2026-12-13T06:38:59", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-13T06:38:59", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
