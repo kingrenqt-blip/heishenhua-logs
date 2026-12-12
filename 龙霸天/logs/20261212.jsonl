@@ -7354,3 +7354,14 @@
 {"ts": "2026-12-12T21:29:09", "event": "task_fire", "task": "garden_care", "status": "sent", "why": "灵植园护理：spy、page"}
 {"ts": "2026-12-12T21:29:32", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261212/212931-after-worldboss_loop.png", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
 {"ts": "2026-12-12T21:29:32", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-12T21:30:00", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 15, "committed": true}
+{"ts": "2026-12-12T21:30:35", "event": "routine", "task": "xixing_nan", "routine": "xixing", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261212/213035-after-xixing_nan.png", "status": "skipped", "why": "今日已停：81/81 已到终点（最后一关已处理），22:00 收尾发 领取#证道功德"}
+{"ts": "2026-12-12T21:30:36", "event": "task_fire", "task": "xixing_nan", "status": "skipped", "why": "今日已停：81/81 已到终点（最后一关已处理），22:00 收尾发 领取#证道功德"}
+{"ts": "2026-12-12T21:32:09", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261212/213209-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（1.6/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-12T21:32:09", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（1.6/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-12T21:33:11", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "reply": "@龙霸天=====×<奋勇出击×=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激荡气运汇聚【神族】阵营阵营积分+6666666•获得经验+6666666(硝烟未散,速速继续出击!@龙霸天奋勇出击×=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激荡©气运汇聚【神族】阵营1阵营积分+6666666•获得经验+6666666硝烟未散,速", "ready": []}
+{"ts": "2026-12-12T21:33:11", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261212/213311-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-12T21:33:11", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-12T21:34:38", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261212/213438-after-worldboss_loop.png", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-12T21:34:38", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-12T21:35:48", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境"}
