@@ -744,3 +744,254 @@
 {"ts": "2026-12-13T03:43:19", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
 {"ts": "2026-12-13T03:43:40", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
 {"ts": "2026-12-13T03:43:40", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:44:01", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:44:01", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:44:12", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 16, "committed": true}
+{"ts": "2026-12-13T03:44:23", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:44:23", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:44:44", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:44:44", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:44:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T03:44:59", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-13T03:45:05", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:45:05", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:45:12", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 41, "parsed": null, "cooling": [], "cd_left": {}, "raw": "@龙霸天======我的状态======k副本探索中了持续时长1小时22分钟当前血量:181775/181775开始时间:12/1302:22:25打怪冷却10分50秒世界boss:今日已进攻2/24场双倍经验卡生效中(剩余638小时32分钟)【回血】可用"}
+{"ts": "2026-12-13T03:45:13", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261213/034512-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "count": 41, "why": "回复读不到boss战内容，转查询重探"}
+{"ts": "2026-12-13T03:45:13", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "回复读不到boss战内容，转查询重探"}
+{"ts": "2026-12-13T03:45:14", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T03:45:21", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T03:45:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T03:45:27", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:45:27", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:45:38", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261213/034537-after-dungeon_loop.png", "status": "skipped", "why": "副本中 1.4/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-13T03:45:38", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 1.4/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-13T03:45:43", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-13T03:45:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T03:45:56", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T03:46:00", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:46:00", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:46:01", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T03:46:09", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T03:46:14", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T03:46:21", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:46:21", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:46:23", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-13T03:46:26", "event": "mission", "level": "info", "detail": "已发送「提交任务」：@龙霸天任务完成你将事情交代给了【太古龙裔】。「裔要十处海图。」获得:5金币×2"}
+{"ts": "2026-12-13T03:46:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T03:46:38", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-13T03:46:41", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：@龙霸天x没有可提交的秘境任务。发送【接受任务】接取,或【放），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-13T03:46:43", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:46:43", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:46:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T03:46:49", "event": "mission", "level": "info", "detail": "地点13 探索 3/3 已满，按路线前往#11"}
+{"ts": "2026-12-13T03:46:56", "event": "mission", "level": "info", "detail": "已发送：前往#11"}
+{"ts": "2026-12-13T03:47:05", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-13T03:47:05", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:47:05", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:47:14", "event": "worldboss_probe", "status": "dead", "raw": "@龙霸天x世界boss召唤冷却中,剩余17分38秒"}
+{"ts": "2026-12-13T03:47:14", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261213/034714-after-worldboss_loop.png", "status": "sent", "probe": "dead", "why": "召唤冷却中，1063 秒后重试召唤"}
+{"ts": "2026-12-13T03:47:14", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "召唤冷却中，1063 秒后重试召唤"}
+{"ts": "2026-12-13T03:47:26", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:47:26", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:47:47", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:47:47", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:48:09", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:48:09", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:48:30", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:48:30", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:48:51", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:48:51", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:49:13", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:49:13", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:49:34", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:49:34", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:49:55", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:49:55", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:50:17", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:50:17", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:50:38", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:50:38", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:50:59", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:50:59", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:51:20", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:51:20", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:51:42", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:51:42", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:52:03", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:52:03", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:52:24", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:52:24", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:52:26", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261213/035225-after-worldboss_loop.png", "status": "skipped", "why": "召唤冷却中，约 744 秒后重试"}
+{"ts": "2026-12-13T03:52:26", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤冷却中，约 744 秒后重试"}
+{"ts": "2026-12-13T03:52:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T03:52:38", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T03:52:43", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T03:52:46", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:52:46", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:52:51", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-13T03:52:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T03:53:04", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T03:53:08", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:53:08", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:53:10", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T03:53:17", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-13T03:53:19", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-13T03:53:23", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T03:53:28", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-13T03:53:30", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:53:30", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:53:36", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-13T03:53:43", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-13T03:53:47", "event": "mission", "level": "warn", "detail": "任务进度 1/15（需击杀 15 只，超过 5 只），按用户规则发「秘境逃跑」"}
+{"ts": "2026-12-13T03:53:50", "event": "mission", "level": "info", "detail": "已发送：秘境逃跑"}
+{"ts": "2026-12-13T03:53:51", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:53:51", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:54:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T03:54:10", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T03:54:13", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:54:13", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:54:17", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-13T03:54:26", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-13T03:54:34", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-13T03:54:34", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:54:34", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:54:54", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-13T03:54:55", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:54:55", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:54:58", "event": "mission", "level": "warn", "detail": "任务进度 2/15（需击杀 15 只，超过 5 只），按用户规则发「秘境逃跑」"}
+{"ts": "2026-12-13T03:55:02", "event": "mission", "level": "info", "detail": "已发送：秘境逃跑"}
+{"ts": "2026-12-13T03:55:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T03:55:16", "event": "mission", "level": "info", "detail": "地点11 探索 3/3 已满，按路线前往#10"}
+{"ts": "2026-12-13T03:55:17", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:55:17", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:55:29", "event": "mission", "level": "info", "detail": "已发送：前往#10"}
+{"ts": "2026-12-13T03:55:41", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261213/035540-after-hehuan_mozhu.png", "status": "sent", "summon_replied": true, "killed_in": 2, "skipped_cd": []}
+{"ts": "2026-12-13T03:55:41", "event": "task_fire", "task": "hehuan_mozhu", "status": "sent", "why": null}
+{"ts": "2026-12-13T03:56:02", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-13T03:56:02", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:56:02", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:56:04", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261213/035603-after-worldboss_loop.png", "status": "skipped", "why": "召唤冷却中，约 526 秒后重试"}
+{"ts": "2026-12-13T03:56:04", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤冷却中，约 526 秒后重试"}
+{"ts": "2026-12-13T03:56:13", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261213/035613-after-dungeon_loop.png", "status": "skipped", "why": "副本中 1.6/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-13T03:56:13", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 1.6/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-13T03:56:22", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261213/035621-after-dungeon_close.png", "status": "skipped", "why": "副本中 1.6/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-13T03:56:22", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "副本中 1.6/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-13T03:56:31", "event": "daguai_pre", "step": "enter", "command": "", "ok": true, "note": "状态=副本探索中，跳过结束双修/进入副本前置"}
+{"ts": "2026-12-13T03:56:37", "event": "daguai_summon", "ok": true, "summoned": false, "raw": ""}
+{"ts": "2026-12-13T03:56:49", "event": "daguai_attack", "task": "daguai", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "attempted": ["boss#e", "boss#w", "boss#q", "boss#a"], "cooling": [], "raw": "@龙霸天【金刚怒目】造成581320点伤害!暴击!佛教【六字箴言】暴击后伤害×126%(110%~200%)(581320点)?灰烬猎犬被击败!经验+2828000$金币+700000•专属强化石+11今日打怪4/8宗门lv.1经验+1%双倍经验卡生效中(剩余638小时20分钟)经验进度:4411806908/11000000000"}
+{"ts": "2026-12-13T03:56:49", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261213/035649-after-daguai.png", "status": "sent", "command": "打怪+boss#e,boss#w,boss#q,boss#a", "summoned": true, "skills": ["boss#e", "boss#w", "boss#q", "boss#a"], "cooling": []}
+{"ts": "2026-12-13T03:56:49", "event": "task_fire", "task": "daguai", "status": "sent", "why": null}
+{"ts": "2026-12-13T03:56:59", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261213/035658-after-progress_probe.png", "status": "sent", "daguai": 4, "daguai_cap": 8, "hehuan": 4, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-12-13T03:56:59", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
+{"ts": "2026-12-13T03:57:20", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:57:20", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:57:41", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:57:41", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:58:03", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:58:03", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:58:24", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:58:24", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:58:45", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:58:45", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:59:07", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:59:07", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:59:28", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:59:28", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T03:59:49", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T03:59:49", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:00:11", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:00:11", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:00:32", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:00:32", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:00:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T04:00:53", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-13T04:00:53", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:00:53", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:00:55", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261213/040055-after-worldboss_loop.png", "status": "skipped", "why": "召唤冷却中，约 235 秒后重试"}
+{"ts": "2026-12-13T04:00:55", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤冷却中，约 235 秒后重试"}
+{"ts": "2026-12-13T04:01:15", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:01:15", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:01:36", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:01:36", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:01:57", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:01:57", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:02:10", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T04:02:18", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-13T04:02:18", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:02:18", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:02:20", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261213/040219-after-worldboss_loop.png", "status": "skipped", "why": "召唤冷却中，约 150 秒后重试"}
+{"ts": "2026-12-13T04:02:20", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤冷却中，约 150 秒后重试"}
+{"ts": "2026-12-13T04:02:40", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:02:40", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:03:01", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:03:01", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:03:22", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:03:22", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:03:43", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:03:43", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:04:05", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:04:05", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:04:26", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:04:26", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:04:47", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:04:47", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:05:09", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:05:09", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:05:30", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:05:30", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:05:51", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:05:51", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:06:13", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:06:13", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:06:34", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:06:34", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:06:44", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261213/040643-after-dungeon_loop.png", "status": "skipped", "why": "副本中 1.7/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-13T04:06:44", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 1.7/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-13T04:07:05", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:07:05", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:07:26", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:07:26", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:07:36", "event": "worldboss_probe", "status": "alive", "raw": "@龙霸天3海面黑潮翻涌,滔天煞气席卷群聊疆域!【龙霸天】成功召唤出全域强敌【每日魔王】等级参考:lv.110boss生命:10000000/10000000物防1x物攻460击杀奖励池:经验20000000(按伤害分配)本群今日剩余召唤:97/100召唤冷却1小时;今日24:00前未击杀则boss消失本群玩家可发送【boss#a】"}
+{"ts": "2026-12-13T04:07:36", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261213/040736-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-13T04:07:36", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-13T04:07:48", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:07:48", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:08:09", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:08:09", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:08:31", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:08:31", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:08:52", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:08:52", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:09:13", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:09:13", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:09:35", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:09:35", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:09:56", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:09:56", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:10:17", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:10:17", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:10:39", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:10:39", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:11:00", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:11:00", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:11:21", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:11:21", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:11:42", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:11:42", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:11:52", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261213/041152-after-dungeon_close.png", "status": "skipped", "why": "副本中 1.8/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-13T04:11:52", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "副本中 1.8/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-13T04:12:13", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:12:13", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:12:35", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:12:35", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:12:56", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:12:56", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:13:17", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 45, "parsed": {"status": "alive", "hp": 8375781, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@龙霸天【业火红莲】造成874023点伤害!暴击!佛教【六字箴言】暴击后伤害×191%(110%~200%)(874023点)敌人:8375781/10000000你:181775/181775你对boss累计伤害:1624219(100.0%)黑神话星辰@龙霸天【狮子吼】造成508737点伤害!>暴击!2佛教【六字箴言】暴击后伤害×112%(110%~200%)(508737点)改人:7867044/10000000你:181775/181775你对boss累计伤害:2132956(100.0%)"}
+{"ts": "2026-12-13T04:13:17", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261213/041317-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "hp": 8375781, "count": 45}
+{"ts": "2026-12-13T04:13:18", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-12-13T04:13:18", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:13:18", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:13:39", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:13:39", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-13T04:14:01", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-13T04:14:01", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
