@@ -28,3 +28,46 @@
 {"ts": "2026-12-13T15:29:29", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
 {"ts": "2026-12-13T17:26:23", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-13T17:26:23", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-13T17:26:25", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
+{"ts": "2026-12-13T17:26:42", "event": "log_upload", "status": "failed", "why": "From github.com:kingrenqt-blip/heishenhua-logs\n * branch            main       -> FETCH_HEAD\nRebasing (1/1)\nCommitter identity unknown\n\n*** Please tell me who you are.\n\nRun\n\n  git config --global user.email \"you@example.com\"\n  git config --global user.name \"Your Name\"\n\nto set your account's default identity.\nOmit --global to set the identity only in this repository.\n\nfatal: unable to auto-detect email address (got 'ren@DESKTOP-FAAP57C.(none)')", "instance": "好运气", "files": 2, "committed": true}
+{"ts": "2026-12-13T17:28:33", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:28:33", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:31:37", "event": "act_failed", "task": "zhengba_a", "reason": "输入框校验失败：期望 '争霸技能'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\173136-act-fail.png"}
+{"ts": "2026-12-13T17:31:37", "event": "task_fire", "task": "zhengba_a", "status": "failed", "why": "输入框校验失败：期望 '争霸技能'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:33:06", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:33:06", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:36:13", "event": "act_failed", "task": "wanling", "reason": "输入框校验失败：期望 '万灵驯骑'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\173612-act-fail.png"}
+{"ts": "2026-12-13T17:36:16", "event": "task_fire", "task": "wanling", "status": "failed", "why": "输入框校验失败：期望 '万灵驯骑'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:38:04", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:38:04", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:39:22", "event": "worldboss_heal", "hp": [92405, 924051], "raw": "小副本探索中?持续时长9小时52分钟当前血量:92405/924051开始时间:12/1307:44:18打怪可用世界boss:今日已进攻1/24场双倍经验卡生效中(剩余134小时54分钟)【回血】可用"}
+{"ts": "2026-12-13T17:39:34", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "short-unreadable", "confirm": {"ok": true, "matched_text": false, "attempts": 1}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\173934-after-wealth_snapshot.png"}
+{"ts": "2026-12-13T17:39:46", "event": "reply", "task": "wealth_snapshot", "blob": "落4~15本2群(详阅公告)(44) w刘烂 ====我的财富====== 个145条新消息 金币:4,227,987 钻石:443 精粹:4 轮回石:0/0 副本经验加成0% 飞龙在天 争霸技能", "winner_hint": null, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\173946-reply-wealth_snapshot.png", "attempt": 0, "parsed": {"金币": 4227987, "钻石": 443, "轮回石额度": 0, "轮回石数量": 0}}
+{"ts": "2026-12-13T17:39:46", "event": "task_fire", "task": "wealth_snapshot", "status": "sent", "why": null}
+{"ts": "2026-12-13T17:41:17", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:41:18", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:53:24", "event": "worldboss_attack", "commands": [], "count": 0, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-13T17:53:24", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\175324-after-worldboss_loop.png", "status": "sent", "command": "", "count": 0, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-13T17:53:24", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-13T17:54:52", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:54:52", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:54:52", "event": "mission", "level": "warn", "detail": "自愈启动（连续动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340））：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-13T17:55:19", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\175519-after-dungeon_loop.png", "status": "skipped", "why": "副本中 10.2/12h，打怪未完/合欢未完 未都做完（已按游戏状态纠正本地记录）"}
+{"ts": "2026-12-13T17:55:22", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 10.2/12h，打怪未完/合欢未完 未都做完（已按游戏状态纠正本地记录）"}
+{"ts": "2026-12-13T17:55:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T17:58:36", "event": "act_failed", "task": "hehuan_mozhu", "reason": "输入框校验失败：期望 '合欢魔主'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\175836-act-fail.png"}
+{"ts": "2026-12-13T17:58:36", "event": "task_fire", "task": "hehuan_mozhu", "status": "failed", "why": "输入框校验失败：期望 '合欢魔主'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:58:40", "event": "mission", "level": "warn", "detail": "消息区只读到 orphan-fallback 的回复，不是发给我（@好运气）的，已跳过"}
+{"ts": "2026-12-13T17:58:41", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\175840-after-dungeon_close.png", "status": "skipped", "why": "刚切换过双修/副本，300 秒内不重复执行"}
+{"ts": "2026-12-13T17:58:41", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "刚切换过双修/副本，300 秒内不重复执行"}
+{"ts": "2026-12-13T17:59:08", "event": "group_switch", "frm": "详阅公告", "to": "详略公告", "ok": false, "why": "切群失败：左侧会话列表里没看到「详略公告」（上下翻过列表也没有）"}
+{"ts": "2026-12-13T17:59:10", "event": "daguai_pre", "step": "enter", "command": "", "ok": true, "note": "状态=副本探索中，跳过结束双修/进入副本前置"}
+{"ts": "2026-12-13T17:59:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T17:59:51", "event": "daguai_summon", "ok": false, "summoned": false, "raw": ""}
+{"ts": "2026-12-13T18:11:55", "event": "daguai_attack", "task": "daguai", "commands": [], "attempted": ["boss#e", "boss#w", "boss#q", "boss#a"], "cooling": [], "raw": ""}
+{"ts": "2026-12-13T18:11:56", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\181155-after-daguai.png", "status": "skipped", "command": "打怪", "summoned": true, "skills": [], "cooling": [], "why": "技能指令均未确认发送，本轮不计打怪次数，下轮重试"}
+{"ts": "2026-12-13T18:11:56", "event": "task_fire", "task": "daguai", "status": "skipped", "why": "技能指令均未确认发送，本轮不计打怪次数，下轮重试"}
+{"ts": "2026-12-13T18:12:36", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\181235-after-progress_probe.png", "status": "sent", "daguai": 0, "daguai_cap": 8, "hehuan": 0, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-12-13T18:12:36", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
+{"ts": "2026-12-13T18:12:50", "event": "group_switch", "frm": "详阅公告", "to": "详略公告", "ok": false, "why": "切群失败：左侧会话列表里没看到「详略公告」（上下翻过列表也没有）"}
+{"ts": "2026-12-13T18:12:53", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
