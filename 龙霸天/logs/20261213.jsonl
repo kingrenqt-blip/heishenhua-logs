@@ -6136,3 +6136,6 @@
 {"ts": "2026-12-13T21:35:22", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤冷却中，约 318 秒后重试"}
 {"ts": "2026-12-13T21:36:43", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-13T21:36:43", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-13T21:36:45", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-13T21:37:28", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-13T21:37:28", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
