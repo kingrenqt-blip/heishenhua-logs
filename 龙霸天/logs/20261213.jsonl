@@ -3463,3 +3463,11 @@
 {"ts": "2026-12-13T09:45:24", "event": "mission", "level": "info", "detail": "已发送：秘境"}
 {"ts": "2026-12-13T09:45:29", "event": "mission", "level": "info", "detail": "地点11 探索 3/3 已满，按路线前往#10"}
 {"ts": "2026-12-13T09:45:35", "event": "mission", "level": "info", "detail": "已发送：前往#10"}
+{"ts": "2026-12-13T09:45:42", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-13T09:45:50", "event": "worldboss_probe", "status": "alive", "raw": "@龙霸天3海面黑潮翻涌,滔天煞气席卷群聊疆域!【龙霸天】成功召唤出全域强敌【每日魔王】等级参考:lv.110boss生命:10000000/10000000x物攻460物防1击杀奖励池:经验20000000(按伤害分配)本群今日剩余召唤:99/100召唤冷却1小时;今日24:00前未击杀则boss消失本群玩家可发送【boss#a】【boss#q/w/e】参与"}
+{"ts": "2026-12-13T09:45:50", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261213/094550-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-13T09:45:50", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-13T09:45:51", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 16, "committed": true}
+{"ts": "2026-12-13T09:46:59", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境"}
+{"ts": "2026-12-13T14:44:55", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-13T14:44:55", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
