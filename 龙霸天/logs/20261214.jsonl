@@ -3295,3 +3295,776 @@
 {"ts": "2026-12-14T05:11:14", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
 {"ts": "2026-12-14T05:11:14", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
 {"ts": "2026-12-14T05:11:22", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:11:26", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:11:26", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:11:38", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 17, "committed": true}
+{"ts": "2026-12-14T05:11:42", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:11:46", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:11:46", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:11:46", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:11:49", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:11:50", "event": "auto_switch", "task": "worldboss_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:11:52", "event": "guard_wrong_chat", "task": "worldboss_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051150-wrong-chat.png"}
+{"ts": "2026-12-14T05:11:53", "event": "auto_switch", "task": "wealth_snapshot", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:11:55", "event": "task_fire", "task": "worldboss_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:11:56", "event": "guard_wrong_chat", "task": "wealth_snapshot", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051153-wrong-chat.png"}
+{"ts": "2026-12-14T05:11:58", "event": "task_fire", "task": "wealth_snapshot", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:12:02", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:12:06", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:12:06", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:12:06", "event": "mission", "level": "warn", "detail": "自愈第 27 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-14T05:12:07", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:12:11", "event": "auto_switch", "task": "garden_care", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:12:11", "event": "guard_wrong_chat", "task": "garden_care", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051211-wrong-chat.png"}
+{"ts": "2026-12-14T05:12:14", "event": "task_fire", "task": "garden_care", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:12:14", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:12:18", "event": "auto_switch", "task": "dungeon_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:12:18", "event": "guard_wrong_chat", "task": "dungeon_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051218-wrong-chat.png"}
+{"ts": "2026-12-14T05:12:21", "event": "task_fire", "task": "dungeon_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:12:21", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:12:25", "event": "auto_switch", "task": "hehuan_mozhu", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:12:26", "event": "guard_wrong_chat", "task": "hehuan_mozhu", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051225-wrong-chat.png"}
+{"ts": "2026-12-14T05:12:28", "event": "task_fire", "task": "hehuan_mozhu", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:12:35", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:12:39", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:12:40", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:12:43", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:12:44", "event": "auto_switch", "task": "dungeon_close", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:12:45", "event": "guard_wrong_chat", "task": "dungeon_close", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051244-wrong-chat.png"}
+{"ts": "2026-12-14T05:12:47", "event": "task_fire", "task": "dungeon_close", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:12:48", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:12:52", "event": "auto_switch", "task": "daguai", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:12:53", "event": "guard_wrong_chat", "task": "daguai", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051252-wrong-chat.png"}
+{"ts": "2026-12-14T05:12:56", "event": "task_fire", "task": "daguai", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:12:59", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:13:04", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:13:04", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:13:08", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:13:08", "event": "auto_switch", "task": "progress_probe", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:13:09", "event": "guard_wrong_chat", "task": "progress_probe", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051308-wrong-chat.png"}
+{"ts": "2026-12-14T05:13:12", "event": "task_fire", "task": "progress_probe", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:13:24", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:13:28", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:13:28", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:13:47", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:13:52", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:13:52", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:13:55", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:13:56", "event": "auto_switch", "task": "worldboss_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:13:58", "event": "guard_wrong_chat", "task": "worldboss_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051356-wrong-chat.png"}
+{"ts": "2026-12-14T05:13:59", "event": "auto_switch", "task": "wealth_snapshot", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:13:59", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:14:00", "event": "task_fire", "task": "worldboss_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:14:01", "event": "guard_wrong_chat", "task": "wealth_snapshot", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051359-wrong-chat.png"}
+{"ts": "2026-12-14T05:14:03", "event": "task_fire", "task": "wealth_snapshot", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:14:04", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:14:07", "event": "auto_switch", "task": "garden_care", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:14:10", "event": "guard_wrong_chat", "task": "garden_care", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051407-wrong-chat.png"}
+{"ts": "2026-12-14T05:14:12", "event": "task_fire", "task": "garden_care", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:14:16", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:14:21", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:14:21", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:14:24", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:14:24", "event": "mission", "level": "warn", "detail": "自愈启动（连续会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-14T05:14:25", "event": "auto_switch", "task": "dungeon_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:14:28", "event": "guard_wrong_chat", "task": "dungeon_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051425-wrong-chat.png"}
+{"ts": "2026-12-14T05:14:30", "event": "task_fire", "task": "dungeon_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:14:34", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:14:38", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:14:38", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:14:38", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:14:42", "event": "auto_switch", "task": "hehuan_mozhu", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:14:43", "event": "guard_wrong_chat", "task": "hehuan_mozhu", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051442-wrong-chat.png"}
+{"ts": "2026-12-14T05:14:45", "event": "task_fire", "task": "hehuan_mozhu", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:14:49", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:14:53", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:14:53", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:14:53", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:14:57", "event": "auto_switch", "task": "dungeon_close", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:14:58", "event": "guard_wrong_chat", "task": "dungeon_close", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051457-wrong-chat.png"}
+{"ts": "2026-12-14T05:15:00", "event": "task_fire", "task": "dungeon_close", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:15:04", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:15:08", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:15:08", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:15:08", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:15:12", "event": "auto_switch", "task": "daguai", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:15:13", "event": "guard_wrong_chat", "task": "daguai", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051512-wrong-chat.png"}
+{"ts": "2026-12-14T05:15:16", "event": "task_fire", "task": "daguai", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:15:20", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:15:24", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:15:24", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:15:25", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:15:28", "event": "auto_switch", "task": "progress_probe", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:15:29", "event": "guard_wrong_chat", "task": "progress_probe", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051528-wrong-chat.png"}
+{"ts": "2026-12-14T05:15:32", "event": "task_fire", "task": "progress_probe", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:15:35", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:15:39", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:15:39", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:15:47", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:15:51", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:15:51", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:15:51", "event": "mission", "level": "warn", "detail": "自愈第 28 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-14T05:16:00", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:16:03", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:16:04", "event": "auto_switch", "task": "worldboss_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:16:06", "event": "guard_wrong_chat", "task": "worldboss_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051604-wrong-chat.png"}
+{"ts": "2026-12-14T05:16:07", "event": "auto_switch", "task": "wealth_snapshot", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:16:08", "event": "guard_wrong_chat", "task": "wealth_snapshot", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051607-wrong-chat.png"}
+{"ts": "2026-12-14T05:16:09", "event": "task_fire", "task": "worldboss_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:16:11", "event": "task_fire", "task": "wealth_snapshot", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:16:11", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:16:15", "event": "auto_switch", "task": "garden_care", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:16:16", "event": "guard_wrong_chat", "task": "garden_care", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051615-wrong-chat.png"}
+{"ts": "2026-12-14T05:16:18", "event": "task_fire", "task": "garden_care", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:16:22", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:16:26", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:16:26", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:16:29", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:16:30", "event": "auto_switch", "task": "dungeon_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:16:31", "event": "guard_wrong_chat", "task": "dungeon_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051630-wrong-chat.png"}
+{"ts": "2026-12-14T05:16:34", "event": "task_fire", "task": "dungeon_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:16:34", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:16:38", "event": "auto_switch", "task": "hehuan_mozhu", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:16:40", "event": "guard_wrong_chat", "task": "hehuan_mozhu", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051638-wrong-chat.png"}
+{"ts": "2026-12-14T05:16:42", "event": "task_fire", "task": "hehuan_mozhu", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:16:46", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:16:50", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:16:50", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:16:53", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:16:54", "event": "auto_switch", "task": "dungeon_close", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:16:55", "event": "guard_wrong_chat", "task": "dungeon_close", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051654-wrong-chat.png"}
+{"ts": "2026-12-14T05:16:58", "event": "task_fire", "task": "dungeon_close", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:16:58", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:17:02", "event": "auto_switch", "task": "daguai", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:17:04", "event": "guard_wrong_chat", "task": "daguai", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051702-wrong-chat.png"}
+{"ts": "2026-12-14T05:17:06", "event": "task_fire", "task": "daguai", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:17:10", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:17:14", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:17:14", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:17:18", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:17:19", "event": "auto_switch", "task": "progress_probe", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:17:19", "event": "guard_wrong_chat", "task": "progress_probe", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051719-wrong-chat.png"}
+{"ts": "2026-12-14T05:17:22", "event": "task_fire", "task": "progress_probe", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:17:34", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:17:38", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:17:39", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:17:58", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:18:02", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:18:02", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:18:05", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:18:06", "event": "auto_switch", "task": "worldboss_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:18:09", "event": "guard_wrong_chat", "task": "worldboss_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051806-wrong-chat.png"}
+{"ts": "2026-12-14T05:18:10", "event": "auto_switch", "task": "wealth_snapshot", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:18:10", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:18:10", "event": "mission", "level": "warn", "detail": "自愈启动（连续会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-14T05:18:11", "event": "task_fire", "task": "worldboss_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:18:12", "event": "guard_wrong_chat", "task": "wealth_snapshot", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051810-wrong-chat.png"}
+{"ts": "2026-12-14T05:18:14", "event": "task_fire", "task": "wealth_snapshot", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:18:21", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:18:25", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:18:25", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:18:25", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:18:29", "event": "auto_switch", "task": "garden_care", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:18:30", "event": "guard_wrong_chat", "task": "garden_care", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051829-wrong-chat.png"}
+{"ts": "2026-12-14T05:18:34", "event": "task_fire", "task": "garden_care", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:18:36", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:18:41", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:18:41", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:18:41", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:18:45", "event": "auto_switch", "task": "dungeon_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:18:46", "event": "guard_wrong_chat", "task": "dungeon_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051845-wrong-chat.png"}
+{"ts": "2026-12-14T05:18:49", "event": "task_fire", "task": "dungeon_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:18:52", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:18:56", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:18:56", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:18:56", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:19:00", "event": "auto_switch", "task": "hehuan_mozhu", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:19:01", "event": "guard_wrong_chat", "task": "hehuan_mozhu", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051900-wrong-chat.png"}
+{"ts": "2026-12-14T05:19:04", "event": "task_fire", "task": "hehuan_mozhu", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:19:08", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:19:12", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:19:12", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:19:12", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:19:16", "event": "auto_switch", "task": "dungeon_close", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:19:17", "event": "guard_wrong_chat", "task": "dungeon_close", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051916-wrong-chat.png"}
+{"ts": "2026-12-14T05:19:20", "event": "task_fire", "task": "dungeon_close", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:19:23", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:19:27", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:19:27", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:19:28", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:19:32", "event": "auto_switch", "task": "daguai", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:19:33", "event": "guard_wrong_chat", "task": "daguai", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051932-wrong-chat.png"}
+{"ts": "2026-12-14T05:19:35", "event": "task_fire", "task": "daguai", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:19:39", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:19:43", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:19:43", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:19:43", "event": "mission", "level": "warn", "detail": "自愈第 29 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-14T05:19:43", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:19:47", "event": "auto_switch", "task": "progress_probe", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:19:48", "event": "guard_wrong_chat", "task": "progress_probe", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/051947-wrong-chat.png"}
+{"ts": "2026-12-14T05:19:50", "event": "task_fire", "task": "progress_probe", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:20:12", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:20:20", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:20:21", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:20:24", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:20:25", "event": "auto_switch", "task": "worldboss_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:20:27", "event": "guard_wrong_chat", "task": "worldboss_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052025-wrong-chat.png"}
+{"ts": "2026-12-14T05:20:28", "event": "auto_switch", "task": "wealth_snapshot", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:20:29", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:20:30", "event": "task_fire", "task": "worldboss_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:20:31", "event": "guard_wrong_chat", "task": "wealth_snapshot", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052028-wrong-chat.png"}
+{"ts": "2026-12-14T05:20:34", "event": "task_fire", "task": "wealth_snapshot", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:20:34", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:20:38", "event": "auto_switch", "task": "garden_care", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:20:39", "event": "guard_wrong_chat", "task": "garden_care", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052038-wrong-chat.png"}
+{"ts": "2026-12-14T05:20:42", "event": "task_fire", "task": "garden_care", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:20:45", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:20:49", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:20:50", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:20:53", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:20:54", "event": "auto_switch", "task": "dungeon_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:20:54", "event": "guard_wrong_chat", "task": "dungeon_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052054-wrong-chat.png"}
+{"ts": "2026-12-14T05:20:57", "event": "task_fire", "task": "dungeon_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:20:57", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:21:01", "event": "auto_switch", "task": "hehuan_mozhu", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:21:03", "event": "guard_wrong_chat", "task": "hehuan_mozhu", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052101-wrong-chat.png"}
+{"ts": "2026-12-14T05:21:05", "event": "task_fire", "task": "hehuan_mozhu", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:21:09", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:21:13", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:21:14", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:21:17", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:21:18", "event": "auto_switch", "task": "dungeon_close", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:21:18", "event": "guard_wrong_chat", "task": "dungeon_close", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052118-wrong-chat.png"}
+{"ts": "2026-12-14T05:21:21", "event": "task_fire", "task": "dungeon_close", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:21:21", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:21:25", "event": "auto_switch", "task": "daguai", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:21:27", "event": "guard_wrong_chat", "task": "daguai", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052125-wrong-chat.png"}
+{"ts": "2026-12-14T05:21:30", "event": "task_fire", "task": "daguai", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:21:33", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:21:38", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:21:38", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:21:41", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:21:42", "event": "auto_switch", "task": "progress_probe", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:21:42", "event": "guard_wrong_chat", "task": "progress_probe", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052142-wrong-chat.png"}
+{"ts": "2026-12-14T05:21:45", "event": "task_fire", "task": "progress_probe", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:21:57", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:22:01", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:22:02", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:22:02", "event": "mission", "level": "warn", "detail": "自愈启动（连续会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-14T05:22:11", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:22:20", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:22:20", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:22:21", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:22:24", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:22:24", "event": "auto_switch", "task": "worldboss_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:22:27", "event": "guard_wrong_chat", "task": "worldboss_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052224-wrong-chat.png"}
+{"ts": "2026-12-14T05:22:28", "event": "auto_switch", "task": "wealth_snapshot", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:22:30", "event": "task_fire", "task": "worldboss_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:22:30", "event": "guard_wrong_chat", "task": "wealth_snapshot", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052228-wrong-chat.png"}
+{"ts": "2026-12-14T05:22:34", "event": "task_fire", "task": "wealth_snapshot", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:22:37", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:22:41", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:22:41", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:22:41", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:22:45", "event": "auto_switch", "task": "garden_care", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:22:46", "event": "guard_wrong_chat", "task": "garden_care", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052245-wrong-chat.png"}
+{"ts": "2026-12-14T05:22:48", "event": "task_fire", "task": "garden_care", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:22:51", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:22:55", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:22:55", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:22:55", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:22:59", "event": "auto_switch", "task": "dungeon_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:23:00", "event": "guard_wrong_chat", "task": "dungeon_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052259-wrong-chat.png"}
+{"ts": "2026-12-14T05:23:03", "event": "task_fire", "task": "dungeon_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:23:06", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:23:10", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:23:10", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:23:10", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:23:14", "event": "auto_switch", "task": "hehuan_mozhu", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:23:15", "event": "guard_wrong_chat", "task": "hehuan_mozhu", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052314-wrong-chat.png"}
+{"ts": "2026-12-14T05:23:17", "event": "task_fire", "task": "hehuan_mozhu", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:23:21", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:23:25", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:23:25", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:23:25", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:23:29", "event": "auto_switch", "task": "dungeon_close", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:23:30", "event": "guard_wrong_chat", "task": "dungeon_close", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052329-wrong-chat.png"}
+{"ts": "2026-12-14T05:23:33", "event": "task_fire", "task": "dungeon_close", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:23:36", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:23:40", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:23:40", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:23:40", "event": "mission", "level": "warn", "detail": "自愈第 30 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-14T05:23:41", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:23:45", "event": "auto_switch", "task": "daguai", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:23:45", "event": "guard_wrong_chat", "task": "daguai", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052345-wrong-chat.png"}
+{"ts": "2026-12-14T05:23:48", "event": "task_fire", "task": "daguai", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:23:48", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:23:52", "event": "auto_switch", "task": "progress_probe", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:23:53", "event": "guard_wrong_chat", "task": "progress_probe", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052352-wrong-chat.png"}
+{"ts": "2026-12-14T05:23:56", "event": "task_fire", "task": "progress_probe", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:24:09", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:24:13", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:24:14", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:24:31", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:24:35", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:24:36", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:24:39", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:24:40", "event": "auto_switch", "task": "worldboss_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:24:42", "event": "guard_wrong_chat", "task": "worldboss_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052440-wrong-chat.png"}
+{"ts": "2026-12-14T05:24:43", "event": "auto_switch", "task": "wealth_snapshot", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:24:44", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:24:45", "event": "task_fire", "task": "worldboss_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:24:45", "event": "guard_wrong_chat", "task": "wealth_snapshot", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052443-wrong-chat.png"}
+{"ts": "2026-12-14T05:24:48", "event": "task_fire", "task": "wealth_snapshot", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:24:48", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:24:52", "event": "auto_switch", "task": "garden_care", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:24:54", "event": "guard_wrong_chat", "task": "garden_care", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052452-wrong-chat.png"}
+{"ts": "2026-12-14T05:24:56", "event": "task_fire", "task": "garden_care", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:25:00", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:25:04", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:25:04", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:25:08", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:25:08", "event": "auto_switch", "task": "dungeon_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:25:09", "event": "guard_wrong_chat", "task": "dungeon_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052508-wrong-chat.png"}
+{"ts": "2026-12-14T05:25:12", "event": "task_fire", "task": "dungeon_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:25:12", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:25:16", "event": "auto_switch", "task": "hehuan_mozhu", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:25:18", "event": "guard_wrong_chat", "task": "hehuan_mozhu", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052516-wrong-chat.png"}
+{"ts": "2026-12-14T05:25:20", "event": "task_fire", "task": "hehuan_mozhu", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:25:24", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:25:28", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:25:28", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:25:31", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:25:32", "event": "auto_switch", "task": "dungeon_close", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:25:33", "event": "guard_wrong_chat", "task": "dungeon_close", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052532-wrong-chat.png"}
+{"ts": "2026-12-14T05:25:35", "event": "task_fire", "task": "dungeon_close", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:25:36", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:25:40", "event": "auto_switch", "task": "daguai", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:25:41", "event": "guard_wrong_chat", "task": "daguai", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052540-wrong-chat.png"}
+{"ts": "2026-12-14T05:25:44", "event": "task_fire", "task": "daguai", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:25:48", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:25:52", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:25:52", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:25:56", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:25:56", "event": "mission", "level": "warn", "detail": "自愈启动（连续会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-14T05:25:56", "event": "auto_switch", "task": "progress_probe", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:25:59", "event": "guard_wrong_chat", "task": "progress_probe", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052556-wrong-chat.png"}
+{"ts": "2026-12-14T05:26:02", "event": "task_fire", "task": "progress_probe", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:26:05", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:26:09", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:26:09", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:26:17", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:26:21", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:26:21", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:26:29", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:26:39", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:26:39", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:26:39", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:26:42", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:26:43", "event": "auto_switch", "task": "worldboss_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:26:45", "event": "guard_wrong_chat", "task": "worldboss_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052643-wrong-chat.png"}
+{"ts": "2026-12-14T05:26:46", "event": "auto_switch", "task": "wealth_snapshot", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:26:48", "event": "task_fire", "task": "worldboss_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:26:49", "event": "guard_wrong_chat", "task": "wealth_snapshot", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052646-wrong-chat.png"}
+{"ts": "2026-12-14T05:26:51", "event": "task_fire", "task": "wealth_snapshot", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:26:55", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:26:59", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:26:59", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:26:59", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:27:03", "event": "auto_switch", "task": "garden_care", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:27:04", "event": "guard_wrong_chat", "task": "garden_care", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052703-wrong-chat.png"}
+{"ts": "2026-12-14T05:27:07", "event": "task_fire", "task": "garden_care", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:27:10", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:27:14", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:27:14", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:27:15", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:27:19", "event": "auto_switch", "task": "dungeon_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:27:20", "event": "guard_wrong_chat", "task": "dungeon_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052719-wrong-chat.png"}
+{"ts": "2026-12-14T05:27:22", "event": "task_fire", "task": "dungeon_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:27:25", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:27:30", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:27:30", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:27:30", "event": "mission", "level": "warn", "detail": "自愈第 31 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-14T05:27:30", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:27:34", "event": "auto_switch", "task": "hehuan_mozhu", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:27:34", "event": "guard_wrong_chat", "task": "hehuan_mozhu", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052734-wrong-chat.png"}
+{"ts": "2026-12-14T05:27:37", "event": "task_fire", "task": "hehuan_mozhu", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:27:37", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:27:41", "event": "auto_switch", "task": "dungeon_close", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:27:42", "event": "guard_wrong_chat", "task": "dungeon_close", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052741-wrong-chat.png"}
+{"ts": "2026-12-14T05:27:44", "event": "task_fire", "task": "dungeon_close", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:27:44", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:27:48", "event": "auto_switch", "task": "daguai", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:27:49", "event": "guard_wrong_chat", "task": "daguai", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052748-wrong-chat.png"}
+{"ts": "2026-12-14T05:27:52", "event": "task_fire", "task": "daguai", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:27:58", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:28:02", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:28:03", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:28:06", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:28:07", "event": "auto_switch", "task": "progress_probe", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:28:08", "event": "guard_wrong_chat", "task": "progress_probe", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052807-wrong-chat.png"}
+{"ts": "2026-12-14T05:28:10", "event": "task_fire", "task": "progress_probe", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:28:23", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:28:27", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:28:27", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:28:46", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:28:50", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:28:50", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:28:53", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:28:54", "event": "auto_switch", "task": "worldboss_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:28:56", "event": "guard_wrong_chat", "task": "worldboss_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052854-wrong-chat.png"}
+{"ts": "2026-12-14T05:28:57", "event": "auto_switch", "task": "wealth_snapshot", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:28:58", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:28:59", "event": "task_fire", "task": "worldboss_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:28:59", "event": "guard_wrong_chat", "task": "wealth_snapshot", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052857-wrong-chat.png"}
+{"ts": "2026-12-14T05:29:02", "event": "task_fire", "task": "wealth_snapshot", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:29:03", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:29:07", "event": "auto_switch", "task": "garden_care", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:29:08", "event": "guard_wrong_chat", "task": "garden_care", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052907-wrong-chat.png"}
+{"ts": "2026-12-14T05:29:11", "event": "task_fire", "task": "garden_care", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:29:14", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:29:18", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:29:18", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:29:22", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:29:22", "event": "auto_switch", "task": "dungeon_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:29:23", "event": "guard_wrong_chat", "task": "dungeon_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052922-wrong-chat.png"}
+{"ts": "2026-12-14T05:29:26", "event": "task_fire", "task": "dungeon_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:29:26", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:29:30", "event": "auto_switch", "task": "hehuan_mozhu", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:29:32", "event": "guard_wrong_chat", "task": "hehuan_mozhu", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052930-wrong-chat.png"}
+{"ts": "2026-12-14T05:29:34", "event": "task_fire", "task": "hehuan_mozhu", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:29:38", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:29:42", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:29:42", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:29:45", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:29:45", "event": "mission", "level": "warn", "detail": "自愈启动（连续会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-14T05:29:46", "event": "auto_switch", "task": "dungeon_close", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:29:48", "event": "guard_wrong_chat", "task": "dungeon_close", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/052946-wrong-chat.png"}
+{"ts": "2026-12-14T05:29:51", "event": "task_fire", "task": "dungeon_close", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:29:53", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:29:57", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:29:57", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:29:58", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:30:02", "event": "auto_switch", "task": "daguai", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:30:03", "event": "guard_wrong_chat", "task": "daguai", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053002-wrong-chat.png"}
+{"ts": "2026-12-14T05:30:05", "event": "task_fire", "task": "daguai", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:30:09", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:30:13", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:30:13", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:30:13", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:30:17", "event": "auto_switch", "task": "progress_probe", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:30:18", "event": "guard_wrong_chat", "task": "progress_probe", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053017-wrong-chat.png"}
+{"ts": "2026-12-14T05:30:21", "event": "task_fire", "task": "progress_probe", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:30:25", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:30:29", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:30:29", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:30:37", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:30:41", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:30:41", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:30:49", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:30:59", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:30:59", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:30:59", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:31:02", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:31:03", "event": "auto_switch", "task": "worldboss_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:31:05", "event": "guard_wrong_chat", "task": "worldboss_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053103-wrong-chat.png"}
+{"ts": "2026-12-14T05:31:06", "event": "auto_switch", "task": "wealth_snapshot", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:31:08", "event": "task_fire", "task": "worldboss_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:31:08", "event": "guard_wrong_chat", "task": "wealth_snapshot", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053106-wrong-chat.png"}
+{"ts": "2026-12-14T05:31:11", "event": "task_fire", "task": "wealth_snapshot", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:31:15", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:31:19", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:31:19", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:31:19", "event": "mission", "level": "warn", "detail": "自愈第 32 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-14T05:31:19", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:31:24", "event": "auto_switch", "task": "garden_care", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:31:24", "event": "guard_wrong_chat", "task": "garden_care", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053124-wrong-chat.png"}
+{"ts": "2026-12-14T05:31:27", "event": "task_fire", "task": "garden_care", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:31:27", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:31:31", "event": "auto_switch", "task": "dungeon_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:31:32", "event": "guard_wrong_chat", "task": "dungeon_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053131-wrong-chat.png"}
+{"ts": "2026-12-14T05:31:34", "event": "task_fire", "task": "dungeon_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:31:35", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:31:38", "event": "auto_switch", "task": "hehuan_mozhu", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:31:39", "event": "guard_wrong_chat", "task": "hehuan_mozhu", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053138-wrong-chat.png"}
+{"ts": "2026-12-14T05:31:42", "event": "task_fire", "task": "hehuan_mozhu", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:31:48", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:31:52", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:31:52", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:31:55", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:31:56", "event": "auto_switch", "task": "dungeon_close", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:31:57", "event": "guard_wrong_chat", "task": "dungeon_close", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053156-wrong-chat.png"}
+{"ts": "2026-12-14T05:32:00", "event": "task_fire", "task": "dungeon_close", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:32:00", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:32:04", "event": "auto_switch", "task": "daguai", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:32:05", "event": "guard_wrong_chat", "task": "daguai", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053204-wrong-chat.png"}
+{"ts": "2026-12-14T05:32:08", "event": "task_fire", "task": "daguai", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:32:11", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:32:15", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:32:16", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:32:19", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:32:20", "event": "auto_switch", "task": "progress_probe", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:32:21", "event": "guard_wrong_chat", "task": "progress_probe", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053220-wrong-chat.png"}
+{"ts": "2026-12-14T05:32:24", "event": "task_fire", "task": "progress_probe", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:32:35", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:32:39", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:32:40", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:33:00", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:33:04", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:33:04", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:33:07", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:33:08", "event": "auto_switch", "task": "worldboss_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:33:10", "event": "guard_wrong_chat", "task": "worldboss_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053308-wrong-chat.png"}
+{"ts": "2026-12-14T05:33:11", "event": "auto_switch", "task": "wealth_snapshot", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:33:12", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:33:13", "event": "task_fire", "task": "worldboss_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:33:13", "event": "guard_wrong_chat", "task": "wealth_snapshot", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053311-wrong-chat.png"}
+{"ts": "2026-12-14T05:33:16", "event": "task_fire", "task": "wealth_snapshot", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:33:16", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:33:20", "event": "auto_switch", "task": "garden_care", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:33:22", "event": "guard_wrong_chat", "task": "garden_care", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053320-wrong-chat.png"}
+{"ts": "2026-12-14T05:33:25", "event": "task_fire", "task": "garden_care", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:33:28", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:33:32", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:33:33", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:33:36", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:33:36", "event": "mission", "level": "warn", "detail": "自愈启动（连续会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-14T05:33:37", "event": "auto_switch", "task": "dungeon_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:33:39", "event": "guard_wrong_chat", "task": "dungeon_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053337-wrong-chat.png"}
+{"ts": "2026-12-14T05:33:42", "event": "task_fire", "task": "dungeon_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:33:45", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:33:49", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:33:49", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:33:50", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:33:54", "event": "auto_switch", "task": "hehuan_mozhu", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:33:55", "event": "guard_wrong_chat", "task": "hehuan_mozhu", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053354-wrong-chat.png"}
+{"ts": "2026-12-14T05:33:58", "event": "task_fire", "task": "hehuan_mozhu", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:34:01", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:34:05", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:34:05", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:34:06", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:34:10", "event": "auto_switch", "task": "dungeon_close", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:34:11", "event": "guard_wrong_chat", "task": "dungeon_close", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053410-wrong-chat.png"}
+{"ts": "2026-12-14T05:34:14", "event": "task_fire", "task": "dungeon_close", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:34:18", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:34:22", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:34:22", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:34:22", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:34:26", "event": "auto_switch", "task": "daguai", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:34:27", "event": "guard_wrong_chat", "task": "daguai", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053426-wrong-chat.png"}
+{"ts": "2026-12-14T05:34:30", "event": "task_fire", "task": "daguai", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:34:33", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:34:37", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:34:37", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:34:37", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:34:41", "event": "auto_switch", "task": "progress_probe", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:34:42", "event": "guard_wrong_chat", "task": "progress_probe", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053441-wrong-chat.png"}
+{"ts": "2026-12-14T05:34:45", "event": "task_fire", "task": "progress_probe", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:34:48", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:34:52", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:34:52", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:35:00", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:35:04", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:35:04", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:35:04", "event": "mission", "level": "warn", "detail": "自愈第 33 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-14T05:35:13", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:35:16", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:35:17", "event": "auto_switch", "task": "worldboss_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:35:19", "event": "guard_wrong_chat", "task": "worldboss_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053517-wrong-chat.png"}
+{"ts": "2026-12-14T05:35:20", "event": "auto_switch", "task": "wealth_snapshot", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:35:21", "event": "guard_wrong_chat", "task": "wealth_snapshot", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053520-wrong-chat.png"}
+{"ts": "2026-12-14T05:35:24", "event": "task_fire", "task": "worldboss_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:35:25", "event": "task_fire", "task": "wealth_snapshot", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:35:33", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:35:37", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:35:37", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:35:40", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:35:41", "event": "auto_switch", "task": "garden_care", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:35:42", "event": "guard_wrong_chat", "task": "garden_care", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053541-wrong-chat.png"}
+{"ts": "2026-12-14T05:35:44", "event": "task_fire", "task": "garden_care", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:35:45", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:35:49", "event": "auto_switch", "task": "dungeon_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:35:50", "event": "guard_wrong_chat", "task": "dungeon_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053549-wrong-chat.png"}
+{"ts": "2026-12-14T05:35:53", "event": "task_fire", "task": "dungeon_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:35:56", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:36:00", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:36:01", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:36:04", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:36:05", "event": "auto_switch", "task": "hehuan_mozhu", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:36:06", "event": "guard_wrong_chat", "task": "hehuan_mozhu", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053605-wrong-chat.png"}
+{"ts": "2026-12-14T05:36:08", "event": "task_fire", "task": "hehuan_mozhu", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:36:09", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:36:13", "event": "auto_switch", "task": "dungeon_close", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:36:14", "event": "guard_wrong_chat", "task": "dungeon_close", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053613-wrong-chat.png"}
+{"ts": "2026-12-14T05:36:17", "event": "task_fire", "task": "dungeon_close", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:36:20", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:36:25", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:36:25", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:36:28", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:36:29", "event": "auto_switch", "task": "daguai", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:36:30", "event": "guard_wrong_chat", "task": "daguai", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053629-wrong-chat.png"}
+{"ts": "2026-12-14T05:36:34", "event": "task_fire", "task": "daguai", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:36:34", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:36:39", "event": "auto_switch", "task": "progress_probe", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:36:39", "event": "guard_wrong_chat", "task": "progress_probe", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053639-wrong-chat.png"}
+{"ts": "2026-12-14T05:36:43", "event": "task_fire", "task": "progress_probe", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:36:46", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:36:50", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:36:50", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:37:06", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:37:16", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:37:16", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:37:19", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:37:20", "event": "auto_switch", "task": "wealth_snapshot", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:37:22", "event": "guard_wrong_chat", "task": "wealth_snapshot", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053720-wrong-chat.png"}
+{"ts": "2026-12-14T05:37:23", "event": "auto_switch", "task": "worldboss_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:37:24", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:37:24", "event": "mission", "level": "warn", "detail": "自愈启动（连续会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-14T05:37:25", "event": "task_fire", "task": "wealth_snapshot", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:37:25", "event": "guard_wrong_chat", "task": "worldboss_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053723-wrong-chat.png"}
+{"ts": "2026-12-14T05:37:28", "event": "task_fire", "task": "worldboss_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:37:35", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:37:39", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:37:39", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:37:39", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:37:43", "event": "auto_switch", "task": "garden_care", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:37:44", "event": "guard_wrong_chat", "task": "garden_care", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053743-wrong-chat.png"}
+{"ts": "2026-12-14T05:37:47", "event": "task_fire", "task": "garden_care", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:37:50", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:37:54", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:37:54", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:37:54", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:37:58", "event": "auto_switch", "task": "dungeon_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:37:59", "event": "guard_wrong_chat", "task": "dungeon_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053758-wrong-chat.png"}
+{"ts": "2026-12-14T05:38:02", "event": "task_fire", "task": "dungeon_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:38:05", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:38:09", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:38:09", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:38:10", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:38:13", "event": "auto_switch", "task": "hehuan_mozhu", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:38:14", "event": "guard_wrong_chat", "task": "hehuan_mozhu", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053813-wrong-chat.png"}
+{"ts": "2026-12-14T05:38:17", "event": "task_fire", "task": "hehuan_mozhu", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:38:20", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:38:24", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:38:24", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:38:25", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:38:29", "event": "auto_switch", "task": "dungeon_close", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:38:29", "event": "guard_wrong_chat", "task": "dungeon_close", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053829-wrong-chat.png"}
+{"ts": "2026-12-14T05:38:33", "event": "task_fire", "task": "dungeon_close", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:38:36", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:38:40", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:38:40", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:38:40", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:38:44", "event": "auto_switch", "task": "daguai", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:38:45", "event": "guard_wrong_chat", "task": "daguai", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053844-wrong-chat.png"}
+{"ts": "2026-12-14T05:38:48", "event": "task_fire", "task": "daguai", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:38:51", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:38:55", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:38:55", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:38:55", "event": "mission", "level": "warn", "detail": "自愈第 34 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-14T05:38:56", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:39:00", "event": "auto_switch", "task": "progress_probe", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:39:00", "event": "guard_wrong_chat", "task": "progress_probe", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053900-wrong-chat.png"}
+{"ts": "2026-12-14T05:39:03", "event": "task_fire", "task": "progress_probe", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:39:24", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:39:35", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:39:35", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:39:39", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:39:40", "event": "auto_switch", "task": "worldboss_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:39:42", "event": "guard_wrong_chat", "task": "worldboss_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053940-wrong-chat.png"}
+{"ts": "2026-12-14T05:39:43", "event": "auto_switch", "task": "wealth_snapshot", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:39:43", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:39:45", "event": "task_fire", "task": "worldboss_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:39:45", "event": "guard_wrong_chat", "task": "wealth_snapshot", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053943-wrong-chat.png"}
+{"ts": "2026-12-14T05:39:48", "event": "task_fire", "task": "wealth_snapshot", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:39:48", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:39:52", "event": "auto_switch", "task": "garden_care", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:39:54", "event": "guard_wrong_chat", "task": "garden_care", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/053952-wrong-chat.png"}
+{"ts": "2026-12-14T05:39:56", "event": "task_fire", "task": "garden_care", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:40:00", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:40:04", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:40:04", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:40:07", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:40:08", "event": "auto_switch", "task": "dungeon_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:40:09", "event": "guard_wrong_chat", "task": "dungeon_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/054008-wrong-chat.png"}
+{"ts": "2026-12-14T05:40:12", "event": "task_fire", "task": "dungeon_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:40:12", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:40:16", "event": "auto_switch", "task": "hehuan_mozhu", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:40:18", "event": "guard_wrong_chat", "task": "hehuan_mozhu", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/054016-wrong-chat.png"}
+{"ts": "2026-12-14T05:40:21", "event": "task_fire", "task": "hehuan_mozhu", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:40:24", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:40:28", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:40:28", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:40:31", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:40:32", "event": "auto_switch", "task": "dungeon_close", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:40:33", "event": "guard_wrong_chat", "task": "dungeon_close", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/054032-wrong-chat.png"}
+{"ts": "2026-12-14T05:40:36", "event": "task_fire", "task": "dungeon_close", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:40:36", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:40:40", "event": "auto_switch", "task": "daguai", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:40:42", "event": "guard_wrong_chat", "task": "daguai", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/054040-wrong-chat.png"}
+{"ts": "2026-12-14T05:40:44", "event": "task_fire", "task": "daguai", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:40:47", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:40:51", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:40:51", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:40:55", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:40:56", "event": "auto_switch", "task": "progress_probe", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:40:56", "event": "guard_wrong_chat", "task": "progress_probe", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/054056-wrong-chat.png"}
+{"ts": "2026-12-14T05:40:59", "event": "task_fire", "task": "progress_probe", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:41:12", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:41:16", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:41:16", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:41:16", "event": "mission", "level": "warn", "detail": "自愈启动（连续会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-14T05:41:26", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:41:36", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:41:36", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:41:36", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:41:39", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:41:40", "event": "auto_switch", "task": "worldboss_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:41:42", "event": "guard_wrong_chat", "task": "worldboss_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/054140-wrong-chat.png"}
+{"ts": "2026-12-14T05:41:43", "event": "auto_switch", "task": "wealth_snapshot", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:41:45", "event": "task_fire", "task": "worldboss_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:41:46", "event": "guard_wrong_chat", "task": "wealth_snapshot", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/054143-wrong-chat.png"}
+{"ts": "2026-12-14T05:41:49", "event": "task_fire", "task": "wealth_snapshot", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:41:52", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:41:56", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:41:56", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:41:56", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:42:00", "event": "auto_switch", "task": "garden_care", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:42:01", "event": "guard_wrong_chat", "task": "garden_care", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/054200-wrong-chat.png"}
+{"ts": "2026-12-14T05:42:03", "event": "task_fire", "task": "garden_care", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:42:07", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:42:10", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:42:10", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:42:11", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:42:15", "event": "auto_switch", "task": "dungeon_loop", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:42:16", "event": "guard_wrong_chat", "task": "dungeon_loop", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/054215-wrong-chat.png"}
+{"ts": "2026-12-14T05:42:19", "event": "task_fire", "task": "dungeon_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:42:22", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:42:26", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:42:26", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:42:27", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:42:31", "event": "auto_switch", "task": "hehuan_mozhu", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:42:31", "event": "guard_wrong_chat", "task": "hehuan_mozhu", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/054231-wrong-chat.png"}
+{"ts": "2026-12-14T05:42:35", "event": "task_fire", "task": "hehuan_mozhu", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:42:38", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:42:42", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:42:42", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:42:42", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:42:46", "event": "auto_switch", "task": "dungeon_close", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:42:47", "event": "guard_wrong_chat", "task": "dungeon_close", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/054246-wrong-chat.png"}
+{"ts": "2026-12-14T05:42:50", "event": "task_fire", "task": "dungeon_close", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:42:53", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:42:57", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:42:57", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」异常：GuardError(\"标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。\")，继续下一个"}
+{"ts": "2026-12-14T05:42:57", "event": "mission", "level": "warn", "detail": "自愈第 35 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-14T05:42:58", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:43:02", "event": "auto_switch", "task": "daguai", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:43:02", "event": "guard_wrong_chat", "task": "daguai", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/054302-wrong-chat.png"}
+{"ts": "2026-12-14T05:43:05", "event": "task_fire", "task": "daguai", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:43:06", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:43:09", "event": "auto_switch", "task": "progress_probe", "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:43:10", "event": "guard_wrong_chat", "task": "progress_probe", "reason": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/054309-wrong-chat.png"}
+{"ts": "2026-12-14T05:43:13", "event": "task_fire", "task": "progress_probe", "status": "refused", "why": "标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-14T05:43:25", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-14T05:43:29", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": false, "why": "切群失败：微信窗口没能切到前台（可能被别的应用占着）"}
+{"ts": "2026-12-14T05:43:30", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '5×54' 期望命中其一: ['部落4~15本①群', '部落4~15本2群', '详阅公告', '详略公告', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。"}
