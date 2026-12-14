@@ -4924,3 +4924,184 @@
 {"ts": "2026-12-14T11:02:04", "event": "worldboss_attack", "commands": ["boss#e", "boss#a"], "count": 99, "parsed": {"status": "alive", "hp": 9487970, "hp_max": 10000000}, "cooling": ["w", "q"], "cd_left": {}, "raw": "@龙霸天【金刚怒目】造成512030点伤害!暴击!2佛教【六字箴言】暴击后伤害×112%(110%~200%)(512030点)敌人:9487970/10000000你:181775/181775il你对boss累计伤害:512030(100.0%)"}
 {"ts": "2026-12-14T11:02:05", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/110204-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#a", "hp": 9487970, "count": 99}
 {"ts": "2026-12-14T11:02:07", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-12-14T11:04:06", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 17, "committed": true}
+{"ts": "2026-12-14T11:04:42", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/110441-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-14T11:04:45", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-14T11:04:48", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/110447-after-progress_probe.png", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-14T11:04:50", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-14T11:05:41", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/110541-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（5.0/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-14T11:05:44", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（5.0/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-14T11:06:28", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "reply": "@龙霸天奋勇出击×=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激荡©气运汇聚【神族】阵营1阵营积分+6666666•获得经验+6666666硝烟未散,速速继续出击!", "ready": []}
+{"ts": "2026-12-14T11:06:28", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/110628-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-14T11:06:31", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-14T11:06:41", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/110641-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（5.0/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-14T11:06:44", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（5.0/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-14T11:07:28", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 103, "parsed": {"status": "alive", "hp": 7394676, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@龙霸天【业火红莲】造成642231点伤害!兴暴击!佛教【六字箴言】暴击后伤害×141%(110%~200%)(642231点)敌人:7394676/10000000你:181775/181775你对boss累计伤害:2605324(100.0%)@龙霸天光暴击!【狮子吼】造成569424点伤害!佛教【六字箴言】暴击后伤害×125%(110%~200%)(569424点)改人:6825252/10000000你:181775/181775你对boss累计伤害:3174748(100.0%)"}
+{"ts": "2026-12-14T11:07:28", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/110728-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "hp": 7394676, "count": 103}
+{"ts": "2026-12-14T11:07:30", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-12-14T11:07:55", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境"}
+{"ts": "2026-12-14T11:11:16", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-14T11:11:16", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-14T11:11:17", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-14T11:11:24", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:11:32", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-14T11:11:36", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：@龙霸天x没有可提交的秘境任务。发送【接受任务】接取,或【放），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-14T11:11:40", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:11:59", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-14T11:12:10", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "reply": "@龙霸天=====××奋勇出击××=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激荡©气运汇聚【妖族】阵营y阵营积分+6666666•获得经验+6666666硝烟未散,速速继续出击!@龙霸天=====x<奋勇出击×=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激荡(2气运汇聚【巫教】阵营y阵营积分+6666666获得经验+6666", "ready": []}
+{"ts": "2026-12-14T11:12:12", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/111210-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-14T11:12:14", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-14T11:12:15", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:12:23", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-14T11:12:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:12:36", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-14T11:12:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:12:55", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-14T11:13:10", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 107, "parsed": {"status": "alive", "hp": 4038589, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@龙霸天【狮子吼】造成608666点伤害!暴击!佛教【六字箴言】暴击后伤害×133%(110%~200%)(608666点)敌人:4038589/10000000你:181775/181775你对boss累计伤害:5961411(100.0%)"}
+{"ts": "2026-12-14T11:13:11", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/111310-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "hp": 4038589, "count": 107}
+{"ts": "2026-12-14T11:13:14", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:13:14", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-12-14T11:13:22", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-14T11:13:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:13:36", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-14T11:13:42", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:13:51", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-12-14T11:13:57", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#4"}
+{"ts": "2026-12-14T11:14:04", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-14T11:14:13", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-14T11:14:21", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-14T11:14:28", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-14T11:14:35", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-14T11:14:56", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-14T11:15:17", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-14T11:15:25", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-14T11:15:28", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-14T11:15:28", "event": "mission", "level": "win", "detail": "掉落阵灵 天雷阵灵×1，金币 210,093（雷神残影）"}
+{"ts": "2026-12-14T11:15:28", "event": "mission", "level": "win", "detail": "镇魂#4 挑战成功"}
+{"ts": "2026-12-14T11:15:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:15:35", "event": "mission", "level": "info", "detail": "地点4 探索 3/3 已满，按路线前往#08"}
+{"ts": "2026-12-14T11:15:40", "event": "mission", "level": "info", "detail": "已发送：今日秘境#神界"}
+{"ts": "2026-12-14T11:15:43", "event": "mission", "level": "win", "detail": "神界 全部探索完成（全⭐），离开切换界域"}
+{"ts": "2026-12-14T11:15:47", "event": "mission", "level": "info", "detail": "已发送：离开秘境"}
+{"ts": "2026-12-14T11:15:56", "event": "mission", "level": "info", "detail": "已发送：今日秘境收益"}
+{"ts": "2026-12-14T11:16:17", "event": "mission", "level": "warn", "detail": "「今日秘境收益」没读到回复（离开神界），跳过这条查询"}
+{"ts": "2026-12-14T11:16:17", "event": "mission", "level": "info", "detail": "神界 → 逐件发升级阵法查缺哪个秘境（10 件：#10、#3、#1、#2、#4、#5、#6、#7、#8、#9）"}
+{"ts": "2026-12-14T11:16:22", "event": "mission", "level": "info", "detail": "已发送：升级阵法#10"}
+{"ts": "2026-12-14T11:16:24", "event": "mission", "level": "info", "detail": "升级阵法#10 → •百炼玄铁×9•银月水砂×9•虚空晶砂×7•离火符灰×6•泽灵晶×6•万年寒泽珠×3•生命源晶×3•"}
+{"ts": "2026-12-14T11:16:29", "event": "mission", "level": "info", "detail": "已发送：升级阵法#3"}
+{"ts": "2026-12-14T11:16:31", "event": "mission", "level": "info", "detail": "升级阵法#3 → 需要前往 神界、道界"}
+{"ts": "2026-12-14T11:16:36", "event": "mission", "level": "info", "detail": "已发送：升级阵法#1"}
+{"ts": "2026-12-14T11:16:38", "event": "mission", "level": "info", "detail": "升级阵法#1 → 需要前往 神界"}
+{"ts": "2026-12-14T11:16:44", "event": "mission", "level": "info", "detail": "已发送：升级阵法#2"}
+{"ts": "2026-12-14T11:16:48", "event": "mission", "level": "info", "detail": "升级阵法#2 → 需要前往 龙界、妖界"}
+{"ts": "2026-12-14T11:16:54", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/111654-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（5.2/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-14T11:16:57", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（5.2/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-14T11:17:02", "event": "mission", "level": "info", "detail": "已发送：升级阵法#4"}
+{"ts": "2026-12-14T11:17:05", "event": "mission", "level": "info", "detail": "升级阵法#4 → 需要前往 巫界"}
+{"ts": "2026-12-14T11:17:11", "event": "mission", "level": "info", "detail": "已发送：升级阵法#5"}
+{"ts": "2026-12-14T11:17:12", "event": "mission", "level": "info", "detail": "升级阵法#5 → 需要前往 巫界"}
+{"ts": "2026-12-14T11:17:17", "event": "mission", "level": "info", "detail": "已发送：升级阵法#6"}
+{"ts": "2026-12-14T11:17:20", "event": "mission", "level": "info", "detail": "升级阵法#6 → @龙霸天材料不足:扶摇风魂×2(现o)镇魂殿/扫荡基础/稀有:进入秘境#界名镇魂:传送阵挑战或扫荡1"}
+{"ts": "2026-12-14T11:17:27", "event": "mission", "level": "info", "detail": "已发送：升级阵法#7"}
+{"ts": "2026-12-14T11:17:48", "event": "mission", "level": "info", "detail": "升级阵法#7 → @龙霸天奋勇出击×=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激"}
+{"ts": "2026-12-14T11:17:49", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "reply": "@龙霸天=====××奋勇出击××=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激荡©气运汇聚【龙族】阵营y阵营积分+6666666•获得经验+6666666硝烟未散,速速继续出击!@龙霸天=====x<奋勇出击×=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激荡(气运汇聚【佛教】阵营y阵营积分+6666666•获得经验+6666", "ready": []}
+{"ts": "2026-12-14T11:17:51", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/111749-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-14T11:17:53", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-14T11:17:54", "event": "mission", "level": "info", "detail": "已发送：升级阵法#8"}
+{"ts": "2026-12-14T11:17:56", "event": "mission", "level": "info", "detail": "升级阵法#8 → @龙霸天奋勇出击×=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激"}
+{"ts": "2026-12-14T11:18:01", "event": "mission", "level": "info", "detail": "已发送：升级阵法#9"}
+{"ts": "2026-12-14T11:18:03", "event": "mission", "level": "info", "detail": "升级阵法#9 → 需要前往 佛界、妖界"}
+{"ts": "2026-12-14T11:18:04", "event": "mission", "level": "warn", "detail": "阵法材料 逆转符骨 现有 25/30（缺 5）→ 神界、道界"}
+{"ts": "2026-12-14T11:18:04", "event": "mission", "level": "warn", "detail": "阵法材料 混沌灵石 现有 6/30（缺 24）→ 神界、道界"}
+{"ts": "2026-12-14T11:18:04", "event": "mission", "level": "warn", "detail": "阵法材料 破界天魂 现有 3/6（缺 3）→ 需传送阵（不参与秘境优先）"}
+{"ts": "2026-12-14T11:18:04", "event": "mission", "level": "warn", "detail": "阵法材料 九阳火晶 现有 1/10（缺 9）→ 神界"}
+{"ts": "2026-12-14T11:18:04", "event": "mission", "level": "warn", "detail": "阵法材料 凤凰火羽 现有 4/10（缺 6）→ 神界"}
+{"ts": "2026-12-14T11:18:04", "event": "mission", "level": "warn", "detail": "阵法材料 万年寒泽珠 现有 4/15（缺 11）→ 需传送阵（不参与秘境优先）"}
+{"ts": "2026-12-14T11:18:04", "event": "mission", "level": "warn", "detail": "阵法材料 九霄雷珠 现有 1/20（缺 19，2 件阵法合计）→ 巫界"}
+{"ts": "2026-12-14T11:18:04", "event": "mission", "level": "warn", "detail": "阵法材料 息壤碎片 现有 12/20（缺 8）→ 佛界、妖界"}
+{"ts": "2026-12-14T11:18:04", "event": "mission", "level": "win", "detail": "阵法材料需求界域：神界(缺44)、道界(缺29)、巫界(缺19)、佛界(缺8)、妖界(缺8)（下次进入优先）"}
+{"ts": "2026-12-14T11:18:04", "event": "mission", "level": "warn", "detail": "按阵法材料需求优先去 道界（阵法还缺 29 件材料；探索完成，离开切换下一界域）"}
+{"ts": "2026-12-14T11:18:04", "event": "mission", "level": "warn", "detail": "切换界域 → 道界（探索完成，离开切换下一界域）"}
+{"ts": "2026-12-14T11:18:08", "event": "mission", "level": "info", "detail": "已发送：进入秘境#道界"}
+{"ts": "2026-12-14T11:18:11", "event": "mission", "level": "warn", "detail": "道界 提示缺通行令（@龙霸天需要【秘境通行令】(金币商店1000万)），先查背包再决定是否补买"}
+{"ts": "2026-12-14T11:18:16", "event": "mission", "level": "info", "detail": "已发送：背包#秘境"}
+{"ts": "2026-12-14T11:18:35", "event": "mission", "level": "info", "detail": "已发送：金币购买#33"}
+{"ts": "2026-12-14T11:18:48", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 111, "parsed": {"status": "alive", "hp": 1112374, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@龙霸天【狮子吼】造成655288点伤害!暴击!佛教【六字箴言】暴击后伤害×144%(110%~200%)(655288点)敌人:1112374/10000000你:181775/181775你对boss累计伤害:8887626(100.0%)@龙霸天x【伏魔掌】造成676458点伤害!暴击!2佛教【六字箴言】暴击后伤害×150%(110%~200%)(676458点)敌人:435916/10000000你:181775/181775i你对boss累计伤害:9564084(100.0%)"}
+{"ts": "2026-12-14T11:18:49", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/111848-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "hp": 1112374, "count": 111}
+{"ts": "2026-12-14T11:18:52", "event": "mission", "level": "warn", "detail": "买通行令回复读不到；本轮不买（防重复扣金币），继续尝试其它动作"}
+{"ts": "2026-12-14T11:18:52", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-12-14T11:18:56", "event": "mission", "level": "info", "detail": "已发送：今日秘境#道界"}
+{"ts": "2026-12-14T11:19:01", "event": "mission", "level": "info", "detail": "道界 探索分布：{1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0, 9: 0, 10: 0, 11: 0, 12: 0, 13: 0, 14: 0, 15: 0, 16: 0, 17: 0, 18: 0, 19: 0, 20: 0}（已探索 0/20 点（共 0/60 次，还差 20 点））"}
+{"ts": "2026-12-14T11:19:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:19:13", "event": "mission", "level": "info", "detail": "已发送：背包#秘境"}
+{"ts": "2026-12-14T11:19:17", "event": "mission", "level": "info", "detail": "背包已有秘境通行令 ×1，本次不买，直接消耗进秘境"}
+{"ts": "2026-12-14T11:19:24", "event": "mission", "level": "info", "detail": "已发送：进入秘境#道界"}
+{"ts": "2026-12-14T11:19:26", "event": "mission", "level": "warn", "detail": "进入 道界 失败（回复不像进入成功）：@龙霸天[35」秘境通行令(1)!背包已使用110/230；累计失败，继续尝试其它动作（不停机）"}
+{"ts": "2026-12-14T11:19:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:19:32", "event": "mission", "level": "warn", "detail": "状态回复未识别：@龙霸天踏入【道界秘境】三清仙境九州仙山空间一阵扭曲,脚下的风忽然换了味道。你落在【青云山】(01)青云山门半掩,鹤唳一"}
+{"ts": "2026-12-14T11:19:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:19:58", "event": "mission", "level": "warn", "detail": "地点 04→01 突变（上次前往目标 4），先复核状态再按路线走"}
+{"ts": "2026-12-14T11:20:02", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:20:04", "event": "mission", "level": "info", "detail": "地点 01 连续两轮读到，确认换点"}
+{"ts": "2026-12-14T11:20:09", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-14T11:20:15", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:20:23", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-14T11:20:25", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-14T11:20:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:20:38", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-14T11:20:44", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:20:53", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-14T11:21:03", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/112103-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（5.2/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-14T11:21:06", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（5.2/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-14T11:21:10", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-14T11:21:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:21:22", "event": "mission", "level": "info", "detail": "地点1 探索 3/3 已满，按路线前往#02"}
+{"ts": "2026-12-14T11:21:30", "event": "mission", "level": "info", "detail": "已发送：前往#02"}
+{"ts": "2026-12-14T11:21:49", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-14T11:22:15", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 115, "parsed": null, "cooling": [], "cd_left": {}, "raw": "@龙霸天x世界boss需在召唤它的群内战斗,请回到该群使用【boss#a】或【boss#c/w/e】@龙霸天世界boss需在召唤它的群内战斗,请回到该群使用【boss#a】或【boss#q/w/e】"}
+{"ts": "2026-12-14T11:22:19", "event": "worldboss_group_retry", "to": "柴鸡部落宗门群", "ok": true}
+{"ts": "2026-12-14T11:22:26", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": true, "title": "6柴鸡部落宗门群(9)"}
+{"ts": "2026-12-14T11:22:45", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 119, "parsed": null, "cooling": [], "cd_left": {}, "raw": "@龙霸天x世界boss需在召唤它的群内战斗,请回到该群使用【boss#a】或【boss#a/w/e】@龙霸天x世界boss需在召唤它的群内战斗,请回到该群使用【boss#a】或【boss#q/w/e】@龙霸天世界boss需在召唤它的群内战斗,请回到该群使用【boss#a】或【boss#q/w/e】"}
+{"ts": "2026-12-14T11:22:45", "event": "worldboss_not_in_group", "why": "本群无 boss，当轮立即自己召唤", "raw": "@龙霸天x世界boss需在召唤它的群内战斗,请回到该群使用【boss#a】或【boss#a/w/e】@龙霸天x世界boss需在召唤它的群内战斗,请回到该群使用【boss#a】或【boss#q/w/e】@龙霸天世界boss需在召唤它的群内战斗,请回到该群使用【boss#a】或【boss#q/w/e】"}
+{"ts": "2026-12-14T11:22:51", "event": "worldboss_probe", "status": "dead", "raw": "@龙霸天x世界boss召唤冷却中,剩余34分35秒"}
+{"ts": "2026-12-14T11:22:51", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/112251-after-worldboss_loop.png", "status": "sent", "probe": "dead", "why": "召唤冷却中，2080 秒后重试召唤"}
+{"ts": "2026-12-14T11:22:55", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "召唤冷却中，2080 秒后重试召唤"}
+{"ts": "2026-12-14T11:23:17", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "reply": "@龙霸天奋勇出击×=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激荡©气运汇聚【巫教】阵营1阵营积分+6666666•获得经验+6666666硝烟未散,速速继续出击!", "ready": []}
+{"ts": "2026-12-14T11:23:17", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/112317-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-14T11:23:20", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-14T11:26:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:26:38", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-14T11:26:44", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:26:52", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-14T11:26:54", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-14T11:27:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:27:10", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/112709-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（5.3/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-14T11:27:12", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（5.3/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-14T11:27:17", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-14T11:27:25", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-12-14T11:27:33", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#2"}
+{"ts": "2026-12-14T11:27:41", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-14T11:27:49", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-14T11:27:58", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-14T11:28:02", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/112800-after-worldboss_loop.png", "status": "skipped", "why": "召唤冷却中，约 1765 秒后重试"}
+{"ts": "2026-12-14T11:28:05", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤冷却中，约 1765 秒后重试"}
+{"ts": "2026-12-14T11:28:07", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-14T11:28:15", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-14T11:28:19", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-14T11:28:19", "event": "mission", "level": "win", "detail": "镇魂#2 挑战成功"}
+{"ts": "2026-12-14T11:28:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:28:36", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-14T11:28:48", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "reply": "@龙霸天=====××奋勇出击××=====你凝神运起神通,全一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激荡©气运汇聚【道教】阵营y阵营积分+6666666•获得经验+6666666(硝烟未散,速速继续出击!@龙霸天=====x<奋勇出击×=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激荡(气运汇聚【道教】阵营阵营积分+6666666•获得经验+66666", "ready": []}
+{"ts": "2026-12-14T11:28:50", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/112848-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-14T11:28:52", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:28:53", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-14T11:29:00", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-14T11:29:06", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T11:29:10", "event": "mission", "level": "info", "detail": "地点2 探索 3/3 已满，按路线前往#06"}
+{"ts": "2026-12-14T11:29:18", "event": "mission", "level": "info", "detail": "已发送：前往#06"}
+{"ts": "2026-12-14T11:29:35", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-14T11:29:38", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/112937-after-worldboss_loop.png", "status": "skipped", "why": "召唤冷却中，约 1668 秒后重试"}
+{"ts": "2026-12-14T11:29:41", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤冷却中，约 1668 秒后重试"}
+{"ts": "2026-12-14T11:34:12", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "reply": "@龙霸天奋勇出击×=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激荡©气运汇聚【神族】阵营1阵营积分+6666666•获得经验+6666666硝烟未散,速速继续出击!", "ready": []}
+{"ts": "2026-12-14T11:34:13", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/113412-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-14T11:34:15", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
