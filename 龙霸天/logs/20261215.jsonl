@@ -1416,3 +1416,6 @@
 {"ts": "2026-12-15T05:54:18", "event": "daguai_calibrated", "source": "user_game_reply", "old": 8, "new": 2, "cap": 8, "remaining": 6}
 {"ts": "2026-12-15T05:54:31", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-15T05:54:31", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-15T05:54:35", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-15T05:55:09", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-15T05:55:09", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
