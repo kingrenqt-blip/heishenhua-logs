@@ -13387,3 +13387,60 @@
 {"ts": "2026-12-14T23:49:40", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
 {"ts": "2026-12-14T23:49:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
 {"ts": "2026-12-14T23:50:06", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T23:50:17", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-12-14T23:50:18", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/235015-after-worldboss_loop.png", "status": "skipped", "why": "召唤查询 376 秒前刚发过"}
+{"ts": "2026-12-14T23:50:22", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤查询 376 秒前刚发过"}
+{"ts": "2026-12-14T23:50:24", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-14T23:50:25", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 17, "committed": true}
+{"ts": "2026-12-14T23:50:48", "event": "group_switch", "frm": "部落4~15本①群", "to": "部落4~15本2群", "ok": false, "why": "标题区没命中目标会话。识别到: '6黑神话星辰备用群(39)' 期望命中其一: ['部落4~15本2群']。已拒绝发送。"}
+{"ts": "2026-12-14T23:50:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T23:51:05", "event": "mission", "level": "warn", "detail": "消息区只读到 orphan-fallback 的回复，不是发给我（@龙霸天）的，已跳过"}
+{"ts": "2026-12-14T23:51:05", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-12-14T23:51:10", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-14T23:51:24", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "fast", "confirm": {"ok": true, "matched_text": false, "attempts": 0, "note": "fast: 发完即走，不校验回执"}, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/235122-after-wealth_snapshot.png"}
+{"ts": "2026-12-14T23:51:34", "event": "reply", "task": "wealth_snapshot", "blob": "哦~~~ 257条新消息 日月亘 已经有同学结婚了 日月亘 概于日天 原来如此 概于日天 白子天天玩这个,应该没空找对象吧 概于日天", "winner_hint": null, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/235133-reply-wealth_snapshot.png", "attempt": 0, "parsed": {}}
+{"ts": "2026-12-14T23:51:55", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "fast", "confirm": {"ok": true, "matched_text": false, "attempts": 0, "note": "fast: 发完即走，不校验回执"}, "retry": 1}
+{"ts": "2026-12-14T23:52:05", "event": "reply", "task": "wealth_snapshot", "blob": "别搞我啊! 257条新消息 日月亘 暂时不想找, 日月亘 谈恋爱太累了 日月亘 身体上和精神上 日月亘 双重 概于日天 确实,还伤我的钱包 日月亘", "winner_hint": null, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/235204-reply-wealth_snapshot.png", "attempt": 1, "parsed": {}}
+{"ts": "2026-12-14T23:52:26", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "fast", "confirm": {"ok": true, "matched_text": false, "attempts": 0, "note": "fast: 发完即走，不校验回执"}, "retry": 2}
+{"ts": "2026-12-14T23:52:36", "event": "reply", "task": "wealth_snapshot", "blob": "257条新消息 概于日天 我可没钱谈恋爱 日月亘 这是真的 概于日天:确实,还伤我的钱包 日月亘 尤其是大学那些年 日月亘 一个人的生活费要够两个人用 日月亘", "winner_hint": null, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/235235-reply-wealth_snapshot.png", "attempt": 2, "parsed": {}}
+{"ts": "2026-12-14T23:52:40", "event": "task_fire", "task": "wealth_snapshot", "status": "sent", "why": null}
+{"ts": "2026-12-14T23:52:44", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T23:52:54", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-12-14T23:53:00", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-12-14T23:53:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T23:53:24", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-12-14T23:53:29", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#4"}
+{"ts": "2026-12-14T23:53:47", "event": "mission", "level": "warn", "detail": "消息区只读到 @波妞 的回复，不是发给我（@龙霸天）的，已跳过"}
+{"ts": "2026-12-14T23:53:52", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T23:54:02", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-12-14T23:54:07", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-12-14T23:54:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T23:55:32", "event": "mission", "level": "warn", "detail": "消息区只读到 @丙戌黄钟 的回复，不是发给我（@龙霸天）的，已跳过"}
+{"ts": "2026-12-14T23:55:32", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-12-14T23:55:32", "event": "mission", "level": "warn", "detail": "自愈第 5 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-14T23:56:52", "event": "garden", "steps": [{"step": "page", "page": 1, "reply": "读不出"}]}
+{"ts": "2026-12-14T23:56:54", "event": "routine", "task": "garden_care", "routine": "garden", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/235652-after-garden_care.png", "status": "sent", "steps": [{"step": "page", "page": 1, "reply": "读不出"}], "why": "灵植园护理：page"}
+{"ts": "2026-12-14T23:56:58", "event": "task_fire", "task": "garden_care", "status": "sent", "why": "灵植园护理：page"}
+{"ts": "2026-12-14T23:56:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T23:57:10", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/235709-after-dungeon_loop.png", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-12-14T23:57:13", "event": "mission", "level": "warn", "detail": "消息区只读到 orphan-fallback 的回复，不是发给我（@龙霸天）的，已跳过"}
+{"ts": "2026-12-14T23:57:13", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-14T23:57:14", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-12-14T23:57:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T23:57:28", "event": "mission", "level": "warn", "detail": "消息区只读到 @「瑶瑶乐1我看哦 的回复，不是发给我（@龙霸天）的，已跳过"}
+{"ts": "2026-12-14T23:57:28", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-14T23:57:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T23:57:46", "event": "mission", "level": "warn", "detail": "消息区只读到 orphan-fallback 的回复，不是发给我（@龙霸天）的，已跳过"}
+{"ts": "2026-12-14T23:57:46", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-12-14T23:57:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T23:58:45", "event": "worldboss_probe", "status": null, "raw": ""}
+{"ts": "2026-12-14T23:58:47", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-12-14T23:58:47", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261214/235845-after-worldboss_loop.png", "status": "sent", "probe": "unclear", "streak": 6, "why": "召唤回复读不到状态"}
+{"ts": "2026-12-14T23:58:51", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "召唤回复读不到状态"}
+{"ts": "2026-12-14T23:58:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T23:59:05", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-12-14T23:59:05", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-14T23:59:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T23:59:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-14T23:59:45", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-12-14T23:59:50", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
