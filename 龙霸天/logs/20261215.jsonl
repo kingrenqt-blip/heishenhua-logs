@@ -1647,3 +1647,20 @@
 {"ts": "2026-12-15T06:35:34", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "副本中 2.9/12h，打怪未完/合欢未完 未都做完"}
 {"ts": "2026-12-15T06:37:28", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-15T06:37:28", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-15T06:37:31", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-15T06:37:44", "event": "mission", "level": "warn", "detail": "窗口/权限异常：窗口级截图超时（6s），10 秒后重试"}
+{"ts": "2026-12-15T06:37:46", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 18, "committed": true}
+{"ts": "2026-12-15T06:38:07", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-15T06:38:07", "event": "sched_capture_error", "why": "CaptureError: 窗口级截图超时（6s）"}
+{"ts": "2026-12-15T06:38:37", "event": "mission", "level": "warn", "detail": "窗口/权限异常：窗口级截图超时（6s），10 秒后重试"}
+{"ts": "2026-12-15T06:38:37", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-15T06:39:13", "event": "sched_capture_error", "why": "CaptureError: 窗口级截图超时（6s）"}
+{"ts": "2026-12-15T06:39:27", "event": "mission", "level": "warn", "detail": "窗口/权限异常：窗口级截图超时（6s），10 秒后重试"}
+{"ts": "2026-12-15T06:39:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:40:17", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-15T06:40:37", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 48, "parsed": {"status": "alive", "hp": 7805214, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@龙霸天【狮子吼】造成768905点伤害!暴击!佛教【六字箴言】暴击后伤害×169%(110%~200%)(768905点)敌人:7805214/10000000你:181775/181775你对boss累计伤害:2194786(100.0%)@龙霸天x【伏魔掌】造成894264点伤害!光暴击!2佛教【六字箴言】暴击后伤害×198%(110%~200%)(894264点)敌人:6910950/10000000你:181775/181775i你对boss累计伤害:3089050(100.0%)"}
+{"ts": "2026-12-15T06:40:41", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/064037-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "hp": 7805214, "count": 48}
+{"ts": "2026-12-15T06:40:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:40:47", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-12-15T06:40:52", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-15T06:40:52", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
