@@ -1106,3 +1106,239 @@
 {"ts": "2026-12-15T05:42:31", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
 {"ts": "2026-12-15T05:42:31", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
 {"ts": "2026-12-15T05:42:40", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-12-15T05:42:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:43:01", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-12-15T05:43:01", "event": "mission", "level": "warn", "detail": "自愈第 13 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-15T05:43:02", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:43:04", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:43:09", "event": "log_upload", "status": "failed", "why": "From github.com:kingrenqt-blip/heishenhua-logs\n * branch            main       -> FETCH_HEAD\nRebasing (1/17)\nCommitter identity unknown\n\n*** Please tell me who you are.\n\nRun\n\n  git config --global user.email \"you@example.com\"\n  git config --global user.name \"Your Name\"\n\nto set your account's default identity.\nOmit --global to set the identity only in this repository.\n\nfatal: unable to auto-detect email address (got 'ren@DESKTOP-FAAP57C.(none)')", "instance": "好运气", "files": 4, "committed": true}
+{"ts": "2026-12-15T05:43:29", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:43:31", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:43:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:43:40", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-12-15T05:43:40", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-15T05:43:40", "event": "mission", "level": "warn", "detail": "状态回复未识别：【神域商人】上交百炼玄铁×10(0/10)背包【百炼玄铁】0/10,发送【提交物品】上交;不11/28够或不想做可【放弃"}
+{"ts": "2026-12-15T05:43:53", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:43:55", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:44:20", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:44:22", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:44:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:44:44", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:44:47", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:45:13", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:45:15", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:45:39", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:45:41", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:45:42", "event": "worldboss_heal", "hp": [92405, 924051], "raw": "小副本探索中持续时长1小时15分钟11/28当前血量:92405/924051开始时间:12/1504:28:14打怪冷却26分27秒世界boss:今日已进攻1/24场双倍经验卡生效中(剩余98小时46分钟)【回血】可用"}
+{"ts": "2026-12-15T05:45:47", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-15T05:45:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:46:08", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:46:11", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:46:40", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:46:42", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:47:09", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:47:12", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:47:27", "event": "worldboss_attack", "commands": [], "count": 7, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-15T05:47:28", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\054727-after-worldboss_loop.png", "status": "sent", "command": "", "count": 7, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-15T05:47:30", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-15T05:47:38", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:47:41", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:47:47", "event": "group_switch", "frm": "部落4~15本2群", "to": "详阅公告", "ok": false, "why": "切群失败：左侧会话列表里没看到「详阅公告」（上下翻过列表也没有）"}
+{"ts": "2026-12-15T05:47:47", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-15T05:47:59", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:48:04", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:48:05", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-15T05:48:05", "event": "mission", "level": "warn", "detail": "状态回复未识别：【神域商人】上交百炼玄铁×10(0/10)背包【百炼玄铁】0/10,发送【提交物品】上交;不11/28够或不想做可【放弃"}
+{"ts": "2026-12-15T05:48:06", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:48:30", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:48:32", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:48:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:48:39", "event": "mission", "level": "warn", "detail": "状态回复未识别：完成后【提交物品】,或【放弃任务】11/28【提交物品】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境】"}
+{"ts": "2026-12-15T05:48:54", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:48:56", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:49:09", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:49:11", "event": "mission", "level": "warn", "detail": "状态回复未识别：完成后【提交物品】,或【放弃任务】11/28【提交物品】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境】"}
+{"ts": "2026-12-15T05:49:18", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:49:19", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:49:42", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:49:45", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:49:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:49:49", "event": "mission", "level": "warn", "detail": "状态回复未识别：【前往#编号】【探索地点】【秘境地图】【离开秘11/28境】"}
+{"ts": "2026-12-15T05:50:07", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:50:08", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:50:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:50:41", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\055041-after-dungeon_loop.png", "status": "skipped", "why": "副本中 1.4/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-15T05:50:44", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 1.4/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-15T05:50:45", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-15T05:50:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:50:59", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-15T05:50:59", "event": "mission", "level": "warn", "detail": "状态回复未识别：【神域商人】上交百炼玄铁×10(0/10)背包【百炼玄铁】0/10,发送【提交物品】上交;不11/28够或不想做可【放弃"}
+{"ts": "2026-12-15T05:51:06", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:51:07", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:51:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:51:32", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:51:33", "event": "mission", "level": "warn", "detail": "状态回复未识别：完成后【提交物品】,或【放弃任务】11/28【提交物品】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境】"}
+{"ts": "2026-12-15T05:51:34", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:51:58", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:52:01", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:52:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:52:12", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-12-15T05:52:12", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-15T05:52:12", "event": "mission", "level": "warn", "detail": "状态回复未识别：【神域商人】上交百炼玄铁×10(0/10)背包【百炼玄铁】0/10,发送【提交物品】上交;不11/28够或不想做可【放弃"}
+{"ts": "2026-12-15T05:52:23", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:52:24", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:52:42", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:52:48", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-12-15T05:52:48", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-15T05:52:48", "event": "mission", "level": "warn", "detail": "状态回复未识别：【神域商人】上交百炼玄铁×10(0/10)背包【百炼玄铁】0/10,发送【提交物品】上交;不11/28够或不想做可【放弃"}
+{"ts": "2026-12-15T05:52:48", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:52:51", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:53:16", "event": "worldboss_probe", "status": "alive", "raw": "@好运气群内boss战进行中11/28【每日魔王】生命:1717470/10000000发送【boss#a】或【boss#q/w/e】参与战斗(若你正在打自己的怪,会优先打自己的战斗)"}
+{"ts": "2026-12-15T05:53:17", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\055316-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-15T05:53:20", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-15T05:53:36", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\055336-after-dungeon_close.png", "status": "skipped", "why": "副本中 1.4/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-15T05:53:39", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "副本中 1.4/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-15T05:53:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:53:51", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-15T05:53:51", "event": "mission", "level": "warn", "detail": "状态回复未识别：【神域商人】上交百炼玄铁×10(0/10)背包【百炼玄铁】0/10,发送【提交物品】上交;不11/28够或不想做可【放弃"}
+{"ts": "2026-12-15T05:54:01", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:54:03", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:54:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:54:23", "event": "mission", "level": "warn", "detail": "状态回复未识别：完成后【提交物品】,或【放弃任务】11/28【提交物品】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境】"}
+{"ts": "2026-12-15T05:54:25", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:54:27", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:54:50", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:54:53", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:54:55", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:55:02", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-12-15T05:55:02", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-15T05:55:02", "event": "mission", "level": "warn", "detail": "状态回复未识别：【神域商人】上交百炼玄铁×10(0/10)背包【百炼玄铁】0/10,发送【提交物品】上交;不11/28够或不想做可【放弃"}
+{"ts": "2026-12-15T05:55:15", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:55:16", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:55:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:55:33", "event": "mission", "level": "warn", "detail": "状态回复未识别：完成后【提交物品】,或【放弃任务】11/28【提交物品】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境】"}
+{"ts": "2026-12-15T05:55:39", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:55:40", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:56:08", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:56:08", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:56:10", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:56:15", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-15T05:56:15", "event": "mission", "level": "warn", "detail": "状态回复未识别：【神域商人】上交百炼玄铁×10(0/10)背包【百炼玄铁】0/10,发送【提交物品】上交;不11/28够或不想做可【放弃"}
+{"ts": "2026-12-15T05:56:32", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:56:34", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:56:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:56:52", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-12-15T05:56:52", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-15T05:56:52", "event": "mission", "level": "warn", "detail": "状态回复未识别：【神域商人】上交百炼玄铁×10(0/10)背包【百炼玄铁】0/10,发送【提交物品】上交;不11/28够或不想做可【放弃"}
+{"ts": "2026-12-15T05:56:56", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:56:58", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:57:23", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:57:25", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:57:27", "event": "mission", "level": "warn", "detail": "状态回复未识别：完成后【提交物品】,或【放弃任务】11/28【提交物品】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境】"}
+{"ts": "2026-12-15T05:57:28", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:57:53", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:57:56", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:58:01", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:58:07", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-15T05:58:07", "event": "mission", "level": "warn", "detail": "状态回复未识别：【神域商人】上交百炼玄铁×10(0/10)背包【百炼玄铁】0/10,发送【提交物品】上交;不11/28够或不想做可【放弃"}
+{"ts": "2026-12-15T05:58:18", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:58:21", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:58:44", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:58:47", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:58:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T05:59:13", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:59:15", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T05:59:42", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T05:59:44", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T06:00:07", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T06:00:09", "event": "worldboss_heal", "hp": [92405, 924051], "raw": "小副本探索中持续时长1小时30分钟11/28当前血量:92405/924051开始时间:12/1504:28:14打怪冷却12分2秒世界boss:今日已进攻1/24场双倍经验卡生效中(剩余98小时32分钟)【回血】可用"}
+{"ts": "2026-12-15T06:00:09", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T06:00:12", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-15T06:00:37", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T06:00:40", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T06:01:08", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T06:01:11", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T06:01:30", "event": "worldboss_attack", "commands": ["boss#a"], "count": 8, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-15T06:01:30", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\060130-after-worldboss_loop.png", "status": "sent", "command": "boss#a", "count": 8, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-15T06:01:33", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-15T06:01:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:02:03", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\060203-after-dungeon_loop.png", "status": "skipped", "why": "副本中 1.6/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-15T06:02:05", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-15T06:02:06", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 1.6/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-15T06:02:15", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:02:30", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-15T06:02:33", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T06:02:34", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-15T06:02:36", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T06:02:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:02:52", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-15T06:02:52", "event": "mission", "level": "warn", "detail": "状态回复未识别：【神域商人】上交百炼玄铁×10(0/10)背包【百炼玄铁】0/10,发送【提交物品】上交;不11/28够或不想做可【放弃"}
+{"ts": "2026-12-15T06:02:59", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T06:03:01", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T06:03:23", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:03:27", "event": "mission", "level": "warn", "detail": "状态回复未识别：完成后【提交物品】,或【放弃任务】11/28【提交物品】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境】"}
+{"ts": "2026-12-15T06:03:27", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T06:03:29", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T06:03:52", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T06:03:55", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T06:03:59", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:04:01", "event": "mission", "level": "warn", "detail": "状态回复未识别：完成后【提交物品】,或【放弃任务】11/28【提交物品】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境】"}
+{"ts": "2026-12-15T06:04:20", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T06:04:22", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T06:04:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:04:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:04:49", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T06:04:49", "event": "mission", "level": "warn", "detail": "状态回复未识别：完成后【提交物品】,或【放弃任务】11/28【提交物品】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境】"}
+{"ts": "2026-12-15T06:04:51", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T06:05:20", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T06:05:23", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T06:05:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:05:31", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-15T06:05:31", "event": "mission", "level": "warn", "detail": "状态回复未识别：【神域商人】上交百炼玄铁×10(0/10)背包【百炼玄铁】0/10,发送【提交物品】上交;不11/28够或不想做可【放弃"}
+{"ts": "2026-12-15T06:05:45", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T06:05:46", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T06:06:01", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:06:03", "event": "mission", "level": "warn", "detail": "状态回复未识别：完成后【提交物品】,或【放弃任务】11/28【提交物品】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境】"}
+{"ts": "2026-12-15T06:06:09", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T06:06:10", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T06:06:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:06:39", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T06:06:44", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T06:06:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:07:10", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T06:07:13", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T06:07:53", "event": "worldboss_probe", "status": "alive", "raw": "@好运气群内boss战进行中11/28【每日魔王】生命:10000000/10000000发送【boss#a】或【boss#q/w/e】参与战斗(若你正在打自己的怪,会优先打自己的战斗)"}
+{"ts": "2026-12-15T06:07:53", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\060753-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-15T06:07:57", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-15T06:07:59", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-15T06:08:07", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:09:46", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\060945-after-hehuan_mozhu.png", "status": "skipped", "why": "召唤回复读不出，跳过本轮攻击"}
+{"ts": "2026-12-15T06:09:48", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "召唤回复读不出，跳过本轮攻击"}
+{"ts": "2026-12-15T06:09:49", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-15T06:10:01", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:11:19", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\061119-after-dungeon_close.png", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-12-15T06:11:22", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-12-15T06:11:39", "event": "group_switch", "frm": "部落4~15本2群", "to": "详阅公告", "ok": false, "why": "切群失败：左侧会话列表里没看到「详阅公告」（上下翻过列表也没有）"}
+{"ts": "2026-12-15T06:11:39", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-12-15T06:11:49", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T06:11:51", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T06:11:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:12:01", "event": "mission", "level": "warn", "detail": "状态回复未识别：完成后【提交物品】,或【放弃任务】11/28【提交物品】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境】飞"}
+{"ts": "2026-12-15T06:12:14", "event": "skipped_quiet", "task": "wanling", "span": "01:00-08:00"}
+{"ts": "2026-12-15T06:12:15", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-15T06:12:37", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\061237-after-dungeon_loop.png", "status": "skipped", "why": "副本中 1.7/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-15T06:12:40", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 1.7/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-15T06:12:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:13:14", "event": "daguai_pre", "step": "enter", "command": "", "ok": true, "note": "状态=副本探索中，跳过结束双修/进入副本前置"}
+{"ts": "2026-12-15T06:13:17", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-15T06:13:33", "event": "daguai_summon", "ok": true, "summoned": false, "raw": ""}
+{"ts": "2026-12-15T06:14:43", "event": "daguai_attack", "task": "daguai", "commands": ["boss#e", "boss#w"], "attempted": ["boss#e", "boss#w", "boss#q", "boss#a"], "cooling": [], "raw": ""}
+{"ts": "2026-12-15T06:14:44", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\061443-after-daguai.png", "status": "sent", "command": "打怪+boss#e,boss#w", "summoned": true, "skills": ["boss#e", "boss#w"], "cooling": []}
+{"ts": "2026-12-15T06:14:47", "event": "task_fire", "task": "daguai", "status": "sent", "why": null}
+{"ts": "2026-12-15T06:14:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:15:20", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\061519-after-progress_probe.png", "status": "sent", "daguai": 2, "daguai_cap": 8, "hehuan": 0, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-12-15T06:15:22", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-15T06:15:23", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
+{"ts": "2026-12-15T06:15:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:15:36", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-15T06:15:36", "event": "mission", "level": "warn", "detail": "状态回复未识别：【神域商人】上交百炼玄铁×10(0/10)背包【百炼玄铁】0/10,发送【提交物品】上交;不11/28够或不想做可【放弃"}
