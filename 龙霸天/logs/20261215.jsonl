@@ -1618,3 +1618,32 @@
 {"ts": "2026-12-15T06:26:57", "event": "ui", "action": "mission", "detail": "秘境任务已在运行"}
 {"ts": "2026-12-15T06:27:35", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-15T06:27:35", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-15T06:27:37", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-15T06:27:47", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 18, "committed": true}
+{"ts": "2026-12-15T06:27:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:29:06", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-15T06:29:25", "event": "mission", "level": "warn", "detail": "消息区只读到 orphan-fallback 的回复，不是发给我（@龙霸天）的，已跳过"}
+{"ts": "2026-12-15T06:29:25", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：空），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-15T06:30:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:31:07", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-15T06:31:54", "event": "garden", "steps": [{"step": "page", "page": 1, "mature": 0, "growing": 0, "idle": 6, "pest": false, "lands": 7, "cap": 81, "reply": "灭恒四寺级:lv.3灵植园经验:1426/3000土地:7/24可开垦上限:81普通土地【空闲】可种1~1阶2普通土地【空闲】可种1~1阶3普通土地【空闲】可种"}, {"step": "replant", "cmd": "一键种植#聚灵草#1", "reply": "@龙霸天x【聚灵草种子】不足,需要7(当前1)"}, {"step": "seed_buy", "cmd": "购买灵植#1#1#6", "ok": true}, {"step": "page", "page": 2, "mature": 0, "growing": 1, "idle": 0, "pest": false, "lands": 7, "cap": 87, "reply": "@龙霸天【我的灵植园】灵植园等级:lv.3灵植园经验:1496/3000土地:7/24可开垦上限:87普通土地【聚灵草】生长中0%成熟:2小时后8未开垦9未开垦"}]}
+{"ts": "2026-12-15T06:32:09", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-15T06:32:16", "event": "task_error", "task": "garden_care", "why": "CaptureError: 窗口级截图超时（6s）"}
+{"ts": "2026-12-15T06:32:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:33:00", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/063259-after-dungeon_loop.png", "status": "skipped", "why": "副本中 2.9/12h，打怪未完/合欢未完 未都做完（已按游戏状态纠正本地记录）"}
+{"ts": "2026-12-15T06:33:04", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-15T06:33:07", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 2.9/12h，打怪未完/合欢未完 未都做完（已按游戏状态纠正本地记录）"}
+{"ts": "2026-12-15T06:33:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:33:21", "event": "mission", "level": "info", "detail": "地点5 探索 3/3 已满，按路线前往#09"}
+{"ts": "2026-12-15T06:33:33", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/063331-after-progress_probe.png", "status": "sent", "daguai": 2, "daguai_cap": 8, "hehuan": 4, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-12-15T06:33:41", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
+{"ts": "2026-12-15T06:33:52", "event": "mission", "level": "info", "detail": "已发送：前往#09"}
+{"ts": "2026-12-15T06:34:02", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-15T06:34:27", "event": "worldboss_probe", "status": "alive", "raw": "@龙霸天29群内boss战进行中【每日魔王】生命:10000000/10000000发送【boss#a】或【boss#q/w/e】参与战斗(若你正在打自己的怪,会优先打自己的战斗)"}
+{"ts": "2026-12-15T06:34:31", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/063427-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-15T06:34:39", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-15T06:34:50", "event": "task_error", "task": "dungeon_close", "why": "CaptureError: 窗口级截图超时（6s）"}
+{"ts": "2026-12-15T06:35:27", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/063526-after-dungeon_close.png", "status": "skipped", "why": "副本中 2.9/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-15T06:35:34", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "副本中 2.9/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-15T06:37:28", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-15T06:37:28", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
