@@ -1559,3 +1559,62 @@
 {"ts": "2026-12-15T06:14:55", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
 {"ts": "2026-12-15T06:15:00", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-15T06:15:00", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-15T06:15:02", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-15T06:15:11", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 18, "committed": true}
+{"ts": "2026-12-15T06:15:24", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:15:27", "event": "geometry_drift", "width": 628.0, "expected": 1175, "hint": "窗口宽度和 pin_rect 差超过 5%%，regions 比例可能错位；授予辅助功能权限让 pin 生效，或重新量 regions。"}
+{"ts": "2026-12-15T06:15:30", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-15T06:15:43", "event": "mission", "level": "warn", "detail": "消息区只读到 orphan-fallback 的回复，不是发给我（@龙霸天）的，已跳过"}
+{"ts": "2026-12-15T06:15:43", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-15T06:15:51", "event": "ui", "action": "target", "detail": "修改目标群：部落4~15本①群、部落4~15本2群、详阅公告、详略公告、星辰备用群、部落常驻、柴鸡部落宗门群；默认群 柴鸡部落宗门群；自动切群开"}
+{"ts": "2026-12-15T06:15:59", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-15T06:16:00", "event": "guard_wrong_chat", "task": "garden_care", "reason": "标题区没命中目标会话。识别到: '部落4~15本1群{详略公告}(148)' 期望命中其一: ['柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/061553-wrong-chat.png"}
+{"ts": "2026-12-15T06:16:05", "event": "task_fire", "task": "garden_care", "status": "refused", "why": "标题区没命中目标会话。识别到: '部落4~15本1群{详略公告}(148)' 期望命中其一: ['柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-15T06:16:15", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:17:00", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-15T06:17:01", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/061658-after-dungeon_loop.png", "status": "skipped", "why": "副本中 2.6/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-15T06:17:05", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 2.6/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-15T06:17:14", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:18:39", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/061838-after-hehuan_mozhu.png", "status": "skipped", "why": "召唤回复读不出，跳过本轮攻击"}
+{"ts": "2026-12-15T06:18:39", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：已激活微信并取消最小化 1 个窗口"}
+{"ts": "2026-12-15T06:18:42", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-12-15T06:18:43", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "召唤回复读不出，跳过本轮攻击"}
+{"ts": "2026-12-15T06:18:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:19:07", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-12-15T06:19:08", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/061904-after-dungeon_close.png", "status": "skipped", "why": "副本中 2.6/12h，打怪未完/合欢未完 未都做完（已按游戏状态纠正本地记录）"}
+{"ts": "2026-12-15T06:19:14", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "副本中 2.6/12h，打怪未完/合欢未完 未都做完（已按游戏状态纠正本地记录）"}
+{"ts": "2026-12-15T06:19:28", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-15T06:19:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:19:48", "event": "daguai_pre", "step": "enter", "command": "", "ok": true, "note": "状态=副本探索中，跳过结束双修/进入副本前置"}
+{"ts": "2026-12-15T06:19:50", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-12-15T06:19:50", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-15T06:20:01", "event": "daguai_summon", "ok": true, "summoned": false, "raw": ""}
+{"ts": "2026-12-15T06:20:16", "event": "daguai_attack", "task": "daguai", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "attempted": ["boss#e", "boss#w", "boss#q", "boss#a"], "cooling": [], "raw": ""}
+{"ts": "2026-12-15T06:20:19", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/062016-after-daguai.png", "status": "sent", "command": "打怪+boss#e,boss#w,boss#q,boss#a", "summoned": true, "skills": ["boss#e", "boss#w", "boss#q", "boss#a"], "cooling": []}
+{"ts": "2026-12-15T06:20:23", "event": "task_fire", "task": "daguai", "status": "sent", "why": null}
+{"ts": "2026-12-15T06:20:49", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": true, "title": "6©~部落4~15本1群{详略公告}(148)"}
+{"ts": "2026-12-15T06:20:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:20:58", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-15T06:21:24", "event": "task_error", "task": "progress_probe", "why": "CaptureError: 窗口级截图超时（6s）"}
+{"ts": "2026-12-15T06:21:52", "event": "guard_wrong_chat", "task": "garden_care", "reason": "标题区没命中目标会话。识别到: '6©~部落4~15本1群{详略公告}(148)' 期望命中其一: ['柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/062141-wrong-chat.png"}
+{"ts": "2026-12-15T06:21:54", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」异常：CaptureError('窗口级截图超时（6s）')，继续下一个"}
+{"ts": "2026-12-15T06:21:54", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-15T06:21:59", "event": "ui", "action": "run", "detail": "手动执行 garden_care：refused"}
+{"ts": "2026-12-15T06:22:14", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-15T06:23:02", "event": "auto_switch", "task": "garden_care", "target": "柴鸡部落宗门群", "ok": false, "why": "截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-15T06:23:11", "event": "guard_wrong_chat", "task": "garden_care", "reason": "标题区没命中目标会话。识别到: '6©~部落4~15本1群{详略公告}(148)' 期望命中其一: ['柴鸡部落宗门群']。已拒绝发送。", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/062302-wrong-chat.png"}
+{"ts": "2026-12-15T06:23:17", "event": "task_fire", "task": "garden_care", "status": "refused", "why": "标题区没命中目标会话。识别到: '6©~部落4~15本1群{详略公告}(148)' 期望命中其一: ['柴鸡部落宗门群']。已拒绝发送。"}
+{"ts": "2026-12-15T06:23:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:23:59", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-12-15T06:24:06", "event": "task_error", "task": "progress_probe", "why": "CaptureError: 窗口级截图超时（6s）"}
+{"ts": "2026-12-15T06:24:20", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-15T06:24:42", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T06:24:53", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-15T06:24:55", "event": "ui", "action": "mission", "detail": "秘境任务已在运行"}
+{"ts": "2026-12-15T06:25:02", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/062457-after-worldboss_loop.png", "status": "skipped", "why": "召唤查询 144 秒前刚发过"}
+{"ts": "2026-12-15T06:25:09", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-12-15T06:25:09", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤查询 144 秒前刚发过"}
+{"ts": "2026-12-15T06:26:42", "event": "mission", "level": "info", "detail": "已发送：今日秘境收益"}
+{"ts": "2026-12-15T06:26:57", "event": "ui", "action": "mission", "detail": "秘境任务已在运行"}
+{"ts": "2026-12-15T06:27:35", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-15T06:27:35", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
