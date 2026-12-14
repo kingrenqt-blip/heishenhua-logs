@@ -45932,3 +45932,33 @@ subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '15698',
 [07:12:45] 已发送：秘境
 [07:12:49] 地点11 探索 3/3 已满，按路线前往#10
 [07:12:59] 已发送：前往#10
+[07:15:19] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[07:15:19] 动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[07:15:36] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[07:15:36] 动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[07:15:55] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[07:15:55] 动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[07:16:27] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[07:16:27] 动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[07:16:37] 发送 '今日秘境收益' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[07:16:37] 查今日收益失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作（跳过）
+[07:16:37] 「今日秘境收益」没读到回复（控制台手动），跳过这条查询
+[07:16:47] 发送 '今日秘境收益' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[07:16:47] 查今日收益失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作（跳过）
+[07:16:47] 「今日秘境收益」没读到回复（控制台手动），跳过这条查询
+[07:16:55] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[07:16:55] 动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[07:16:55] 自愈启动（连续动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机
+[07:17:08] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[07:17:08] 自愈动作「秘境」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作')，继续下一个
+[07:17:33] 发送 '探索地点' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[07:17:33] 自愈动作「探索地点」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作')，继续下一个
+[07:17:41] 发送 '接受任务' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[07:17:41] 自愈动作「接受任务」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作')，继续下一个
+[07:17:49] 发送 '进入传送阵' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[07:17:49] 自愈动作「进入传送阵」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作')，继续下一个
+[07:18:01] 发送 '挑战镇魂#4' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[07:18:01] 自愈动作「挑战镇魂」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作')，继续下一个
+[07:18:23] 发送 '秘境试炼' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[07:18:23] 自愈动作「秘境试炼」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作')，继续下一个
+[07:18:23] 自愈第 1 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）
