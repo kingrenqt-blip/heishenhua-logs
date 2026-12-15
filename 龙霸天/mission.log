@@ -47399,3 +47399,5 @@ subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '15698',
 [21:30:44] 动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
 [21:31:01] 发送 '秘境' 失败：控制台已停止：不再把微信切到前台
 [21:31:01] 动作失败：控制台已停止：不再把微信切到前台
+[22:00:07] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[22:00:07] 动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
