@@ -4825,3 +4825,166 @@
 {"ts": "2026-12-15T19:05:14", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
 {"ts": "2026-12-15T19:05:14", "event": "mission", "level": "warn", "detail": "自愈第 2 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
 {"ts": "2026-12-15T19:05:18", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:05:21", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-15T19:05:26", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:05:26", "event": "luandou_priority", "task": "hehuan_mozhu"}
+{"ts": "2026-12-15T19:05:31", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:05:31", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-15T19:05:33", "event": "log_upload", "status": "failed", "why": "From github.com:kingrenqt-blip/heishenhua-logs\n * branch            main       -> FETCH_HEAD\nRebasing (1/42)\nCommitter identity unknown\n\n*** Please tell me who you are.\n\nRun\n\n  git config --global user.email \"you@example.com\"\n  git config --global user.name \"Your Name\"\n\nto set your account's default identity.\nOmit --global to set the identity only in this repository.\n\nfatal: unable to auto-detect email address (got 'ren@DESKTOP-FAAP57C.(none)')", "instance": "好运气", "files": 4, "committed": true}
+{"ts": "2026-12-15T19:05:37", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:05:42", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-15T19:05:49", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:05:49", "event": "luandou_priority", "task": "hehuan_mozhu"}
+{"ts": "2026-12-15T19:05:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:05:56", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:05:56", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-15T19:06:00", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-15T19:06:04", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:06:10", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-15T19:06:16", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:06:16", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:06:16", "event": "luandou_priority", "task": "hehuan_mozhu"}
+{"ts": "2026-12-15T19:06:16", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-15T19:06:28", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-15T19:06:30", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:06:31", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:06:31", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-15T19:06:39", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:06:48", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-15T19:06:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:06:55", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:06:55", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-15T19:07:08", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:07:09", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-12-15T19:07:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:07:42", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-12-15T19:07:49", "event": "luandou", "action": "fire", "fired": [{"skill": "a", "ok": true}], "cooling": ["q", "w", "e"], "round": 2, "reply": ""}
+{"ts": "2026-12-15T19:07:49", "event": "routine", "task": "luandou_a", "routine": "luandou", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\190749-after-luandou_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}], "cooling": ["q", "w", "e"], "why": "已连发 乱斗#a"}
+{"ts": "2026-12-15T19:07:57", "event": "task_fire", "task": "luandou_a", "status": "sent", "why": "已连发 乱斗#a"}
+{"ts": "2026-12-15T19:07:57", "event": "luandou_priority", "task": "hehuan_mozhu"}
+{"ts": "2026-12-15T19:07:59", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:08:05", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:08:05", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-15T19:08:10", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-12-15T19:08:10", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-15T19:08:12", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:08:12", "event": "luandou_priority", "task": "daguai"}
+{"ts": "2026-12-15T19:08:20", "event": "task_fire", "task": "daguai", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:08:24", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-15T19:08:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:08:31", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:08:32", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-15T19:08:32", "event": "luandou_priority", "task": "hehuan_mozhu"}
+{"ts": "2026-12-15T19:08:46", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:08:46", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-15T19:08:47", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:08:54", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:08:54", "event": "luandou_priority", "task": "daguai"}
+{"ts": "2026-12-15T19:08:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:09:02", "event": "task_fire", "task": "daguai", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:09:06", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-15T19:09:08", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-12-15T19:09:14", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:09:14", "event": "luandou_priority", "task": "wanling"}
+{"ts": "2026-12-15T19:09:14", "event": "luandou_priority", "task": "worldboss_loop"}
+{"ts": "2026-12-15T19:09:24", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-15T19:09:27", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:09:29", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:09:29", "event": "luandou_priority", "task": "hehuan_mozhu"}
+{"ts": "2026-12-15T19:09:36", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:09:36", "event": "luandou_priority", "task": "dungeon_close"}
+{"ts": "2026-12-15T19:09:44", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:09:44", "event": "luandou_priority", "task": "daguai"}
+{"ts": "2026-12-15T19:09:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:09:51", "event": "task_fire", "task": "daguai", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:09:59", "event": "luandou_priority", "task": "zhengba_a"}
+{"ts": "2026-12-15T19:10:04", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」后状态未推进，继续下一个"}
+{"ts": "2026-12-15T19:10:06", "event": "task_fire", "task": "zhengba_a", "status": "skipped", "why": "乱斗优先（19:00-19:10），其他任务让路"}
+{"ts": "2026-12-15T19:10:15", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-15T19:10:25", "event": "routine", "task": "wanling", "routine": "wanling", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\191024-after-wanling.png", "status": "skipped", "why": "今日万灵探索已停：万灵旗不足"}
+{"ts": "2026-12-15T19:10:36", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "今日万灵探索已停：万灵旗不足"}
+{"ts": "2026-12-15T19:10:43", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:11:12", "event": "worldboss_probe", "status": "alive", "raw": "boss生命:10000000/10000000运气.物防1x物攻444击杀奖励池:经验20000000(按伤害分配)百级...19:10本群今日剩余召唤:91/100龙在天2...召唤冷却1小时;今日24:00前未击杀则boss消失备用...19:09本群玩家可发送【boss#a】【boss#q/w/e】参与:@暖树如...19:07辰:@龙霸天..群{..19:06"}
+{"ts": "2026-12-15T19:11:13", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\191112-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-15T19:11:19", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」后状态未推进，继续下一个"}
+{"ts": "2026-12-15T19:11:22", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-15T19:12:57", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\191256-after-hehuan_mozhu.png", "status": "skipped", "why": "召唤回复读不出，跳过本轮攻击"}
+{"ts": "2026-12-15T19:13:05", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "召唤回复读不出，跳过本轮攻击"}
+{"ts": "2026-12-15T19:13:12", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-12-15T19:13:40", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\191340-after-dungeon_close.png", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-12-15T19:13:49", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-12-15T19:13:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:14:23", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\191423-after-daguai.png", "status": "skipped", "why": "双修当天未满 12 小时（7.3/12h），打怪不结束双修"}
+{"ts": "2026-12-15T19:14:27", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」后状态未推进，继续下一个"}
+{"ts": "2026-12-15T19:14:32", "event": "task_fire", "task": "daguai", "status": "skipped", "why": "双修当天未满 12 小时（7.3/12h），打怪不结束双修"}
+{"ts": "2026-12-15T19:14:39", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#10"}
+{"ts": "2026-12-15T19:15:07", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\191507-after-progress_probe.png", "status": "sent", "daguai": 3, "daguai_cap": 8, "hehuan": 0, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-12-15T19:15:15", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
+{"ts": "2026-12-15T19:15:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:15:59", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」后状态未推进，继续下一个"}
+{"ts": "2026-12-15T19:17:01", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": false}], "reply": "", "ready": []}
+{"ts": "2026-12-15T19:17:01", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\191701-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": false}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-15T19:17:09", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-15T19:17:11", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-12-15T19:17:43", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\191742-after-dungeon_loop.png", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-12-15T19:17:51", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-12-15T19:18:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:19:46", "event": "worldboss_heal", "hp": [92405, 924051], "raw": "持续时长7小时20分钟运气.当前血量:92405/924051开始时间:12/1511:57:17群{..19:17亲密度:1,523录:@飞龙在..发送【结束双修】结算奖励世界boss:今日已进攻9/24场百级...双倍经验卡生效中(剩余325小时12分钟)19:11表:@牛奶do..【回血】可用备用...19:09:@暖树如...19:07"}
+{"ts": "2026-12-15T19:19:53", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」后状态未推进，继续下一个"}
+{"ts": "2026-12-15T19:19:53", "event": "mission", "level": "warn", "detail": "自愈第 3 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-15T19:21:10", "event": "worldboss_attack", "commands": ["boss#e"], "count": 57, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-15T19:21:11", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\192110-after-worldboss_loop.png", "status": "sent", "command": "boss#e", "count": 57, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-15T19:21:18", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-15T19:21:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:21:52", "event": "group_switch", "frm": "部落4~15本2群", "to": "详阅公告", "ok": false, "why": "切群失败：左侧会话列表里没看到「详阅公告」（上下翻过列表也没有）"}
+{"ts": "2026-12-15T19:21:52", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-15T19:22:02", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:22:05", "event": "mission", "level": "warn", "detail": "状态回复未识别：完成后【提交物品】,或【放弃任务】11/28【提交物品】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境】"}
+{"ts": "2026-12-15T19:22:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:23:57", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-15T19:24:03", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": false}, {"skill": "q", "ok": false}, {"skill": "w", "ok": false}, {"skill": "e", "ok": false}], "reply": "", "ready": []}
+{"ts": "2026-12-15T19:24:04", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\192403-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": false}, {"skill": "q", "ok": false}, {"skill": "w", "ok": false}, {"skill": "e", "ok": false}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-15T19:24:11", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-15T19:24:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:24:16", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-15T19:24:16", "event": "mission", "level": "warn", "detail": "状态回复未识别：【神域商人】上交百炼玄铁×10(0/10)背包【百炼玄铁】0/10,发送【提交物品】上交;不11/28够或不想做可【放弃"}
+{"ts": "2026-12-15T19:24:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:24:49", "event": "mission", "level": "warn", "detail": "状态回复未识别：完成后【提交物品】,或【放弃任务】11/28【提交物品】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境】"}
+{"ts": "2026-12-15T19:25:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:25:24", "event": "mission", "level": "warn", "detail": "状态回复未识别：完成后【提交物品】,或【放弃任务】11/28【提交物品】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境】"}
+{"ts": "2026-12-15T19:25:55", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:25:57", "event": "mission", "level": "warn", "detail": "状态回复未识别：完成后【提交物品】,或【放弃任务】11/28【提交物品】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境】"}
+{"ts": "2026-12-15T19:26:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:26:37", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-12-15T19:26:37", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-15T19:26:37", "event": "mission", "level": "warn", "detail": "状态回复未识别：【神域商人】上交百炼玄铁×10(0/10)背包【百炼玄铁】0/10,发送【提交物品】上交;不11/28够或不想做可【放弃"}
+{"ts": "2026-12-15T19:27:00", "event": "worldboss_probe", "status": "alive", "raw": "@好运气群内boss战进行中11/28【每日魔王】生命:9011045/10000000发送【boss#a】或【boss#q/w/e】参与战斗(若你正在打自己的怪,会优先打自己的战斗)"}
+{"ts": "2026-12-15T19:27:00", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\192700-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-15T19:27:09", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-15T19:27:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:27:22", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-15T19:27:22", "event": "mission", "level": "warn", "detail": "状态回复未识别：【神域商人】上交百炼玄铁×10(0/10)背包【百炼玄铁】0/10,发送【提交物品】上交;不11/28够或不想做可【放弃"}
+{"ts": "2026-12-15T19:27:52", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:27:55", "event": "mission", "level": "warn", "detail": "状态回复未识别：完成后【提交物品】,或【放弃任务】11/28【提交物品】【放弃任务】【前往#编号】【探索地点】【秘境地图】【离开秘境】"}
+{"ts": "2026-12-15T19:28:28", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\192828-after-dungeon_loop.png", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-12-15T19:28:36", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-12-15T19:28:41", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:28:46", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-15T19:28:46", "event": "mission", "level": "warn", "detail": "状态回复未识别：【神域商人】上交百炼玄铁×10(0/10)背包【百炼玄铁】0/10,发送【提交物品】上交;不11/28够或不想做可【放弃"}
+{"ts": "2026-12-15T19:29:24", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\192924-after-dungeon_close.png", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-12-15T19:29:32", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-12-15T19:29:36", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:29:41", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-15T19:29:41", "event": "mission", "level": "warn", "detail": "状态回复未识别：【神域商人】上交百炼玄铁×10(0/10)背包【百炼玄铁】0/10,发送【提交物品】上交;不11/28够或不想做可【放弃"}
+{"ts": "2026-12-15T19:30:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:31:33", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-15T19:31:40", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": false}, {"skill": "q", "ok": false}, {"skill": "w", "ok": false}, {"skill": "e", "ok": true}], "reply": "", "ready": []}
+{"ts": "2026-12-15T19:31:41", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261215\\193140-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": false}, {"skill": "q", "ok": false}, {"skill": "w", "ok": false}, {"skill": "e", "ok": true}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-15T19:31:48", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-15T19:31:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:31:55", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-15T19:31:55", "event": "mission", "level": "warn", "detail": "状态回复未识别：【神域商人】上交百炼玄铁×10(0/10)背包【百炼玄铁】0/10,发送【提交物品】上交;不11/28够或不想做可【放弃"}
+{"ts": "2026-12-15T19:32:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T19:34:03", "event": "worldboss_heal", "hp": [92405, 9240511], "raw": "持续时长7小时35分钟当前血量:92405/9240511/281开始时间:12/1511:57:17亲密度:1,523发送【结束双修】结算奖励世界boss:今日已进攻10/24场双倍经验卡生效中(剩余324小时58分钟)【回血】可用"}
+{"ts": "2026-12-15T19:34:06", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-15T19:34:16", "event": "mission", "level": "info", "detail": "已发送：秘境"}
