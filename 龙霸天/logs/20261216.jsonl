@@ -830,3 +830,124 @@
 {"ts": "2026-12-16T03:35:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
 {"ts": "2026-12-16T03:35:43", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
 {"ts": "2026-12-16T03:35:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:36:13", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:36:15", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 19, "committed": true}
+{"ts": "2026-12-16T03:36:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:36:43", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:36:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:37:13", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:37:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:37:43", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:37:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:38:13", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:38:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:38:43", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:38:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:39:14", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:39:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:39:44", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:39:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:40:14", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:40:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:40:45", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:40:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:41:15", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:41:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:41:45", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:41:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:42:15", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:42:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:42:45", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:42:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:43:15", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:43:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:43:45", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:43:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:44:15", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:44:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:44:45", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:44:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:45:15", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:45:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:45:46", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:45:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:46:16", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:46:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:46:46", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:46:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:47:16", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:47:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:47:46", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:47:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:48:16", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:48:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:48:46", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:48:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:49:16", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:49:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:49:46", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:49:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:50:16", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:50:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:50:46", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:50:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:51:16", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:51:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:51:47", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:51:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:52:17", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:52:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:52:47", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:52:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:53:17", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:53:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:53:47", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:53:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:54:17", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:54:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:54:47", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:54:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:55:17", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:55:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:55:47", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:55:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:56:17", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:56:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:56:47", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:56:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:57:17", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:57:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:57:48", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:57:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:58:18", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:58:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:58:48", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:58:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:59:18", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:59:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T03:59:48", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T03:59:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T04:00:18", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T04:00:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T04:00:48", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T04:00:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T04:01:18", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T04:01:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T04:01:48", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T04:01:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T04:02:18", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T04:02:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T04:02:49", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T04:02:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T04:03:19", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T04:03:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T04:03:49", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T04:03:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T04:04:19", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T04:04:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T04:04:49", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T04:04:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T04:05:19", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T04:05:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T04:05:50", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T04:05:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
