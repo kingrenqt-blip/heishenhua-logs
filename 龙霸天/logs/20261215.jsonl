@@ -16981,3 +16981,11 @@
 {"ts": "2026-12-15T22:10:46", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
 {"ts": "2026-12-15T22:11:34", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-15T22:11:34", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-15T22:11:36", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-15T22:11:59", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 18, "committed": true}
+{"ts": "2026-12-15T22:12:10", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T22:12:20", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/221215-after-worldboss_loop.png", "status": "skipped", "why": "召唤查询 85 秒前刚发过"}
+{"ts": "2026-12-15T22:12:26", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-15T22:12:26", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤查询 85 秒前刚发过"}
+{"ts": "2026-12-15T22:13:24", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-15T22:13:24", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
