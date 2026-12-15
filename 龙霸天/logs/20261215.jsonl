@@ -2760,3 +2760,12 @@
 {"ts": "2026-12-15T12:38:06", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（1.1/12h），非凌晨任务窗口不结束"}
 {"ts": "2026-12-15T12:40:50", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-15T12:40:50", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-15T12:40:52", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-15T12:41:07", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T12:41:08", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 18, "committed": true}
+{"ts": "2026-12-15T12:41:14", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-15T12:41:33", "event": "worldboss_probe", "status": "dead", "raw": "@龙霸天x世界boss召唤冷却中,剩余29分52秒"}
+{"ts": "2026-12-15T12:41:34", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/124133-after-worldboss_loop.png", "status": "sent", "probe": "dead", "why": "召唤冷却中，1797 秒后重试召唤"}
+{"ts": "2026-12-15T12:41:39", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "召唤冷却中，1797 秒后重试召唤"}
+{"ts": "2026-12-15T12:41:56", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-15T12:41:56", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
