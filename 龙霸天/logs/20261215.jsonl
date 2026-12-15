@@ -16901,3 +16901,33 @@
 {"ts": "2026-12-15T21:05:43", "event": "task_error", "task": "dungeon_close", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
 {"ts": "2026-12-15T21:05:47", "event": "mission", "level": "warn", "detail": "窗口/权限异常：窗口级截图超时（6s），10 秒后重试"}
 {"ts": "2026-12-15T21:07:16", "event": "task_error", "task": "progress_probe", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-15T21:07:18", "event": "log_upload", "status": "failed", "why": "ssh: connect to host github.com port 22: Undefined error: 0\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.", "instance": "龙霸天", "files": 18, "committed": true}
+{"ts": "2026-12-15T21:07:24", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-15T21:07:26", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-15T21:09:57", "event": "sched_capture_error", "why": "CaptureError: 窗口级截图超时（6s）"}
+{"ts": "2026-12-15T21:10:05", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-15T21:10:10", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-15T21:10:15", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-15T21:10:26", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-15T21:10:36", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-15T21:10:41", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-15T21:29:05", "event": "sched_capture_error", "why": "CaptureError: 窗口级截图超时（6s）"}
+{"ts": "2026-12-15T21:29:18", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-15T21:29:25", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-15T21:29:28", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-15T21:29:55", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作"}
+{"ts": "2026-12-15T21:29:55", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作"}
+{"ts": "2026-12-15T21:30:08", "event": "act_failed", "task": "worldboss_loop", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/213008-act-fail.png"}
+{"ts": "2026-12-15T21:30:15", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作"}
+{"ts": "2026-12-15T21:30:31", "event": "act_failed", "task": "zhengba_a", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/213031-act-fail.png"}
+{"ts": "2026-12-15T21:30:37", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-15T21:30:40", "event": "task_fire", "task": "zhengba_a", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作"}
+{"ts": "2026-12-15T21:30:44", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作"}
+{"ts": "2026-12-15T21:30:44", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作"}
+{"ts": "2026-12-15T21:30:51", "event": "act_failed", "task": "wealth_snapshot", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/213050-act-fail.png"}
+{"ts": "2026-12-15T21:30:59", "event": "task_fire", "task": "wealth_snapshot", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作"}
+{"ts": "2026-12-15T21:31:01", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：控制台已停止：不再把微信切到前台"}
+{"ts": "2026-12-15T21:31:01", "event": "mission", "level": "error", "detail": "动作失败：控制台已停止：不再把微信切到前台"}
+{"ts": "2026-12-15T21:31:01", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境"}
+{"ts": "2026-12-15T21:59:43", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-15T21:59:43", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}

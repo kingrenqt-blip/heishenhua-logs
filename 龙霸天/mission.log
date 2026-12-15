@@ -47389,3 +47389,13 @@ subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '15698',
 [21:02:25] 自愈第 11 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）
 [21:05:02] 窗口/权限异常：窗口级截图超时（6s），10 秒后重试
 [21:05:47] 窗口/权限异常：窗口级截图超时（6s），10 秒后重试
+[21:07:24] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[21:10:10] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[21:10:41] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[21:29:25] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[21:29:55] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[21:29:55] 动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[21:30:44] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[21:30:44] 动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=87443)，微信 pid=5941），已放弃操作
+[21:31:01] 发送 '秘境' 失败：控制台已停止：不再把微信切到前台
+[21:31:01] 动作失败：控制台已停止：不再把微信切到前台
