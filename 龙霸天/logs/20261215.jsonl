@@ -16989,3 +16989,18 @@
 {"ts": "2026-12-15T22:12:26", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤查询 85 秒前刚发过"}
 {"ts": "2026-12-15T22:13:24", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-15T22:13:24", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-15T22:13:28", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-15T22:13:39", "event": "mission", "level": "warn", "detail": "窗口/权限异常：窗口级截图超时（6s），10 秒后重试"}
+{"ts": "2026-12-15T22:13:41", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 18, "committed": true}
+{"ts": "2026-12-15T22:14:22", "event": "ui", "action": "mission", "detail": "秘境任务已在运行"}
+{"ts": "2026-12-15T22:14:22", "event": "ui", "action": "mission", "detail": "秘境任务已在运行"}
+{"ts": "2026-12-15T22:14:33", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-15T22:14:54", "event": "task_error", "task": "garden_care", "why": "CaptureError: 窗口级截图超时（6s）"}
+{"ts": "2026-12-15T22:15:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T22:15:54", "event": "mission", "level": "warn", "detail": "查今日收益失败：截图失败（screencapture 退出码 1）：could not create image from window（跳过）"}
+{"ts": "2026-12-15T22:15:54", "event": "mission", "level": "warn", "detail": "「今日秘境收益」没读到回复（控制台手动），跳过这条查询"}
+{"ts": "2026-12-15T22:16:30", "event": "mission", "level": "info", "detail": "已发送：今日秘境#道界"}
+{"ts": "2026-12-15T22:16:39", "event": "mission", "level": "warn", "detail": "消息区只读到 orphan-fallback 的回复，不是发给我（@龙霸天）的，已跳过"}
+{"ts": "2026-12-15T22:16:39", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-15T22:16:45", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-15T22:16:45", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
