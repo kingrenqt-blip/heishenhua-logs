@@ -17233,3 +17233,76 @@
 {"ts": "2026-12-15T22:31:14", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
 {"ts": "2026-12-15T22:31:21", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-15T22:31:21", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-15T22:31:24", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-15T22:31:36", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 18, "committed": true}
+{"ts": "2026-12-15T22:31:38", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-15T22:31:39", "event": "sched_capture_error", "why": "CaptureError: 窗口级截图超时（6s）"}
+{"ts": "2026-12-15T22:33:08", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：回车未生效，指令仍在输入框未发出（'秘境'）"}
+{"ts": "2026-12-15T22:33:08", "event": "mission", "level": "error", "detail": "动作失败：回车未生效，指令仍在输入框未发出（'秘境'）"}
+{"ts": "2026-12-15T22:34:09", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：回车未生效，指令仍在输入框未发出（'秘境'）"}
+{"ts": "2026-12-15T22:34:09", "event": "mission", "level": "error", "detail": "动作失败：回车未生效，指令仍在输入框未发出（'秘境'）"}
+{"ts": "2026-12-15T22:35:14", "event": "act_failed", "task": "dungeon_loop", "reason": "回车未生效，指令仍在输入框未发出（'状态'）", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/223511-act-fail.png"}
+{"ts": "2026-12-15T22:35:22", "event": "task_fire", "task": "dungeon_loop", "status": "failed", "why": "回车未生效，指令仍在输入框未发出（'状态'）"}
+{"ts": "2026-12-15T22:35:52", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T22:36:05", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/223558-after-worldboss_loop.png", "status": "skipped", "why": "召唤查询 532 秒前刚发过"}
+{"ts": "2026-12-15T22:36:14", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤查询 532 秒前刚发过"}
+{"ts": "2026-12-15T22:36:25", "event": "task_error", "task": "dungeon_loop", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-15T22:36:36", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-15T22:36:46", "event": "mission", "level": "info", "detail": "已发送「提交任务」：@龙霸天×寻常一巡【八卦台】没有波澜。八卦台纹路自行流转,踏上去脚下发烫。你走了"}
+{"ts": "2026-12-15T22:36:48", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/223643-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-15T22:36:59", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-15T22:37:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T22:41:06", "event": "act_failed", "task": "dungeon_loop", "reason": "回车未生效，指令仍在输入框未发出（'状态'）", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/224100-act-fail.png"}
+{"ts": "2026-12-15T22:41:14", "event": "task_fire", "task": "dungeon_loop", "status": "failed", "why": "回车未生效，指令仍在输入框未发出（'状态'）"}
+{"ts": "2026-12-15T22:43:36", "event": "act_failed", "task": "dungeon_close", "reason": "回车未生效，指令仍在输入框未发出（'状态'）", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/224334-act-fail.png"}
+{"ts": "2026-12-15T22:43:45", "event": "task_fire", "task": "dungeon_close", "status": "failed", "why": "回车未生效，指令仍在输入框未发出（'状态'）"}
+{"ts": "2026-12-15T22:44:23", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：回车未生效，指令仍在输入框未发出（'秘境'）"}
+{"ts": "2026-12-15T22:44:23", "event": "mission", "level": "error", "detail": "动作失败：回车未生效，指令仍在输入框未发出（'秘境'）"}
+{"ts": "2026-12-15T22:44:32", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/224429-after-progress_probe.png", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-15T22:44:41", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-15T22:45:11", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：回车未生效，指令仍在输入框未发出（'秘境'）"}
+{"ts": "2026-12-15T22:45:11", "event": "mission", "level": "error", "detail": "动作失败：回车未生效，指令仍在输入框未发出（'秘境'）"}
+{"ts": "2026-12-15T22:45:36", "event": "worldboss_probe", "status": null, "raw": "@龙霸天【金刚怒目】造成605582点伤害!暴击!2佛教【六字箴言】暴击后伤害×131%(110%~200%)(605582点)敌人:3965096/10000000你:181775/181775i你对boss累计伤害:6034904(100.0%)"}
+{"ts": "2026-12-15T22:45:38", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/224536-after-worldboss_loop.png", "status": "sent", "probe": "unclear", "streak": 2, "why": "召唤回复读不到状态"}
+{"ts": "2026-12-15T22:45:46", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "召唤回复读不到状态"}
+{"ts": "2026-12-15T22:46:13", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：回车未生效，指令仍在输入框未发出（'秘境'）"}
+{"ts": "2026-12-15T22:46:13", "event": "mission", "level": "error", "detail": "动作失败：回车未生效，指令仍在输入框未发出（'秘境'）"}
+{"ts": "2026-12-15T22:48:47", "event": "act_failed", "task": "dungeon_loop", "reason": "回车未生效，指令仍在输入框未发出（'状态'）", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/224845-act-fail.png"}
+{"ts": "2026-12-15T22:48:56", "event": "task_fire", "task": "dungeon_loop", "status": "failed", "why": "回车未生效，指令仍在输入框未发出（'状态'）"}
+{"ts": "2026-12-15T22:49:35", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：回车未生效，指令仍在输入框未发出（'秘境'）"}
+{"ts": "2026-12-15T22:49:35", "event": "mission", "level": "error", "detail": "动作失败：回车未生效，指令仍在输入框未发出（'秘境'）"}
+{"ts": "2026-12-15T22:50:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T22:51:14", "event": "act_failed", "task": "dungeon_close", "reason": "回车未生效，指令仍在输入框未发出（'状态'）", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/225113-act-fail.png"}
+{"ts": "2026-12-15T22:51:21", "event": "task_fire", "task": "dungeon_close", "status": "failed", "why": "回车未生效，指令仍在输入框未发出（'状态'）"}
+{"ts": "2026-12-15T22:51:36", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-15T22:51:51", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：空），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-15T22:52:02", "event": "sent", "task": "xiezu_reward", "command": "领取邪族奖励", "verified": "fast", "confirm": {"ok": true, "matched_text": false, "attempts": 0, "note": "fast: 发完即走，不校验回执"}, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/225158-after-xiezu_reward.png"}
+{"ts": "2026-12-15T22:52:14", "event": "reply", "task": "xiezu_reward", "blob": "黑神话星辰 @龙霸天 子【金刚怒目】造成605582点伤害!>暴击! 2佛教【六字箴言】暴击后伤害×131%(110%~200%)(605582点) 敌人:3965096/10000000 你:181775/181775 il你对boss累计伤害:6034904(100.0%) 22:50 秘境 黑神话星辰 @龙霸天 啊道界秘境 界域:道界•三清仙境•九州仙山 地点:【太极池】(05)大六 太极池水平如镜,投入石子竟无涟漪。 本地探索:0/3 坐骑速度:408 境内无时限 【奇门宗师】任务已完成 【前往#编号】【探索地点】【秘境地图】【离开秘境】", "winner_hint": "2佛教【六字箴言】暴击后伤害×131%(110%~200%)(605582点)", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/225213-reply-xiezu_reward.png", "attempt": 0}
+{"ts": "2026-12-15T22:52:21", "event": "task_fire", "task": "xiezu_reward", "status": "sent", "why": null}
+{"ts": "2026-12-15T22:52:46", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：回车未生效，指令仍在输入框未发出（'秘境'）"}
+{"ts": "2026-12-15T22:52:46", "event": "mission", "level": "error", "detail": "动作失败：回车未生效，指令仍在输入框未发出（'秘境'）"}
+{"ts": "2026-12-15T22:53:00", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/225253-after-worldboss_loop.png", "status": "skipped", "why": "召唤查询 457 秒前刚发过"}
+{"ts": "2026-12-15T22:53:07", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤查询 457 秒前刚发过"}
+{"ts": "2026-12-15T22:53:44", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：回车未生效，指令仍在输入框未发出（'秘境'）"}
+{"ts": "2026-12-15T22:53:44", "event": "mission", "level": "error", "detail": "动作失败：回车未生效，指令仍在输入框未发出（'秘境'）"}
+{"ts": "2026-12-15T22:54:45", "event": "act_failed", "task": "dungeon_loop", "reason": "回车未生效，指令仍在输入框未发出（'状态'）", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/225443-act-fail.png"}
+{"ts": "2026-12-15T22:54:51", "event": "task_fire", "task": "dungeon_loop", "status": "failed", "why": "回车未生效，指令仍在输入框未发出（'状态'）"}
+{"ts": "2026-12-15T22:55:19", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：回车未生效，指令仍在输入框未发出（'秘境'）"}
+{"ts": "2026-12-15T22:55:19", "event": "mission", "level": "error", "detail": "动作失败：回车未生效，指令仍在输入框未发出（'秘境'）"}
+{"ts": "2026-12-15T22:55:19", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境"}
+{"ts": "2026-12-15T22:55:26", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/225524-after-dungeon_close.png", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-12-15T22:55:32", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-12-15T22:59:46", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-15T22:59:46", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-15T22:59:47", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-15T23:00:36", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T23:01:06", "event": "task_error", "task": "dungeon_loop", "why": "CaptureError: 窗口级截图超时（6s）"}
+{"ts": "2026-12-15T23:01:16", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-15T23:02:02", "event": "mission", "level": "error", "detail": "发送 '提交任务' 失败：回车未生效，指令仍在输入框未发出（'提交任务'）"}
+{"ts": "2026-12-15T23:02:02", "event": "mission", "level": "error", "detail": "动作失败：回车未生效，指令仍在输入框未发出（'提交任务'）"}
+{"ts": "2026-12-15T23:02:23", "event": "worldboss_probe", "status": null, "raw": "@龙霸天兴暴击!【狮子吼】造成750721点伤害!2佛教【六字箴言】暴击后伤害×165%(110%~200%)(750721点)改人:3214375/10000000你:181775/181775你对boss累计伤害:6785625(100.0%)"}
+{"ts": "2026-12-15T23:02:27", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/230223-after-worldboss_loop.png", "status": "sent", "probe": "unclear", "streak": 3, "why": "召唤回复读不到状态"}
+{"ts": "2026-12-15T23:02:32", "event": "ui", "action": "mission", "detail": "停止秘境任务（当前动作收尾中）"}
+{"ts": "2026-12-15T23:02:33", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "召唤回复读不到状态"}
+{"ts": "2026-12-15T23:18:02", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-15T23:18:02", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
