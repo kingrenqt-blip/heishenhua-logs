@@ -2054,3 +2054,14 @@
 {"ts": "2026-12-15T08:09:34", "event": "sched_capture_error", "why": "CaptureError: 窗口级截图超时（6s）"}
 {"ts": "2026-12-15T08:09:42", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
 {"ts": "2026-12-15T08:10:06", "event": "sched_capture_error", "why": "CaptureError: 窗口级截图超时（6s）"}
+{"ts": "2026-12-15T08:30:55", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-15T08:31:04", "event": "log_upload", "status": "failed", "why": "ssh: connect to host github.com port 22: Undefined error: 0\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.", "instance": "龙霸天", "files": 18, "committed": true}
+{"ts": "2026-12-15T08:31:30", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": true, "title": "6柴鸡部落宗门群(9)"}
+{"ts": "2026-12-15T08:31:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T08:31:40", "event": "act_failed", "task": "worldboss_loop", "reason": "控制台已停止：不再把微信切到前台", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/083138-act-fail.png"}
+{"ts": "2026-12-15T08:31:43", "event": "act_failed", "task": "wealth_snapshot", "reason": "控制台已停止：不再把微信切到前台", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/083138-act-fail.png"}
+{"ts": "2026-12-15T08:31:43", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境（秘境当前动作收尾中）"}
+{"ts": "2026-12-15T08:31:53", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "控制台已停止：不再把微信切到前台"}
+{"ts": "2026-12-15T08:31:53", "event": "task_fire", "task": "wealth_snapshot", "status": "failed", "why": "控制台已停止：不再把微信切到前台"}
+{"ts": "2026-12-15T09:10:52", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-15T09:10:52", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
