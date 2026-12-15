@@ -2769,3 +2769,23 @@
 {"ts": "2026-12-15T12:41:39", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "召唤冷却中，1797 秒后重试召唤"}
 {"ts": "2026-12-15T12:41:56", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-15T12:41:56", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-15T12:41:58", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-15T12:42:14", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 18, "committed": true}
+{"ts": "2026-12-15T12:42:16", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T12:42:31", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-15T12:42:41", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T12:42:54", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-15T12:43:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T12:43:17", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-15T12:43:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-15T12:43:30", "event": "mission", "level": "info", "detail": "地点9 探索 3/3 已满，按路线前往#13"}
+{"ts": "2026-12-15T12:43:39", "event": "mission", "level": "info", "detail": "已发送：前往#13"}
+{"ts": "2026-12-15T12:43:53", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-15T12:43:59", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261215/124357-after-worldboss_loop.png", "status": "skipped", "why": "召唤冷却中，约 1637 秒后重试"}
+{"ts": "2026-12-15T12:44:06", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤冷却中，约 1637 秒后重试"}
+{"ts": "2026-12-15T12:44:23", "event": "mission", "level": "info", "detail": "已发送：今日秘境收益"}
+{"ts": "2026-12-15T12:44:30", "event": "mission", "level": "info", "detail": "已发送：今日秘境#神界"}
+{"ts": "2026-12-15T12:44:34", "event": "mission", "level": "win", "detail": "神界 今日探索程度：已探索 7/20 点（共 21/60 次，还差 13 点）"}
+{"ts": "2026-12-15T12:44:44", "event": "mission", "level": "warn", "detail": "「今日秘境收益」没读到回复（控制台手动），跳过这条查询"}
+{"ts": "2026-12-15T12:45:22", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-15T12:45:22", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
