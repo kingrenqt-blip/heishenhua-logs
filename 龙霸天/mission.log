@@ -47497,3 +47497,43 @@ subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '15698',
 [23:20:56] 已发送：秘境
 [23:21:06] 地点13 探索 3/3 已满，按路线前往#11
 [23:21:41] 已发送：前往#11
+[23:25:18] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:25:31] 查今日收益失败：截图失败（screencapture 退出码 1）：could not create image from window（跳过）
+[23:25:31] 「今日秘境收益」没读到回复（控制台手动），跳过这条查询
+[23:25:35] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:25:37] 查今日探索程度失败：截图失败（screencapture 退出码 1）：could not create image from window（跳过）
+[23:25:47] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:25:59] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:26:12] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:26:24] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:26:36] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:26:49] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:27:01] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:27:13] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:27:26] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:27:38] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:27:50] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:28:03] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:28:15] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:28:28] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:28:40] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:28:53] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:29:05] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:29:17] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:29:30] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:29:42] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:29:55] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:30:07] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:30:20] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:30:32] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:30:46] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:30:59] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:31:12] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:31:24] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:31:36] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:31:49] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:32:01] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:32:13] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:32:26] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:32:39] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[23:32:51] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
