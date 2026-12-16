@@ -4417,3 +4417,17 @@
 {"ts": "2026-12-16T17:48:20", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
 {"ts": "2026-12-16T17:48:31", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-16T17:48:31", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-16T17:48:34", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-16T17:48:36", "event": "mission", "level": "info", "detail": "已发送：今日秘境收益"}
+{"ts": "2026-12-16T17:48:44", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 19, "committed": true}
+{"ts": "2026-12-16T17:48:48", "event": "mission", "level": "win", "detail": "今日秘境收益（今日全部结束）：@龙霸天=!===争霸技能=====【伏魔掌】可用【狮子吼】可用【业火红莲】可用【金刚怒目】可用伤害:固定6666666,出手立即获得等额经验冷却:各技能独立5分钟(无熟练度)击:争霸#a/争霸#q/争霸#w/争霸#e(或技能名)丙戌黄钟今"}
+{"ts": "2026-12-16T17:48:48", "event": "mission", "level": "win", "detail": "今日 6 个界域均已进入或不可再进（已进入：道界、佛界、妖界、龙界），今日收工，明日 0 点后自动重置"}
+{"ts": "2026-12-16T17:48:59", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "reply": "@龙霸天=====××奋勇出击××=====你凝神运起神通,全力一击!锋芒撕裂虚空,磅礴伤害进发而出©浩荡灵力四散激荡(气运汇聚【神族】阵营y阵营积分+6666666•获得经验+6666666硝烟未散,速速继续出击!升至lv.111!v生命上限:181775获得空闲悟性+10", "ready": []}
+{"ts": "2026-12-16T17:48:59", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/174859-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-16T17:49:06", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-16T17:50:13", "event": "sent", "task": "liujie_record", "command": "六界榜单", "verified": "fast", "confirm": {"ok": true, "matched_text": false, "attempts": 0, "note": "fast: 发完即走，不校验回执"}, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/175013-after-liujie_record.png"}
+{"ts": "2026-12-16T17:50:25", "event": "reply", "task": "liujie_record", "blob": "黑神话星辰 @龙霸天 =====××奋勇出击×===== 你凝神运起神通,全力一击! 锋芒撕裂虚空,磅礴伤害进发而出 ©浩荡灵力四散激荡 (气运汇聚【佛教】阵营 阵营积分+6666666 •获得经验+6666666 (硝烟未散,速速继续出击! 17:50 六界榜单 黑神话星辰 @龙霸天 ==i六界实时积分i== 龙族:6.80亿 佛教:6.53亿 神族:6.13亿 道教:5.87亿 巫教:5.80亿 w/ 妖族:5.80亿 ==路六界已结算路==", "winner_hint": "龙族:6.80亿", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/175025-reply-liujie_record.png", "attempt": 0}
+{"ts": "2026-12-16T17:50:25", "event": "liujie_first", "task": "liujie_record", "faction": "龙", "name": "龙族", "score": 680000000, "next_support_exclude": "龙族"}
+{"ts": "2026-12-16T17:50:31", "event": "task_fire", "task": "liujie_record", "status": "sent", "why": null}
+{"ts": "2026-12-16T17:50:50", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-16T17:50:50", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
