@@ -4384,3 +4384,23 @@
 {"ts": "2026-12-16T17:39:26", "event": "mission", "level": "win", "detail": "今日 6 个界域均已进入或不可再进（已进入：道界、佛界、妖界、龙界），今日收工，明日 0 点后自动重置"}
 {"ts": "2026-12-16T17:40:42", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-16T17:40:42", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-16T17:40:44", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-16T17:40:47", "event": "mission", "level": "info", "detail": "已发送：今日秘境收益"}
+{"ts": "2026-12-16T17:40:54", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 19, "committed": true}
+{"ts": "2026-12-16T17:41:18", "event": "mission", "level": "warn", "detail": "消息区只读到 orphan-fallback 的回复，不是发给我（@龙霸天）的，已跳过"}
+{"ts": "2026-12-16T17:41:18", "event": "mission", "level": "warn", "detail": "「今日秘境收益」没读到回复（今日全部结束），跳过这条查询"}
+{"ts": "2026-12-16T17:41:18", "event": "mission", "level": "win", "detail": "今日 6 个界域均已进入或不可再进（已进入：道界、佛界、妖界、龙界），今日收工，明日 0 点后自动重置"}
+{"ts": "2026-12-16T17:42:57", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 433, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-16T17:42:57", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/174257-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "count": 433, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-16T17:43:01", "event": "routine", "task": "paiwei_challenge", "routine": "paiwei", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/174301-after-paiwei_challenge.png", "status": "sent", "my_power": 586761, "rank": 194, "target": 174, "results": [{"rank": 174, "name": null, "blows": 4, "verdict": "unknown", "potion": false}]}
+{"ts": "2026-12-16T17:43:15", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-16T17:43:16", "event": "ui", "action": "run", "detail": "手动执行 paiwei_challenge：sent"}
+{"ts": "2026-12-16T17:43:25", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "reply": "", "ready": []}
+{"ts": "2026-12-16T17:43:25", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/174325-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-16T17:43:34", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-16T17:43:42", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/174342-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（10.2/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-16T17:43:49", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（10.2/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-16T17:43:50", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/174350-after-progress_probe.png", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-16T17:43:57", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-16T17:44:06", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-16T17:44:06", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
