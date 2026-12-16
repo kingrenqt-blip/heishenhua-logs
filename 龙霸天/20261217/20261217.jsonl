@@ -67,3 +67,134 @@
 {"ts": "2026-12-17T00:38:54", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 20, "committed": true}
 {"ts": "2026-12-17T00:40:34", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-17T00:40:34", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-17T00:40:37", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-17T00:40:40", "event": "mission", "level": "info", "detail": "已发送：今日秘境#巫界"}
+{"ts": "2026-12-17T00:40:43", "event": "mission", "level": "info", "detail": "巫界 探索分布：{1: 3, 2: 3, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0, 9: 0, 10: 0, 11: 0, 12: 0, 13: 0, 14: 0, 15: 0, 16: 0, 17: 0, 18: 0, 19: 0, 20: 0}（已探索 2/20 点（共 6/60 次，还差 18 点））"}
+{"ts": "2026-12-17T00:40:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:40:49", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 20, "committed": true}
+{"ts": "2026-12-17T00:40:54", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-17T00:41:00", "event": "zhaixing_tower_done", "why": "「今日摘星」显示今日挑战已结束（曾阵亡/退出），不可进下一层", "floor": 9}
+{"ts": "2026-12-17T00:41:02", "event": "routine", "task": "zhaixing_tower", "routine": "zhaixing_tower", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/004100-after-zhaixing_tower.png", "status": "skipped", "why": "「今日摘星」显示今日挑战已结束（曾阵亡/退出），不可进下一层", "floor": 9}
+{"ts": "2026-12-17T00:41:10", "event": "ui", "action": "run", "detail": "手动执行 zhaixing_tower：skipped"}
+{"ts": "2026-12-17T00:41:10", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/004110-after-dungeon_loop.png", "status": "skipped", "why": "副本中 0.7/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-17T00:41:11", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：空），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-17T00:41:15", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:41:18", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 0.7/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-17T00:41:22", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-17T00:41:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:41:35", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-17T00:41:41", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:41:53", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-17T00:42:07", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 21, "parsed": {"status": "alive", "hp": 6381838, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@龙霸天【业火红莲】造成749211点伤害!暴击!2佛教【六字箴言】暴击后伤害×173%(110%~200%)(749211点)敌人:6381838/10000000你:182683/182683你对boss累计伤害:1329973(36.8%)@龙霸天【狮子吼】造成516499点伤害!光暴击!2佛教【六字箴言】暴击后伤害×121%(110%~200%)(516499点)改人:5865339/10000000你:182683/182683你对boss累计伤害:1846472(44.7%)"}
+{"ts": "2026-12-17T00:42:07", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/004207-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "hp": 6381838, "count": 21}
+{"ts": "2026-12-17T00:42:09", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:42:15", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-12-17T00:42:17", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-17T00:42:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:42:33", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-17T00:42:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:42:54", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-17T00:43:08", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:43:19", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/004319-after-hehuan_mozhu.png", "status": "sent", "summon_replied": true, "killed_in": 6, "skipped_cd": []}
+{"ts": "2026-12-17T00:43:20", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-17T00:43:24", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:43:26", "event": "task_fire", "task": "hehuan_mozhu", "status": "sent", "why": null}
+{"ts": "2026-12-17T00:43:28", "event": "mission", "level": "info", "detail": "地点6 探索 3/3 已满，按路线前往#07"}
+{"ts": "2026-12-17T00:43:35", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/004334-after-progress_probe.png", "status": "sent", "daguai": 2, "daguai_cap": 8, "hehuan": 2, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-12-17T00:43:38", "event": "mission", "level": "info", "detail": "已发送：前往#07"}
+{"ts": "2026-12-17T00:43:43", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
+{"ts": "2026-12-17T00:44:04", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-17T00:44:18", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 25, "parsed": {"status": "alive", "hp": 3261880, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@龙霸天【业火红莲】造成749244点伤害!暴击!2佛教【六字箴言】暴击后伤害×174%(110%~200%)(749244点)敌人:3261880/10000000你:182683/182683你对boss累计伤害:3980622(59.1%)@龙霸天>暴击!【狮子吼】造成696257点伤害!2佛教【六字箴言】暴击后伤害×162%(110%~200%)(696257点)改人:2565623/10000000你:182683/182683你对boss累计伤害:4676879(62.9%)"}
+{"ts": "2026-12-17T00:44:19", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/004418-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "hp": 3261880, "count": 25}
+{"ts": "2026-12-17T00:44:25", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-12-17T00:48:29", "event": "zhaixing_tower_done", "why": "「今日摘星」显示今日挑战已结束（曾阵亡/退出），不可进下一层", "floor": 9}
+{"ts": "2026-12-17T00:48:29", "event": "routine", "task": "zhaixing_tower", "routine": "zhaixing_tower", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/004829-after-zhaixing_tower.png", "status": "skipped", "why": "「今日摘星」显示今日挑战已结束（曾阵亡/退出），不可进下一层", "floor": 9}
+{"ts": "2026-12-17T00:48:36", "event": "task_fire", "task": "zhaixing_tower", "status": "skipped", "why": "「今日摘星」显示今日挑战已结束（曾阵亡/退出），不可进下一层"}
+{"ts": "2026-12-17T00:48:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:48:46", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-17T00:48:53", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/004853-after-dungeon_close.png", "status": "skipped", "why": "副本中 0.8/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-17T00:48:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:49:00", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "副本中 0.8/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-17T00:49:05", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-17T00:49:13", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-17T00:49:20", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-17T00:49:46", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 29, "parsed": {"status": "alive", "hp": 940102, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@龙霸天【业火红莲】造成570809点伤害!>暴击!2佛教【六字箴言】暴击后伤害×132%(110%~200%)(570809点)敌人:940102/10000000你:182683/182683你对boss累计伤害:6302400(69.6%)@龙霸天【狮子吼】造成551079点伤害!光暴击!佛教【六字箴言】暴击后伤害×127%(110%~200%)(551079点)改人:389023/10000000你:182683/182683你对boss累计伤害:6853479(71.3%)"}
+{"ts": "2026-12-17T00:49:47", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/004946-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "hp": 940102, "count": 29}
+{"ts": "2026-12-17T00:49:50", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-17T00:49:55", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-12-17T00:49:56", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-17T00:50:01", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-17T00:50:08", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-17T00:50:15", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-17T00:50:34", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-17T00:50:54", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-17T00:51:10", "event": "mission", "level": "warn", "detail": "消息区只读到 orphan-fallback 的回复，不是发给我（@龙霸天）的，已跳过"}
+{"ts": "2026-12-17T00:51:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:51:20", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-17T00:51:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:51:35", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-17T00:51:42", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/005141-after-dungeon_loop.png", "status": "skipped", "why": "副本中 0.8/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-17T00:51:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:51:50", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 0.8/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-17T00:51:50", "event": "mission", "level": "info", "detail": "地点7 探索 3/3 已满，按路线前往#03"}
+{"ts": "2026-12-17T00:51:57", "event": "mission", "level": "info", "detail": "已发送：前往#03"}
+{"ts": "2026-12-17T00:52:11", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-17T00:52:25", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 33, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-17T00:52:26", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/005225-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "count": 33, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-17T00:52:32", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-17T00:54:00", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "fast", "confirm": {"ok": true, "matched_text": false, "attempts": 0, "note": "fast: 发完即走，不校验回执"}, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/005359-after-wealth_snapshot.png"}
+{"ts": "2026-12-17T00:54:09", "event": "reply", "task": "wealth_snapshot", "blob": "@飞龙在天2 267条新消息 ======我的状态====== k副本探索中 持续时长4小时33分钟 当前血量:59655/59655 开始时间:12/1620:20:23 打怪冷却1分17秒 世界boss:今日已进攻1/24场 双倍经验卡生效中(剩余223小时34分钟) 【回血】可用 财富 飞龙在天 boss#e 黑神话星辰 ◎龙霸天 =我的财富==== 5金市:719,680,101 钻石:10,281 精粹:2 轮回石:0/2 副本经验加成6%", "winner_hint": null, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/005409-reply-wealth_snapshot.png", "attempt": 0, "parsed": {"金币": 719680101, "钻石": 10281, "轮回石额度": 0, "轮回石数量": 2}}
+{"ts": "2026-12-17T00:54:16", "event": "task_fire", "task": "wealth_snapshot", "status": "sent", "why": null}
+{"ts": "2026-12-17T00:57:10", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:57:17", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-17T00:57:23", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:57:31", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-17T00:57:39", "event": "worldboss_probe", "status": "dead", "raw": "@龙霸天x世界boss召唤冷却中,剩余13分24秒"}
+{"ts": "2026-12-17T00:57:40", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/005739-after-worldboss_loop.png", "status": "sent", "probe": "dead", "why": "召唤冷却中，809 秒后重试召唤"}
+{"ts": "2026-12-17T00:57:48", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "召唤冷却中，809 秒后重试召唤"}
+{"ts": "2026-12-17T00:57:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:57:59", "event": "auto_switch", "task": "garden_care", "target": "柴鸡部落宗门群", "ok": true, "title": "6柴鸡部落宗门群(13)"}
+{"ts": "2026-12-17T00:58:01", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-17T00:58:20", "event": "garden", "steps": [{"step": "spy", "reply": "@龙霸天q【查探灵植园】你发现了【c】的灵植园!这里暂时没有灵植。没有成熟可偷的灵植,本次不能偷菜查探冷却:30分钟"}, {"step": "page", "page": 1, "mature": 0, "growing": 5, "idle": 0, "pest": false, "lands": null, "cap": null, "reply": "【茶灭早】生中63%成熟:41分钟后2普通土地【聚灵草】生长中65%成熟:41分钟后3普通土地【聚灵草】生长中65%成熟:41分钟后4普通土地【聚灵草】生长中6"}, {"step": "page", "page": 2, "mature": 0, "growing": 2, "idle": 0, "pest": false, "lands": 8, "cap": 8, "reply": "【我的灵植园】灵植园等级:lv.3灵植园经验:5046/3000土地:8/24可开垦上限:87普通土地【聚灵草】生长中65%成熟:41分钟后8普通土地【聚灵草】"}]}
+{"ts": "2026-12-17T00:58:21", "event": "routine", "task": "garden_care", "routine": "garden", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/005820-after-garden_care.png", "status": "sent", "steps": [{"step": "spy", "reply": "@龙霸天q【查探灵植园】你发现了【c】的灵植园!这里暂时没有灵植。没有成熟可偷的灵植,本次不能偷菜查探冷却:30分钟"}, {"step": "page", "page": 1, "mature": 0, "growing": 5, "idle": 0, "pest": false, "lands": null, "cap": null, "reply": "【茶灭早】生中63%成熟:41分钟后2普通土地【聚灵草】生长中65%成熟:41分钟后3普通土地【聚灵草】生长中65%成熟:41分钟后4普通土地【聚灵草】生长中6"}, {"step": "page", "page": 2, "mature": 0, "growing": 2, "idle": 0, "pest": false, "lands": 8, "cap": 8, "reply": "【我的灵植园】灵植园等级:lv.3灵植园经验:5046/3000土地:8/24可开垦上限:87普通土地【聚灵草】生长中65%成熟:41分钟后8普通土地【聚灵草】"}], "why": "灵植园护理：spy、page、page"}
+{"ts": "2026-12-17T00:58:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:58:29", "event": "task_fire", "task": "garden_care", "status": "sent", "why": "灵植园护理：spy、page、page"}
+{"ts": "2026-12-17T00:58:33", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-17T00:58:38", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:58:42", "event": "mission", "level": "info", "detail": "地点3 探索 3/3 已满，按路线前往#05"}
+{"ts": "2026-12-17T00:58:49", "event": "mission", "level": "info", "detail": "已发送：前往#05"}
+{"ts": "2026-12-17T00:59:12", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-17T00:59:26", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 37, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-17T00:59:26", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/005926-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "count": 37, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-17T00:59:33", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-17T01:02:08", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/010208-after-dungeon_loop.png", "status": "skipped", "why": "副本中 1.0/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-17T01:02:15", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 1.0/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-17T01:03:04", "event": "daguai_pre", "step": "enter", "command": "", "ok": true, "note": "状态=副本探索中，跳过结束双修/进入副本前置"}
+{"ts": "2026-12-17T01:03:10", "event": "daguai_summon", "ok": true, "summoned": false, "raw": ""}
+{"ts": "2026-12-17T01:03:23", "event": "daguai_attack", "task": "daguai", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "attempted": ["boss#e", "boss#w", "boss#q", "boss#a"], "cooling": [], "raw": "@龙霸天【金刚怒目】造成594951点伤害!光暴击!2佛教【六字箴言】暴击后伤害×137%(110%~200%)(594951点)?灰烬猎犬被击败!经验+3304000菌金币+700000•专属强化石+12今日打怪3/8宗门lv.18经验+18%双倍经验卡生效中(剩余569小时13分钟)经验进度:808142033/120000000007获得【专属强化石】×10"}
+{"ts": "2026-12-17T01:03:23", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/010323-after-daguai.png", "status": "sent", "command": "打怪+boss#e,boss#w,boss#q,boss#a", "summoned": true, "skills": ["boss#e", "boss#w", "boss#q", "boss#a"], "cooling": []}
+{"ts": "2026-12-17T01:03:30", "event": "task_fire", "task": "daguai", "status": "sent", "why": null}
+{"ts": "2026-12-17T01:04:19", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/010419-after-dungeon_close.png", "status": "skipped", "why": "副本中 1.0/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-17T01:04:26", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "副本中 1.0/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-17T01:04:49", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/010448-after-worldboss_loop.png", "status": "skipped", "why": "召唤查询 440 秒前刚发过"}
+{"ts": "2026-12-17T01:04:55", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤查询 440 秒前刚发过"}
+{"ts": "2026-12-17T01:05:02", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:05:09", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-17T01:05:14", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:05:21", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-17T01:05:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:05:35", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-17T01:05:42", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-17T01:05:49", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-17T01:05:53", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-17T01:05:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:06:03", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-17T01:06:09", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:06:17", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-17T01:06:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:06:25", "event": "mission", "level": "info", "detail": "地点5 探索 3/3 已满，按路线前往#09"}
+{"ts": "2026-12-17T01:06:32", "event": "mission", "level": "info", "detail": "已发送：前往#09"}
+{"ts": "2026-12-17T01:06:56", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-17T01:07:10", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 41, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-17T01:07:11", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/010710-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "count": 41, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-17T01:07:17", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
