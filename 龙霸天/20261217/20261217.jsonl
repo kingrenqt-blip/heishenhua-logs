@@ -1836,3 +1836,35 @@
 {"ts": "2026-12-17T06:11:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
 {"ts": "2026-12-17T06:12:02", "event": "mission", "level": "info", "detail": "地点1 探索 3/3 已满，按路线前往#02"}
 {"ts": "2026-12-17T06:12:09", "event": "mission", "level": "info", "detail": "已发送：前往#02"}
+{"ts": "2026-12-17T06:12:15", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-17T06:12:25", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 20, "committed": true}
+{"ts": "2026-12-17T06:12:33", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 283, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-17T06:12:33", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/061233-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "count": 283, "why": "轮换群回复读不到，下轮继续当前群"}
+{"ts": "2026-12-17T06:12:43", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "轮换群回复读不到，下轮继续当前群"}
+{"ts": "2026-12-17T06:15:09", "event": "skipped_quiet", "task": "paiwei_challenge", "span": "01:00-08:00"}
+{"ts": "2026-12-17T06:15:17", "event": "task_fire", "task": "paiwei_challenge", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-17T06:15:18", "event": "skipped_quiet", "task": "paiwei_challenge", "span": "01:00-08:00"}
+{"ts": "2026-12-17T06:15:26", "event": "task_fire", "task": "paiwei_challenge", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-17T06:15:28", "event": "skipped_quiet", "task": "paiwei_challenge", "span": "01:00-08:00"}
+{"ts": "2026-12-17T06:15:36", "event": "task_fire", "task": "paiwei_challenge", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-17T06:15:37", "event": "skipped_quiet", "task": "paiwei_challenge", "span": "01:00-08:00"}
+{"ts": "2026-12-17T06:15:45", "event": "task_fire", "task": "paiwei_challenge", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-17T06:15:53", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/061553-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（2.6/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-17T06:16:01", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（2.6/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-17T06:16:02", "event": "skipped_quiet", "task": "paiwei_challenge", "span": "01:00-08:00"}
+{"ts": "2026-12-17T06:16:10", "event": "task_fire", "task": "paiwei_challenge", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-17T06:16:11", "event": "skipped_quiet", "task": "paiwei_challenge", "span": "01:00-08:00"}
+{"ts": "2026-12-17T06:16:19", "event": "task_fire", "task": "paiwei_challenge", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-17T06:16:20", "event": "skipped_quiet", "task": "paiwei_challenge", "span": "01:00-08:00"}
+{"ts": "2026-12-17T06:16:28", "event": "task_fire", "task": "paiwei_challenge", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-17T06:16:29", "event": "skipped_quiet", "task": "paiwei_challenge", "span": "01:00-08:00"}
+{"ts": "2026-12-17T06:16:37", "event": "task_fire", "task": "paiwei_challenge", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-17T06:16:38", "event": "skipped_quiet", "task": "paiwei_challenge", "span": "01:00-08:00"}
+{"ts": "2026-12-17T06:16:46", "event": "task_fire", "task": "paiwei_challenge", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-17T06:16:47", "event": "skipped_quiet", "task": "paiwei_challenge", "span": "01:00-08:00"}
+{"ts": "2026-12-17T06:16:55", "event": "task_fire", "task": "paiwei_challenge", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-17T06:16:56", "event": "skipped_quiet", "task": "paiwei_challenge", "span": "01:00-08:00"}
+{"ts": "2026-12-17T06:17:06", "event": "task_fire", "task": "paiwei_challenge", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-17T06:17:07", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境"}
+{"ts": "2026-12-17T06:56:23", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-17T06:56:23", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
