@@ -5937,3 +5937,103 @@
 {"ts": "2026-12-16T19:58:49", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
 {"ts": "2026-12-16T19:58:56", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
 {"ts": "2026-12-16T19:58:56", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)坐河述度:4uu定ygd境内无时限【神域商人】上交百炼玄铁×10(0/10)背包【"}
+{"ts": "2026-12-16T19:59:31", "event": "log_upload", "status": "failed", "why": "From github.com:kingrenqt-blip/heishenhua-logs\n * branch            main       -> FETCH_HEAD\nRebasing (1/88)\nCommitter identity unknown\n\n*** Please tell me who you are.\n\nRun\n\n  git config --global user.email \"you@example.com\"\n  git config --global user.name \"Your Name\"\n\nto set your account's default identity.\nOmit --global to set the identity only in this repository.\n\nfatal: unable to auto-detect email address (got 'ren@DESKTOP-FAAP57C.(none)')", "instance": "好运气", "files": 5, "committed": true}
+{"ts": "2026-12-16T19:59:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T19:59:40", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-16T19:59:40", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)坐河述度:4uu定ygd境内无时限【神域商人】上交百炼玄铁×10(0/10)背包【"}
+{"ts": "2026-12-16T20:00:15", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T20:00:19", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)月包【日烁么】u/iu,反达【提父物品】工父;不定ygd够或不想做可【放弃任务】完"}
+{"ts": "2026-12-16T20:00:20", "event": "routine", "task": "wanling", "routine": "wanling", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\200019-after-wanling.png", "status": "skipped", "why": "今日万灵探索已停：万灵旗不足"}
+{"ts": "2026-12-16T20:00:30", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "今日万灵探索已停：万灵旗不足"}
+{"ts": "2026-12-16T20:02:01", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T20:02:35", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-16T20:02:45", "event": "sent", "task": "liujie_support", "command": "应援妖族#1000000", "verified": "ocr", "confirm": {"ok": false, "matched_text": false, "attempts": 1, "composer": "", "note": "超时未确认，请人工核对"}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\200245-after-liujie_support.png"}
+{"ts": "2026-12-16T20:03:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T20:03:03", "event": "task_fire", "task": "liujie_support", "status": "sent-unconfirmed", "why": null}
+{"ts": "2026-12-16T20:03:14", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-16T20:03:25", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "ocr", "confirm": {"ok": false, "matched_text": false, "attempts": 1, "composer": "", "note": "超时未确认，请人工核对"}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\200325-after-wealth_snapshot.png"}
+{"ts": "2026-12-16T20:03:36", "event": "reply", "task": "wealth_snapshot", "blob": "部落4~15本2群(详阅公告)(44) 财苗 定ygd 黑神话星辰 12/07 @好运气 aaac3nzac1iz. ======我的财富====: 金币:61,908,753 12/04 钻石:143 精粹:6 轮回石:0/0 12/03 副本经验加成0%", "winner_hint": null, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\200335-reply-wealth_snapshot.png", "attempt": 0, "parsed": {"金币": 6190875312, "钻石": 143, "轮回石额度": 0, "轮回石数量": 12}}
+{"ts": "2026-12-16T20:03:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T20:03:53", "event": "task_fire", "task": "wealth_snapshot", "status": "sent", "why": null}
+{"ts": "2026-12-16T20:04:11", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-12-16T20:04:26", "event": "sent", "task": "xiezu_a", "command": "邪族#a", "verified": "ocr", "confirm": {"ok": false, "matched_text": false, "attempts": 1, "composer": "长按鼠标语音输入", "note": "超时未确认，请人工核对"}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\200426-after-xiezu_a.png"}
+{"ts": "2026-12-16T20:04:34", "event": "reply", "task": "xiezu_a", "blob": "部落4~15本2群(详阅公告)(44) 口 + w龙朝人 定ygd =====我的技能===== 【伏魔掌】cd:20:05:06 【狮子吼】102/663 12/07 【业火红莲】cd:20:04:29 aaac3nzac1iz.. 【金刚怒目】cd:20:04:40 血】可用 回】 12/04 龙霸天 状态 12/03 长按鼠标语音输入", "winner_hint": null, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\200434-reply-xiezu_a.png", "attempt": 0}
+{"ts": "2026-12-16T20:04:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T20:04:54", "event": "task_fire", "task": "xiezu_a", "status": "sent-unconfirmed", "why": null}
+{"ts": "2026-12-16T20:05:01", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-12-16T20:05:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T20:06:44", "event": "worldboss_probe", "status": null, "raw": "部落4~15本2群(详阅公告)(44)定ygd45309/38520=>2000/2000,造成伤害825574暴击佛教【六字箴言】暴击后伤害×191%(110%~12/07200%)(825574点)aaac3nzac1iz..『域外邪族』进行反击,未命中你你闪避了攻击!12/04进攻方182,683/182,683防守方5,051,432,427/9,000,000,00012/03技能冷却20:07:36长按鼠标语音输入"}
+{"ts": "2026-12-16T20:06:45", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\200645-after-worldboss_loop.png", "status": "sent", "probe": "unclear", "streak": 1, "why": "召唤回复读不到状态"}
+{"ts": "2026-12-16T20:06:50", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（5/5）"}
+{"ts": "2026-12-16T20:06:50", "event": "mission", "level": "warn", "detail": "自愈启动（连续 5 次发「秘境」读不到回复）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-16T20:07:03", "event": "sent", "task": "paiwei_reward", "command": "领取排位奖励", "verified": "ocr", "confirm": {"ok": false, "matched_text": false, "attempts": 0, "composer": "长按鼠标语音输入", "note": "超时未确认，请人工核对"}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\200703-after-paiwei_reward.png"}
+{"ts": "2026-12-16T20:07:05", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "召唤回复读不到状态"}
+{"ts": "2026-12-16T20:07:12", "event": "reply", "task": "paiwei_reward", "blob": "部落4~15本2群(详阅公告)(44) 【卫 定ygd 黑神话星辰 12/07 @好运气 aaac3nzac1iz.. 领取排位奖励成功! 今日排名第365名,获得0金币 12/04 龙霸天 12/03 秘境#a 长按鼠标语音输入", "winner_hint": null, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\200712-reply-paiwei_reward.png", "attempt": 0}
+{"ts": "2026-12-16T20:07:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T20:07:29", "event": "task_fire", "task": "paiwei_reward", "status": "sent-unconfirmed", "why": null}
+{"ts": "2026-12-16T20:07:52", "event": "sent", "task": "xiezu_a", "command": "邪族#a", "verified": "ocr", "confirm": {"ok": false, "matched_text": false, "attempts": 1, "composer": "长按鼠标语音输入", "note": "超时未确认，请人工核对"}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\200752-after-xiezu_a.png"}
+{"ts": "2026-12-16T20:08:00", "event": "reply", "task": "xiezu_a", "blob": "部落4~15本2群(详阅公告)(44) + jx彤 定ygd 黑神话星辰 12/07 @龙霸天 aaac3nzac1iz.. =====我的技能====: 【伏魔掌】可用 12/04 【狮子】cd:20:09:28 【业火红莲】cd:20:09:37 【金刚怒目】cd:20:09:35 血】可用 12/03 【回 长按鼠标语音输入", "winner_hint": null, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\200800-reply-xiezu_a.png", "attempt": 0}
+{"ts": "2026-12-16T20:08:19", "event": "task_fire", "task": "xiezu_a", "status": "sent-unconfirmed", "why": null}
+{"ts": "2026-12-16T20:08:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T20:08:52", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\200852-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（0.4/12h），非凌晨任务窗口不结束（已按游戏状态纠正本地记录）"}
+{"ts": "2026-12-16T20:08:56", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-12-16T20:09:11", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（0.4/12h），非凌晨任务窗口不结束（已按游戏状态纠正本地记录）"}
+{"ts": "2026-12-16T20:09:13", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-16T20:09:46", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\200945-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（0.4/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-16T20:10:05", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（0.4/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-16T20:10:09", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T20:10:14", "event": "mission", "level": "win", "detail": "自愈成功：「探索地点」后状态已恢复，回到正常流程"}
+{"ts": "2026-12-16T20:10:33", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-16T20:10:40", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-16T20:10:54", "event": "sent", "task": "xiezu_a", "command": "邪族#a", "verified": "ocr", "confirm": {"ok": false, "matched_text": false, "attempts": 1, "composer": "长按鼠标语音输入", "note": "超时未确认，请人工核对"}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\201054-after-xiezu_a.png"}
+{"ts": "2026-12-16T20:11:05", "event": "reply", "task": "xiezu_a", "blob": "部落4~15本2群(详阅公告)(44) 口 ii/ii4-/uuu/uuu,uou 定ygd 『域外邪族』进行反击,未命中你 你闪避了攻击! 12/07 进攻方93,155/93,155 aaac3nzac1iz.. 防守方2,316,058,295/9,000,000,000 技能冷却20:11:55 12/04 龙霸天 12/03 秘境 长按鼠标语音输入", "winner_hint": null, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\201105-reply-xiezu_a.png", "attempt": 0}
+{"ts": "2026-12-16T20:11:24", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T20:11:25", "event": "task_fire", "task": "xiezu_a", "status": "sent-unconfirmed", "why": null}
+{"ts": "2026-12-16T20:11:36", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-16T20:11:43", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\201142-after-worldboss_loop.png", "status": "skipped", "why": "召唤查询 395 秒前刚发过"}
+{"ts": "2026-12-16T20:12:03", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤查询 395 秒前刚发过"}
+{"ts": "2026-12-16T20:13:40", "event": "sent", "task": "xiezu_a", "command": "邪族#a", "verified": "ocr", "confirm": {"ok": false, "matched_text": false, "attempts": 0, "composer": "长按鼠标语音输入", "note": "超时未确认，请人工核对"}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\201340-after-xiezu_a.png"}
+{"ts": "2026-12-16T20:13:49", "event": "reply", "task": "xiezu_a", "blob": "部落4~15本2群(详阅公告)(44) 定ygd 15793/15143=>2000/2000,造成伤害248997 暴击 佛教【六字箴言】暴击后伤害×181%(110%~ 12/07 200%)(248997点) aaac3nzac1iz.. 『域外邪族』进行反击,未命中你 你闪避了攻击! 12/04 进攻方93,155/93,155 防守方926,242,183/9,000,000,000 12/03 技能冷却20:14:34 长按鼠标语音输入", "winner_hint": null, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\201349-reply-xiezu_a.png", "attempt": 0}
+{"ts": "2026-12-16T20:14:00", "event": "task_fire", "task": "xiezu_a", "status": "sent-unconfirmed", "why": null}
+{"ts": "2026-12-16T20:16:24", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T20:18:10", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\201810-after-hehuan_mozhu.png", "status": "skipped", "why": "召唤回复读不出，跳过本轮攻击"}
+{"ts": "2026-12-16T20:18:28", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "召唤回复读不出，跳过本轮攻击"}
+{"ts": "2026-12-16T20:18:46", "event": "group_switch", "frm": "部落4~15本2群", "to": "详阅公告", "ok": false, "why": "切群失败：左侧会话列表里没看到「详阅公告」（上下翻过列表也没有）"}
+{"ts": "2026-12-16T20:18:46", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-16T20:19:14", "event": "worldboss_probe", "status": "alive", "raw": "定ygd等级参考:lv.106boss生命:10000000/10000000物防1x物攻44412/07击杀奖励池:经验20000000(按伤害分配)aaac3nzac1iz..本群今日剩余召唤:88/100召唤冷却1小时;今日24:00前未击杀则boss12/04消失本群玩家可发送【boss#a】【boss#q/w/e】参与12/03"}
+{"ts": "2026-12-16T20:19:15", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\201914-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-16T20:19:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T20:19:34", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-16T20:20:04", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\202003-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（0.6/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-16T20:20:11", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-16T20:20:23", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（0.6/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-16T20:20:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T20:20:38", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-12-16T20:20:48", "event": "sent", "task": "xiezu_reward", "command": "领取邪族奖励", "verified": "ocr", "confirm": {"ok": false, "matched_text": false, "attempts": 1, "composer": "", "note": "超时未确认，请人工核对"}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\202048-after-xiezu_reward.png"}
+{"ts": "2026-12-16T20:20:57", "event": "reply", "task": "xiezu_reward", "blob": "部落4~15本2群(详阅公告)(44) 口 定ygd 领取邪族奖励 12/07 aaac3nzac1iz.. 黑神话星辰 @好运气 12/04 领取邪族奖励成功! 合计获得金币:10,000,000 12/03 全服第357名,宗门系数×0.5,金币10,000,000", "winner_hint": null, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\202057-reply-xiezu_reward.png", "attempt": 0}
+{"ts": "2026-12-16T20:21:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T20:21:15", "event": "task_fire", "task": "xiezu_reward", "status": "sent-unconfirmed", "why": null}
+{"ts": "2026-12-16T20:21:31", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-16T20:21:31", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)坐河述度:4uu定ygd境内无时限【神域商人】上交百炼玄铁×10(0/10)背包【"}
+{"ts": "2026-12-16T20:22:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T20:22:16", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)月包【日烁么】u/iu,反达【提父物品】工父;不定ygd够或不想做可【放弃任务】完"}
+{"ts": "2026-12-16T20:22:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T20:23:04", "event": "mission", "level": "warn", "detail": "状态回复未识别：月包【日烁么】u/iu,反达【提父物品】工父;不定ygd够或不想做可【放弃任务】完成后【提交物品】,或【放弃任务】12/"}
+{"ts": "2026-12-16T20:23:44", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T20:23:49", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)月包【日烁么】u/iu,反达【提父物品】工父;不定ygd够或不想做可【放弃任务】完"}
+{"ts": "2026-12-16T20:24:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T20:24:48", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-12-16T20:24:48", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-16T20:24:48", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)坐河述度:4uu定ygd境内无时限【神域商人】上交百炼玄铁×10(0/10)背包【"}
+{"ts": "2026-12-16T20:25:23", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T20:26:45", "event": "worldboss_heal", "hp": [93155, 9315512], "raw": "一定ygd双修中(与【秋叶】)持续时长41分钟当前血量:93155/9315512/071开始时间:12/1619:43:44aaac3nzac1iz..亲密度:1,523发送【结束双修】结算奖励12/04世界boss:今日已进攻10/24场双倍经验卡生效中(剩余300小时5分钟)12/03【回血】可用"}
+{"ts": "2026-12-16T20:27:26", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\202725-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（0.7/12h），非凌晨任务窗口不结束（已按游戏状态纠正本地记录）"}
+{"ts": "2026-12-16T20:27:36", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-16T20:27:50", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（0.7/12h），非凌晨任务窗口不结束（已按游戏状态纠正本地记录）"}
+{"ts": "2026-12-16T20:29:14", "event": "worldboss_attack", "commands": [], "count": 52, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-16T20:29:14", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\202914-after-worldboss_loop.png", "status": "sent", "command": "", "count": 52, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-16T20:29:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T20:29:37", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-16T20:29:56", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261216\\202956-after-progress_probe.png", "status": "sent", "daguai": 8, "daguai_cap": 8, "hehuan": 0, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-12-16T20:30:02", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-16T20:30:15", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
