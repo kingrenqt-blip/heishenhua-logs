@@ -64,3 +64,6 @@
 {"ts": "2026-12-17T00:36:27", "event": "worldboss_attack", "commands": ["boss#a"], "count": 17, "parsed": null, "cooling": ["e", "w", "q"], "cd_left": {}, "raw": "@龙霸天======我的状态======k副本探索中持续时长34分钟当前血量:182683/182683开始时间:12/1700:01:43打怪冷却26分4秒2世界boss:今日已进攻1/24场双倍经验卡生效中(剩余569小时40分钟)【回血】可用"}
 {"ts": "2026-12-17T00:36:27", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/003627-after-worldboss_loop.png", "status": "sent", "command": "boss#a", "count": 17, "why": "轮换群回复读不到，下轮继续当前群"}
 {"ts": "2026-12-17T00:36:34", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "轮换群回复读不到，下轮继续当前群"}
+{"ts": "2026-12-17T00:38:54", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 20, "committed": true}
+{"ts": "2026-12-17T00:40:34", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-17T00:40:34", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
