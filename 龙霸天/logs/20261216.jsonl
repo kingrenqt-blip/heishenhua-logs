@@ -2085,3 +2085,99 @@
 {"ts": "2026-12-16T08:10:19", "event": "sent", "task": "daily_rewards", "command": "领取今日奖励", "verified": "fast", "confirm": {"ok": true, "matched_text": false, "attempts": 0, "note": "fast: 发完即走，不校验回执"}, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/081019-after-daily_rewards.png"}
 {"ts": "2026-12-16T08:10:27", "event": "reply", "task": "daily_rewards", "blob": "×秘境出发 西天佛土•万佛净境 【伏魔洞】(16)【青灯古道】(12) 距离:59 坐骑速度:408 预计到达:08:12(还剩4分20秒) 正在路上,途中不能探索。发送【秘境返程】可立即返回出发点。 boss#e boss#w boss#q boss#a 领取今日奖励 黑神话星辰 @龙霸天 x今日暂无奖励可领(月令/境界/称号均已领取或暂不符合条件)", "winner_hint": null, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/081027-reply-daily_rewards.png", "attempt": 0}
 {"ts": "2026-12-16T08:10:35", "event": "task_fire", "task": "daily_rewards", "status": "sent", "why": null}
+{"ts": "2026-12-16T08:12:10", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 19, "committed": true}
+{"ts": "2026-12-16T08:13:14", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T08:13:30", "event": "group_switch", "frm": "柴鸡部落宗门群", "to": "部落4~15本①群", "ok": false, "why": "标题区没命中目标会话。识别到: '6柴鸡部落宗门群(9)' 期望命中其一: ['部落4~15本①群']。已拒绝发送。"}
+{"ts": "2026-12-16T08:13:30", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-16T08:13:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T08:13:52", "event": "group_switch", "frm": "柴鸡部落宗门群", "to": "部落4~15本①群", "ok": false, "why": "标题区没命中目标会话。识别到: '6黑神话星辰备用群(40)' 期望命中其一: ['部落4~15本①群']。已拒绝发送。"}
+{"ts": "2026-12-16T08:13:52", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-16T08:13:57", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/081357-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（0.8/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-16T08:14:01", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T08:14:04", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（0.8/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-16T08:14:08", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-16T08:14:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T08:14:21", "event": "mission", "level": "warn", "detail": "状态回复未识别：3金币×32,775学破阵石×2生椰探索地点"}
+{"ts": "2026-12-16T08:14:37", "event": "worldboss_probe", "status": "dead", "raw": "@龙霸天x世界boss召唤冷却中,剩余24分9秒"}
+{"ts": "2026-12-16T08:14:37", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/081437-after-worldboss_loop.png", "status": "sent", "probe": "dead", "why": "召唤冷却中，1454 秒后重试召唤"}
+{"ts": "2026-12-16T08:14:45", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T08:14:47", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "召唤冷却中，1454 秒后重试召唤"}
+{"ts": "2026-12-16T08:14:48", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T08:14:57", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T08:15:28", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T08:15:34", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T08:15:47", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T08:15:49", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T08:16:00", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T08:16:11", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T08:16:13", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T08:16:41", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T08:16:48", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T08:17:01", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T08:17:03", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T08:17:13", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T08:17:24", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T08:17:26", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T08:30:19", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T08:30:25", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T08:30:42", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T08:30:43", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T08:30:58", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T08:31:07", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-16T08:31:14", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
+{"ts": "2026-12-16T08:31:38", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-16T08:31:39", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-16T08:31:39", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/083138-after-worldboss_loop.png", "status": "skipped", "why": "召唤冷却中，约 422 秒后重试"}
+{"ts": "2026-12-16T08:31:41", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-16T08:31:43", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T08:31:45", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "fast", "confirm": {"ok": true, "matched_text": false, "attempts": 0, "note": "fast: 发完即走，不校验回执"}, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/083145-after-wealth_snapshot.png"}
+{"ts": "2026-12-16T08:31:47", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤冷却中，约 422 秒后重试"}
+{"ts": "2026-12-16T08:31:54", "event": "reply", "task": "wealth_snapshot", "blob": "boss#e boss#w boss#q boss#a 领取今日奖励 黑神话星辰 @龙霸天 x今日暂无奖励可领(月令/境界/称号均已领取或暂不符合条件) 08:14 世界boss 黑神话星辰 @龙霸天 x世界boss召唤冷却中,剩余24分9秒", "winner_hint": null, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/083154-reply-wealth_snapshot.png", "attempt": 0, "parsed": {}}
+{"ts": "2026-12-16T08:32:16", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "fast", "confirm": {"ok": true, "matched_text": false, "attempts": 0, "note": "fast: 发完即走，不校验回执"}, "retry": 1}
+{"ts": "2026-12-16T08:32:25", "event": "reply", "task": "wealth_snapshot", "blob": "boss#e boss#w boss#q boss#a 领取今日奖励 黑神话星辰 @龙霸天 x今日暂无奖励可领(月令/境界/称号均已领取或暂不符合条件) 08:14 世界boss 黑神话星辰 @龙霸天 x世界boss召唤冷却中,剩余24分9秒", "winner_hint": null, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/083225-reply-wealth_snapshot.png", "attempt": 1, "parsed": {}}
+{"ts": "2026-12-16T08:32:46", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "fast", "confirm": {"ok": true, "matched_text": false, "attempts": 0, "note": "fast: 发完即走，不校验回执"}, "retry": 2}
+{"ts": "2026-12-16T08:32:56", "event": "reply", "task": "wealth_snapshot", "blob": "boss#e boss#w boss#q boss#a 领取今日奖励 黑神话星辰 @龙霸天 x今日暂无奖励可领(月令/境界/称号均已领取或暂不符合条件) 08:14 世界boss 黑神话星辰 @龙霸天 x世界boss召唤冷却中,剩余24分9秒", "winner_hint": null, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/083255-reply-wealth_snapshot.png", "attempt": 2, "parsed": {}}
+{"ts": "2026-12-16T08:32:57", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-16T08:33:01", "event": "task_fire", "task": "wealth_snapshot", "status": "sent", "why": null}
+{"ts": "2026-12-16T08:33:01", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-16T08:33:02", "event": "group_switch", "frm": "柴鸡部落宗门群", "to": "部落4~15本①群", "ok": false, "why": "标题区没命中目标会话。识别到: '6柴鸡部落宗门群(9)' 期望命中其一: ['部落4~15本①群']。已拒绝发送。"}
+{"ts": "2026-12-16T08:33:02", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-16T08:33:03", "event": "pin_skipped", "reason": "没匹配到尺寸吻合的 AX 窗口"}
+{"ts": "2026-12-16T08:33:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T08:34:38", "event": "group_switch", "frm": "柴鸡部落宗门群", "to": "部落4~15本①群", "ok": true, "why": "1161 秒无回复", "title": "6©~部落4~15本1群{详略公告}(147)"}
+{"ts": "2026-12-16T08:34:38", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-16T08:34:46", "event": "auto_switch", "task": null, "target": "柴鸡部落宗门群", "ok": true, "title": "6柴鸡部落宗门群(9)"}
+{"ts": "2026-12-16T08:35:15", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T08:35:26", "event": "garden", "steps": [{"step": "page", "page": 1, "mature": 6, "growing": 0, "idle": 0, "pest": false, "lands": 8, "cap": 8, "reply": "灭恒四寺级:lv.3灵植园经验:2646/3000土地:8/24可开垦上限:81普通土地【聚灵草】已成熟,可收获2普通土地【聚灵草】已成熟,可收获3普通土地【聚"}, {"step": "page_exec", "cmd": "收获", "ok": true}, {"step": "replant", "cmd": "一键种植#聚灵草#1", "reply": "@龙霸天x没有能种一阶的空地,请先【土地升级】"}, {"step": "page", "page": 2, "mature": 0, "growing": 2, "idle": 0, "pest": true, "lands": 8, "cap": 8, "reply": "灵植园等级:lv.3灵植园经验:3126/3000土地:8/24可开垦上限:87普通土地【聚灵草】生长中0%成熟:2小时后灵虫来袭,请【除虫】8普通土地【聚灵草"}, {"step": "page_exec", "cmd": "除虫", "ok": true}]}
+{"ts": "2026-12-16T08:35:27", "event": "routine", "task": "garden_care", "routine": "garden", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/083526-after-garden_care.png", "status": "sent", "steps": [{"step": "page", "page": 1, "mature": 6, "growing": 0, "idle": 0, "pest": false, "lands": 8, "cap": 8, "reply": "灭恒四寺级:lv.3灵植园经验:2646/3000土地:8/24可开垦上限:81普通土地【聚灵草】已成熟,可收获2普通土地【聚灵草】已成熟,可收获3普通土地【聚"}, {"step": "page_exec", "cmd": "收获", "ok": true}, {"step": "replant", "cmd": "一键种植#聚灵草#1", "reply": "@龙霸天x没有能种一阶的空地,请先【土地升级】"}, {"step": "page", "page": 2, "mature": 0, "growing": 2, "idle": 0, "pest": true, "lands": 8, "cap": 8, "reply": "灵植园等级:lv.3灵植园经验:3126/3000土地:8/24可开垦上限:87普通土地【聚灵草】生长中0%成熟:2小时后灵虫来袭,请【除虫】8普通土地【聚灵草"}, {"step": "page_exec", "cmd": "除虫", "ok": true}], "why": "灵植园护理：page、page_exec、replant、page、page_exec"}
+{"ts": "2026-12-16T08:35:28", "event": "mission", "level": "warn", "detail": "消息区只读到 orphan-fallback 的回复，不是发给我（@龙霸天）的，已跳过"}
+{"ts": "2026-12-16T08:35:28", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-12-16T08:35:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T08:35:35", "event": "task_fire", "task": "garden_care", "status": "sent", "why": "灵植园护理：page、page_exec、replant、page、page_exec"}
+{"ts": "2026-12-16T08:35:45", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/083544-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（1.1/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-16T08:35:49", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-16T08:35:53", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（1.1/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-16T08:35:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T08:35:58", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/083557-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-16T08:36:07", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-16T08:36:11", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-16T08:36:17", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-16T08:36:27", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/083626-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（1.1/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-16T08:36:35", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-16T08:36:40", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（1.1/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-16T08:37:11", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-16T08:37:36", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-16T08:38:08", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-16T08:38:22", "event": "routine", "task": "zhenfa_upgrade", "routine": "zhenfa", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/083821-after-zhenfa_upgrade.png", "status": "sent", "panel": "@龙霸天八卦阵法已激活:乾天阵•天罡破军生效等级1定位:单体爆发被动:造成伤害时,2%概率造成连击克制:巽风阵、震雷阵+20%伤害身上刻画:武器:刑天断首刃", "carved": [], "items": [{"slot": 10, "carved": [], "retries": 0, "reply": "@龙霸天材料不足:混沌灵石x30(现10)神界、道界破界天魂x6(现3)镇魂殿/扫荡基础/稀有:进入秘境#界名镇魂:传送阵挑战或扫荡", "ok": true}, {"slot": 3, "carved": [], "retries": 0, "reply": "@龙霸天材料不足:-神界九阳火晶×10(现3)凤凰火羽×10(现5)", "ok": true}, {"slot": 1, "carved": [], "retries": 0, "reply": "@龙霸天x材料不足:", "ok": true}, {"slot": 2, "carved": [], "retries": 0, "reply": "@龙霸天材料不足:", "ok": true}, {"slot": 4, "carved": [], "retries": 0, "reply": "@龙霸天材料不足:九霄雷珠x10(现2)巫界基础/稀有:进入秘境#界名镇魂:传送阵挑战或扫荡", "ok": true}, {"slot": 5, "carved": [], "retries": 0, "reply": "@龙霸天材料不足:扶摇风魂×2(现o)>镇魂殿/扫荡基础/稀有:进入秘境#界名镇魂:传送阵挑战或扫荡", "ok": true}, {"slot": 6, "carved": [], "retries": 0, "reply": "@龙霸天材料不足:北冥寒珠×10(现4)龙界基础/稀有:进入秘境#界名镇魂:传送阵挑战或扫荡", "ok": true}, {"slot": 7, "carved": [], "retries": 0, "reply": "@龙霸天材料不足:玄武山魂x2(现o)>镇魂殿/扫荡基础/稀有:进入秘境#界名镇魂:传送阵挑战或扫荡", "ok": true}, {"slot": 8, "carved": [], "retries": 0, "reply": "@龙霸天材料不足:息壤碎片×20(现13)佛界、妖界基础/稀有:进入秘境#界名镇魂:传送阵挑战或扫荡", "ok": true}, {"slot": 9, "carved": [], "retries": 0, "reply": "@龙霸天材料不足:生命源晶x30(现11)佛界、道界万象生魂×6(现5)镇魂殿/扫荡基础/稀有:进入秘境#界名镇魂:传送阵挑战或扫荡", "ok": true}]}
+{"ts": "2026-12-16T08:38:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T08:38:29", "event": "task_fire", "task": "zhenfa_upgrade", "status": "sent", "why": null}
+{"ts": "2026-12-16T08:38:31", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/083831-after-progress_probe.png", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-16T08:38:39", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-16T08:38:39", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-16T08:38:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-16T08:38:49", "event": "mission", "level": "info", "detail": "地点12 探索 3/3 已满，按路线前往#08"}
+{"ts": "2026-12-16T08:38:56", "event": "mission", "level": "info", "detail": "已发送：前往#08"}
+{"ts": "2026-12-16T08:39:01", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-16T08:39:09", "event": "worldboss_probe", "status": "alive", "raw": "@龙霸天3海面黑潮翻涌,滔天煞气席卷群聊疆域!【龙霸天】成功召唤出全域强敌【每日魔王】等级参考:lv.110boss生命:10000000/10000000x物攻460物防1击杀奖励池:经验20000000(按伤害分配)本群今日剩余召唤:95/100召唤冷却1小时;今日24:00前未击杀则boss消失本群玩家可发送【boss#a】【boss#q/w/e】参与"}
+{"ts": "2026-12-16T08:39:09", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261216/083909-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-16T08:39:17", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}

@@ -48762,3 +48762,46 @@ subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '15698',
 [08:08:20] 已发送：秘境
 [08:08:23] 地点16 探索 3/3 已满，按路线前往#12
 [08:08:30] 已发送：前往#12
+[08:13:14] 已发送：秘境
+[08:13:30] 发「秘境」没读到状态回复（1/5）
+[08:13:34] 已发送：秘境
+[08:13:52] 发「秘境」没读到状态回复（2/5）
+[08:14:01] 已发送：秘境
+[08:14:08] 已发送：探索地点
+[08:14:19] 已发送：秘境
+[08:14:21] 状态回复未识别：3金币×32,775学破阵石×2生椰探索地点
+[08:14:45] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[08:14:57] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[08:15:34] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[08:15:47] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[08:16:00] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[08:16:13] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[08:16:48] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[08:17:01] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[08:17:13] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[08:17:26] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[08:30:25] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[08:30:42] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[08:30:58] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[08:31:14] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[08:31:43] 已发送：秘境
+[08:33:02] 发「秘境」没读到状态回复（1/5）
+[08:33:05] 已发送：秘境
+[08:34:38] 发「秘境」没读到状态回复（2/5）
+[08:35:15] 已发送：秘境
+[08:35:28] 消息区只读到 orphan-fallback 的回复，不是发给我（@龙霸天）的，已跳过
+[08:35:28] 发「秘境」没读到状态回复（3/5）
+[08:35:33] 已发送：秘境
+[08:35:49] 已发送：搜索资源
+[08:35:56] 已发送：秘境
+[08:36:07] 已发送：探索地点
+[08:36:17] 已发送：状态
+[08:36:35] 已发送：技能
+[08:37:11] 已发送：秘境#a
+[08:37:36] 已发送：秘境#q
+[08:38:08] 已发送：秘境#w
+[08:38:29] 已发送：秘境
+[08:38:39] 已发送：探索地点
+[08:38:45] 已发送：秘境
+[08:38:49] 地点12 探索 3/3 已满，按路线前往#08
+[08:38:56] 已发送：前往#08
