@@ -4376,3 +4376,11 @@
 {"ts": "2026-12-16T17:37:22", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
 {"ts": "2026-12-16T17:38:59", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-16T17:38:59", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-16T17:39:02", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-16T17:39:05", "event": "mission", "level": "info", "detail": "已发送：今日秘境收益"}
+{"ts": "2026-12-16T17:39:17", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 19, "committed": true}
+{"ts": "2026-12-16T17:39:26", "event": "mission", "level": "warn", "detail": "消息区只读到 orphan-fallback 的回复，不是发给我（@龙霸天）的，已跳过"}
+{"ts": "2026-12-16T17:39:26", "event": "mission", "level": "warn", "detail": "「今日秘境收益」没读到回复（今日全部结束），跳过这条查询"}
+{"ts": "2026-12-16T17:39:26", "event": "mission", "level": "win", "detail": "今日 6 个界域均已进入或不可再进（已进入：道界、佛界、妖界、龙界），今日收工，明日 0 点后自动重置"}
+{"ts": "2026-12-16T17:40:42", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-16T17:40:42", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
