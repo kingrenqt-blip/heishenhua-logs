@@ -167,3 +167,127 @@
 {"ts": "2026-12-17T00:50:00", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
 {"ts": "2026-12-17T00:50:08", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
 {"ts": "2026-12-17T00:50:08", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)坐河述度:4uu定ygd境内无时限【神域商人】上交百炼玄铁×10(0/10)背包【"}
+{"ts": "2026-12-17T00:50:45", "event": "log_upload", "status": "failed", "why": "From github.com:kingrenqt-blip/heishenhua-logs\n * branch            main       -> FETCH_HEAD\nRebasing (1/97)\nCommitter identity unknown\n\n*** Please tell me who you are.\n\nRun\n\n  git config --global user.email \"you@example.com\"\n  git config --global user.name \"Your Name\"\n\nto set your account's default identity.\nOmit --global to set the identity only in this repository.\n\nfatal: unable to auto-detect email address (got 'ren@DESKTOP-FAAP57C.(none)')", "instance": "好运气", "files": 6, "committed": true}
+{"ts": "2026-12-17T00:50:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:51:31", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261217\\005131-after-dungeon_loop.png", "status": "skipped", "why": "副本中 0.7/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-17T00:51:37", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-17T00:51:55", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 0.7/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-17T00:52:49", "event": "worldboss_attack", "commands": ["boss#w", "boss#q", "boss#a"], "count": 8, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-17T00:52:50", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261217\\005249-after-worldboss_loop.png", "status": "sent", "command": "boss#w,boss#q,boss#a", "count": 8, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-17T00:52:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:53:02", "event": "routine", "task": "wanling", "routine": "wanling", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261217\\005301-after-wanling.png", "status": "skipped", "why": "今日万灵探索已停：万灵旗不足"}
+{"ts": "2026-12-17T00:53:17", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-17T00:53:17", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)坐河述度:4uu定ygd境内无时限【神域商人】上交百炼玄铁×10(0/10)背包【"}
+{"ts": "2026-12-17T00:53:28", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-17T00:53:32", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "今日万灵探索已停：万灵旗不足"}
+{"ts": "2026-12-17T00:54:06", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:54:27", "event": "zhaixing_no_token", "blob": "12/04黑神话星辰@好运气12/03背包中没有名称含「摘星」的物品", "day": "2026-12-17"}
+{"ts": "2026-12-17T00:54:28", "event": "routine", "task": "zhaixing_tower", "routine": "zhaixing_tower", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261217\\005427-after-zhaixing_tower.png", "status": "skipped", "why": "查「背包 摘星」显示摘星令 0，今日已兑换 1 次，有令再来"}
+{"ts": "2026-12-17T00:54:31", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-17T00:54:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:54:50", "event": "task_fire", "task": "zhaixing_tower", "status": "skipped", "why": "查「背包 摘星」显示摘星令 0，今日已兑换 1 次，有令再来"}
+{"ts": "2026-12-17T00:55:00", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-17T00:55:14", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:55:20", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-17T00:55:20", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)坐河述度:4uu定ygd境内无时限【神域商人】上交百炼玄铁×10(0/10)背包【"}
+{"ts": "2026-12-17T00:55:52", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:55:56", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)月包【日烁么】u/iu,反达【提父物品】工父;不定ygd够或不想做可【放弃任务】完"}
+{"ts": "2026-12-17T00:56:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:56:33", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)月包【日烁么】u/iu,反达【提父物品】工父;不定ygd够或不想做可【放弃任务】完"}
+{"ts": "2026-12-17T00:57:04", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:57:08", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)月包【日烁么】u/iu,反达【提父物品】工父;不定ygd够或不想做可【放弃任务】完"}
+{"ts": "2026-12-17T00:57:44", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:57:46", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)月包【日烁么】u/iu,反达【提父物品】工父;不定ygd够或不想做可【放弃任务】完"}
+{"ts": "2026-12-17T00:58:34", "event": "worldboss_probe", "status": "alive", "raw": "部落4~15本2群(详阅公告)(44)黑神话星辰定ygd@好运气群内boss战进行中12/07aaac3nzac1iz..【每日魔王】生命:2247807/1000000012/04发送【boss#a】或【boss#q/w/e】参与战斗(若你正在打自己的怪,会优先打自己的战斗)12/03"}
+{"ts": "2026-12-17T00:58:34", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261217\\005834-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-17T00:58:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:58:57", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-17T00:59:02", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-17T00:59:02", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)坐河述度:4uu定ygd境内无时限【神域商人】上交百炼玄铁×10(0/10)背包【"}
+{"ts": "2026-12-17T00:59:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T00:59:37", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)月包【日烁么】u/iu,反达【提父物品】工父;不定ygd够或不想做可【放弃任务】完"}
+{"ts": "2026-12-17T01:00:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:00:14", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)月包【日烁么】u/iu,反达【提父物品】工父;不定ygd够或不想做可【放弃任务】完"}
+{"ts": "2026-12-17T01:00:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:00:49", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)月包【日烁么】u/iu,反达【提父物品】工父;不定ygd够或不想做可【放弃任务】完"}
+{"ts": "2026-12-17T01:01:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:01:25", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)月包【日烁么】u/iu,反达【提父物品】工父;不定ygd够或不想做可【放弃任务】完"}
+{"ts": "2026-12-17T01:02:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:02:05", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)月包【日烁么】u/iu,反达【提父物品】工父;不定ygd够或不想做可【放弃任务】完"}
+{"ts": "2026-12-17T01:02:30", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261217\\010229-after-dungeon_loop.png", "status": "skipped", "why": "副本中 0.9/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-17T01:02:44", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:02:49", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 0.9/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-17T01:02:54", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-17T01:02:54", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)坐河述度:4uu定ygd境内无时限【神域商人】上交百炼玄铁×10(0/10)背包【"}
+{"ts": "2026-12-17T01:03:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:03:29", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)月包【日烁么】u/iu,反达【提父物品】工父;不定ygd够或不想做可【放弃任务】完"}
+{"ts": "2026-12-17T01:04:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:05:40", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-17T01:05:46", "event": "worldboss_attack", "commands": ["boss#w", "boss#q", "boss#a"], "count": 11, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-17T01:05:46", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261217\\010546-after-worldboss_loop.png", "status": "sent", "command": "boss#w,boss#q,boss#a", "count": 11, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-17T01:06:05", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-17T01:06:05", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261217\\010605-after-dungeon_close.png", "status": "skipped", "why": "副本中 1.0/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-17T01:06:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:06:24", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "副本中 1.0/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-17T01:06:29", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-17T01:06:29", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)坐河述度:4uu定ygd境内无时限【神域商人】上交百炼玄铁×10(0/10)背包【"}
+{"ts": "2026-12-17T01:07:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:07:02", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)月包【日烁么】u/iu,反达【提父物品】工父;不定ygd够或不想做可【放弃任务】完"}
+{"ts": "2026-12-17T01:07:36", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:07:39", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)月包【日烁么】u/iu,反达【提父物品】工父;不定ygd够或不想做可【放弃任务】完"}
+{"ts": "2026-12-17T01:08:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:08:15", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)月包【日烁么】u/iu,反达【提父物品】工父;不定ygd够或不想做可【放弃任务】完"}
+{"ts": "2026-12-17T01:08:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:08:50", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)月包【日烁么】u/iu,反达【提父物品】工父;不定ygd够或不想做可【放弃任务】完"}
+{"ts": "2026-12-17T01:09:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:09:31", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-12-17T01:09:31", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-17T01:09:31", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)坐河述度:4uu定ygd境内无时限【神域商人】上交百炼玄铁×10(0/10)背包【"}
+{"ts": "2026-12-17T01:10:14", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:10:35", "event": "zhaixing_no_token", "blob": "12/04黑神话星辰@好运气12/03背包中没有名称含「摘星」的物品", "day": "2026-12-17"}
+{"ts": "2026-12-17T01:10:35", "event": "routine", "task": "zhaixing_tower", "routine": "zhaixing_tower", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261217\\011035-after-zhaixing_tower.png", "status": "skipped", "why": "查「背包 摘星」显示摘星令 0，今日已兑换 1 次，有令再来"}
+{"ts": "2026-12-17T01:10:37", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-17T01:10:52", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:10:56", "event": "task_fire", "task": "zhaixing_tower", "status": "skipped", "why": "查「背包 摘星」显示摘星令 0，今日已兑换 1 次，有令再来"}
+{"ts": "2026-12-17T01:11:04", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-17T01:11:04", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)坐河述度:4uu定ygd境内无时限【神域商人】上交百炼玄铁×10(0/10)背包【"}
+{"ts": "2026-12-17T01:11:26", "event": "worldboss_probe", "status": "alive", "raw": "部落4~15本2群(详阅公告)(44)黑神话星辰定ygd@好运气群内boss战进行中12/07aaac3nzac1iz..【每日魔王】生命:1112137/1000000012/04发送【boss#a】或【boss#q/w/e】参与战斗(若你正在打自己的怪,会优先打自己的战斗)12/03"}
+{"ts": "2026-12-17T01:11:27", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261217\\011126-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-17T01:11:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:11:48", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-17T01:12:03", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "ocr", "confirm": {"ok": true, "matched_text": true, "attempts": 1}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261217\\011202-after-wealth_snapshot.png"}
+{"ts": "2026-12-17T01:12:13", "event": "reply", "task": "wealth_snapshot", "blob": "部落4~15本2群(详阅公告)(44) 财苗 定ygd 黑神话星辰 12/07 @好运气 aaac3nzac1iz. ======我的财富===== 金币:73,554,567 12/04 钻石:143 精粹:6 轮回石:0/0 12/03 副本经验加成0%", "winner_hint": null, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261217\\011212-reply-wealth_snapshot.png", "attempt": 0, "parsed": {"金币": 7355456712, "钻石": 143, "轮回石额度": 0, "轮回石数量": 12}}
+{"ts": "2026-12-17T01:12:16", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-17T01:12:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:12:31", "event": "task_fire", "task": "wealth_snapshot", "status": "sent", "why": null}
+{"ts": "2026-12-17T01:12:41", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-17T01:12:41", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)坐河述度:4uu定ygd境内无时限【神域商人】上交百炼玄铁×10(0/10)背包【"}
+{"ts": "2026-12-17T01:12:59", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261217\\011259-after-dungeon_loop.png", "status": "skipped", "why": "副本中 1.1/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-17T01:13:18", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 1.1/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-17T01:13:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:13:47", "event": "daguai_pre", "step": "enter", "command": "", "ok": true, "note": "状态=副本探索中，跳过结束双修/进入副本前置"}
+{"ts": "2026-12-17T01:13:55", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-17T01:14:16", "event": "daguai_summon", "ok": true, "summoned": false, "raw": ""}
+{"ts": "2026-12-17T01:15:34", "event": "daguai_attack", "task": "daguai", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "attempted": ["boss#e", "boss#w", "boss#q", "boss#a"], "cooling": [], "raw": ""}
+{"ts": "2026-12-17T01:15:35", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261217\\011534-after-daguai.png", "status": "sent", "command": "打怪+boss#e,boss#w,boss#q,boss#a", "summoned": true, "skills": ["boss#e", "boss#w", "boss#q", "boss#a"], "cooling": []}
+{"ts": "2026-12-17T01:15:44", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:15:53", "event": "task_fire", "task": "daguai", "status": "sent", "why": null}
+{"ts": "2026-12-17T01:15:55", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-17T01:15:55", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)坐河述度:4uu定ygd境内无时限【神域商人】上交百炼玄铁×10(0/10)背包【"}
+{"ts": "2026-12-17T01:16:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:16:31", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)月包【日烁么】u/iu,反达【提父物品】工父;不定ygd够或不想做可【放弃任务】完"}
+{"ts": "2026-12-17T01:17:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:18:40", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-17T01:18:42", "event": "worldboss_attack", "commands": ["boss#e"], "count": 12, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-17T01:18:42", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261217\\011842-after-worldboss_loop.png", "status": "sent", "command": "boss#e", "count": 12, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-17T01:19:02", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-17T01:20:28", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261217\\012028-after-hehuan_mozhu.png", "status": "skipped", "why": "召唤回复读不出，跳过本轮攻击"}
+{"ts": "2026-12-17T01:20:43", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:20:48", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "召唤回复读不出，跳过本轮攻击"}
+{"ts": "2026-12-17T01:20:55", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-17T01:20:55", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)坐河述度:4uu定ygd境内无时限【神域商人】上交百炼玄铁×10(0/10)背包【"}
+{"ts": "2026-12-17T01:21:16", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261217\\012116-after-progress_probe.png", "status": "sent", "daguai": 2, "daguai_cap": 8, "hehuan": 0, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-12-17T01:21:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T01:21:35", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
+{"ts": "2026-12-17T01:21:40", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-17T01:21:40", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(44)坐河述度:4uu定ygd境内无时限【神域商人】上交百炼玄铁×10(0/10)背包【"}
