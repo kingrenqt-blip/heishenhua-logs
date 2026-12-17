@@ -9975,3 +9975,5 @@
 {"ts": "2026-12-17T21:46:12", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
 {"ts": "2026-12-17T21:46:17", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/214615-after-worldboss_loop.png", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
 {"ts": "2026-12-17T21:46:21", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-17T21:48:27", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-17T21:48:27", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
