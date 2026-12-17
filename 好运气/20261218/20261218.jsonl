@@ -1,0 +1,4 @@
+{"ts": "2026-12-18T00:00:09", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T00:00:33", "event": "mission", "level": "info", "detail": "已发送：今日秘境#妖界"}
+{"ts": "2026-12-18T00:01:00", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-18T00:01:00", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
