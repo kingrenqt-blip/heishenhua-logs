@@ -5837,3 +5837,16 @@
 {"ts": "2026-12-17T22:53:52", "event": "mission", "level": "warn", "detail": "状态回复未识别：九尾秘窟深处有心跳。运气.本地探索:3/3坐骑速度:400备用...22:53境内无时限网:@飞龙在..【慧空法师】任务"}
 {"ts": "2026-12-17T22:55:13", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-17T22:55:13", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-17T22:55:17", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
+{"ts": "2026-12-17T22:56:43", "event": "log_upload", "status": "failed", "why": "Command '['C:\\\\Program Files\\\\Git\\\\cmd\\\\git.EXE', 'fetch', 'origin', 'main']' timed out after 60 seconds", "instance": "好运气", "files": 7, "committed": true}
+{"ts": "2026-12-17T22:56:57", "event": "ui", "action": "auto_update", "detail": "软件自动更新计划改为 {\"frequency\": \"hourly\", \"time\": \"04:00\", \"minute\": 0, \"weekday\": 1, \"month_day\": 1, \"once_at\": \"\"}"}
+{"ts": "2026-12-17T22:56:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T22:57:18", "event": "mission", "level": "warn", "detail": "消息区只读到 orphan-fallback 的回复，不是发给我（@好运气）的，已跳过"}
+{"ts": "2026-12-17T22:57:18", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-17T22:57:21", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
+{"ts": "2026-12-17T22:57:47", "event": "mission", "level": "win", "detail": "今日界域台账已复位（清掉：无；保留已进入：无）"}
+{"ts": "2026-12-17T22:57:47", "event": "ui", "action": "mission", "detail": "重置今日界域台账（清掉：无）"}
+{"ts": "2026-12-17T22:57:53", "event": "ui", "action": "mission", "detail": "秘境任务已在运行"}
+{"ts": "2026-12-17T22:58:52", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T22:59:18", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-17T22:59:18", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
