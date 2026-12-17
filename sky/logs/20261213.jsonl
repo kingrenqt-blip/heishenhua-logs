@@ -1,3 +1,4 @@
-{"ts": "2026-12-13T15:23:22", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
-{"ts": "2026-12-13T15:23:22", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
-{"ts": "2026-12-13T15:23:24", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
+{"ts": "2026-12-13T21:13:49", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-13T21:13:49", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-13T21:13:52", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
+{"ts": "2026-12-13T21:14:08", "event": "ui", "action": "mission_cfg", "detail": "修改回复识别称呼：{\"mentions\": [\"@飞龙在天2\"], \"source\": \"ui\", \"defaults\": [\"@sky\"], \"from\": [\"神话-凌阙\", \"黑神话星辰\", \"黑神话-星辰\"]}"}
