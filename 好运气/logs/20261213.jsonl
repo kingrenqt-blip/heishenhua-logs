@@ -1,0 +1,630 @@
+{"ts": "2026-12-13T15:23:22", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-13T15:23:22", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-13T15:23:24", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
+{"ts": "2026-12-13T15:24:01", "event": "log_upload", "status": "sent", "why": "", "instance": "sky", "files": 1, "committed": true}
+{"ts": "2026-12-13T15:24:23", "event": "mission", "level": "info", "detail": "已发送：今日秘境#神界"}
+{"ts": "2026-12-13T15:24:42", "event": "mission", "level": "warn", "detail": "消息区只读到 orphan-fallback 的回复，不是发给我（@sky）的，已跳过"}
+{"ts": "2026-12-13T15:24:43", "event": "mission", "level": "warn", "detail": "今日秘境神界 回复读不到（失败 1/3），本轮停手"}
+{"ts": "2026-12-13T15:25:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T15:26:41", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-13T15:26:43", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": false}, {"skill": "q", "ok": false}, {"skill": "w", "ok": true}, {"skill": "e", "ok": false}], "reply": "", "ready": []}
+{"ts": "2026-12-13T15:26:47", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\152646-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": false}, {"skill": "q", "ok": false}, {"skill": "w", "ok": true}, {"skill": "e", "ok": false}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-13T15:26:47", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-13T15:26:52", "event": "mission", "level": "info", "detail": "已发送：今日秘境#神界"}
+{"ts": "2026-12-13T15:27:32", "event": "worldboss_probe", "status": "alive", "raw": "黑神话星辰/28@好运气群内boss战进行中【每日魔王】生命:4772041/10000000发送【boss#a】或【boss#q/w/e】参与战斗(若你正在打自己的怪,会优先打自己的战斗)a黑神话星辰a×【狐影刺】造成101790点伤害!¥暴击!敌人:4670251/10000000你:50130/50130你对boss累计伤害:101790(1.9%)"}
+{"ts": "2026-12-13T15:27:33", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\152732-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-13T15:27:33", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-13T15:27:45", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境（秘境当前动作收尾中）"}
+{"ts": "2026-12-13T15:28:07", "event": "ui", "action": "scheduler", "detail": "恢复定时循环"}
+{"ts": "2026-12-13T15:28:19", "event": "ui", "action": "mission", "detail": "秘境任务已在运行，自动启动跳过"}
+{"ts": "2026-12-13T15:28:19", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
+{"ts": "2026-12-13T15:28:25", "event": "ui", "action": "mission_cfg", "detail": "修改回复识别称呼：{\"mentions\": [\"@好运气\"], \"source\": \"ui\", \"defaults\": [\"@sky\"], \"from\": [\"神话-凌阙\", \"黑神话星辰\", \"黑神话-星辰\"]}"}
+{"ts": "2026-12-13T15:28:53", "event": "mission", "level": "warn", "detail": "挑战镇魂配置已更新：3、4、5、6、7、8、9、10（循环重复打）"}
+{"ts": "2026-12-13T15:28:53", "event": "ui", "action": "mission_cfg", "detail": "修改挑战镇魂：{\"targets\": [3, 4, 5, 6, 7, 8, 9, 10], \"mode\": \"all\", \"mode_label\": \"循环重复打\", \"modes\": [{\"key\": \"all\", \"label\": \"循环重复打\"}, {\"key\": \"once\", \"label\": \"每个只打一遍\"}, {\"key\": \"fill\", \"label\": \"打完清单再补 2~10\"}], \"cursor\": 0, \"done\": [], \"targets_source\": \"ui\", \"mode_source\": \"ui\"}"}
+{"ts": "2026-12-13T15:29:10", "event": "auto_switch", "task": null, "target": "部落4~15本2群", "ok": true, "title": "部落4~15本2群(详阅公告)(44)土至达:15:28(体制5分47秒))"}
+{"ts": "2026-12-13T15:29:25", "event": "routine", "task": "wanling", "routine": "wanling", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\152924-after-wanling.png", "status": "retry", "why": "万灵驯骑回执读不出，下一轮再试（不重复发，避免误耗旗）"}
+{"ts": "2026-12-13T15:29:25", "event": "task_fire", "task": "wanling", "status": "retry", "why": "万灵驯骑回执读不出，下一轮再试（不重复发，避免误耗旗）"}
+{"ts": "2026-12-13T15:29:29", "event": "mission", "level": "warn", "detail": "今日秘境神界 回复读不到（失败 2/3），本轮停手"}
+{"ts": "2026-12-13T15:29:29", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-13T17:26:23", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-13T17:26:23", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-13T17:26:25", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
+{"ts": "2026-12-13T17:26:42", "event": "log_upload", "status": "failed", "why": "From github.com:kingrenqt-blip/heishenhua-logs\n * branch            main       -> FETCH_HEAD\nRebasing (1/1)\nCommitter identity unknown\n\n*** Please tell me who you are.\n\nRun\n\n  git config --global user.email \"you@example.com\"\n  git config --global user.name \"Your Name\"\n\nto set your account's default identity.\nOmit --global to set the identity only in this repository.\n\nfatal: unable to auto-detect email address (got 'ren@DESKTOP-FAAP57C.(none)')", "instance": "好运气", "files": 2, "committed": true}
+{"ts": "2026-12-13T17:28:33", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:28:33", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:31:37", "event": "act_failed", "task": "zhengba_a", "reason": "输入框校验失败：期望 '争霸技能'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\173136-act-fail.png"}
+{"ts": "2026-12-13T17:31:37", "event": "task_fire", "task": "zhengba_a", "status": "failed", "why": "输入框校验失败：期望 '争霸技能'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:33:06", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:33:06", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:36:13", "event": "act_failed", "task": "wanling", "reason": "输入框校验失败：期望 '万灵驯骑'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\173612-act-fail.png"}
+{"ts": "2026-12-13T17:36:16", "event": "task_fire", "task": "wanling", "status": "failed", "why": "输入框校验失败：期望 '万灵驯骑'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:38:04", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:38:04", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:39:22", "event": "worldboss_heal", "hp": [92405, 924051], "raw": "小副本探索中?持续时长9小时52分钟当前血量:92405/924051开始时间:12/1307:44:18打怪可用世界boss:今日已进攻1/24场双倍经验卡生效中(剩余134小时54分钟)【回血】可用"}
+{"ts": "2026-12-13T17:39:34", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "short-unreadable", "confirm": {"ok": true, "matched_text": false, "attempts": 1}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\173934-after-wealth_snapshot.png"}
+{"ts": "2026-12-13T17:39:46", "event": "reply", "task": "wealth_snapshot", "blob": "落4~15本2群(详阅公告)(44) w刘烂 ====我的财富====== 个145条新消息 金币:4,227,987 钻石:443 精粹:4 轮回石:0/0 副本经验加成0% 飞龙在天 争霸技能", "winner_hint": null, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\173946-reply-wealth_snapshot.png", "attempt": 0, "parsed": {"金币": 4227987, "钻石": 443, "轮回石额度": 0, "轮回石数量": 0}}
+{"ts": "2026-12-13T17:39:46", "event": "task_fire", "task": "wealth_snapshot", "status": "sent", "why": null}
+{"ts": "2026-12-13T17:41:17", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:41:18", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:53:24", "event": "worldboss_attack", "commands": [], "count": 0, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-13T17:53:24", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\175324-after-worldboss_loop.png", "status": "sent", "command": "", "count": 0, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-13T17:53:24", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-13T17:54:52", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:54:52", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:54:52", "event": "mission", "level": "warn", "detail": "自愈启动（连续动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340））：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-13T17:55:19", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\175519-after-dungeon_loop.png", "status": "skipped", "why": "副本中 10.2/12h，打怪未完/合欢未完 未都做完（已按游戏状态纠正本地记录）"}
+{"ts": "2026-12-13T17:55:22", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 10.2/12h，打怪未完/合欢未完 未都做完（已按游戏状态纠正本地记录）"}
+{"ts": "2026-12-13T17:55:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T17:58:36", "event": "act_failed", "task": "hehuan_mozhu", "reason": "输入框校验失败：期望 '合欢魔主'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\175836-act-fail.png"}
+{"ts": "2026-12-13T17:58:36", "event": "task_fire", "task": "hehuan_mozhu", "status": "failed", "why": "输入框校验失败：期望 '合欢魔主'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T17:58:40", "event": "mission", "level": "warn", "detail": "消息区只读到 orphan-fallback 的回复，不是发给我（@好运气）的，已跳过"}
+{"ts": "2026-12-13T17:58:41", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\175840-after-dungeon_close.png", "status": "skipped", "why": "刚切换过双修/副本，300 秒内不重复执行"}
+{"ts": "2026-12-13T17:58:41", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "刚切换过双修/副本，300 秒内不重复执行"}
+{"ts": "2026-12-13T17:59:08", "event": "group_switch", "frm": "详阅公告", "to": "详略公告", "ok": false, "why": "切群失败：左侧会话列表里没看到「详略公告」（上下翻过列表也没有）"}
+{"ts": "2026-12-13T17:59:10", "event": "daguai_pre", "step": "enter", "command": "", "ok": true, "note": "状态=副本探索中，跳过结束双修/进入副本前置"}
+{"ts": "2026-12-13T17:59:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T17:59:51", "event": "daguai_summon", "ok": false, "summoned": false, "raw": ""}
+{"ts": "2026-12-13T18:11:55", "event": "daguai_attack", "task": "daguai", "commands": [], "attempted": ["boss#e", "boss#w", "boss#q", "boss#a"], "cooling": [], "raw": ""}
+{"ts": "2026-12-13T18:11:56", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\181155-after-daguai.png", "status": "skipped", "command": "打怪", "summoned": true, "skills": [], "cooling": [], "why": "技能指令均未确认发送，本轮不计打怪次数，下轮重试"}
+{"ts": "2026-12-13T18:11:56", "event": "task_fire", "task": "daguai", "status": "skipped", "why": "技能指令均未确认发送，本轮不计打怪次数，下轮重试"}
+{"ts": "2026-12-13T18:12:36", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\181235-after-progress_probe.png", "status": "sent", "daguai": 0, "daguai_cap": 8, "hehuan": 0, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-12-13T18:12:36", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
+{"ts": "2026-12-13T18:12:50", "event": "group_switch", "frm": "详阅公告", "to": "详略公告", "ok": false, "why": "切群失败：左侧会话列表里没看到「详略公告」（上下翻过列表也没有）"}
+{"ts": "2026-12-13T18:12:53", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-12-13T18:13:12", "event": "log_upload", "status": "failed", "why": "From github.com:kingrenqt-blip/heishenhua-logs\n * branch            main       -> FETCH_HEAD\nRebasing (1/2)\nCommitter identity unknown\n\n*** Please tell me who you are.\n\nRun\n\n  git config --global user.email \"you@example.com\"\n  git config --global user.name \"Your Name\"\n\nto set your account's default identity.\nOmit --global to set the identity only in this repository.\n\nfatal: unable to auto-detect email address (got 'ren@DESKTOP-FAAP57C.(none)')", "instance": "好运气", "files": 2, "committed": true}
+{"ts": "2026-12-13T18:14:28", "event": "mission", "level": "error", "detail": "发送 '探索地点' 失败：输入框校验失败：期望 '探索地点'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:14:28", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」异常：ActError(\"输入框校验失败：期望 '探索地点'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）\")，继续下一个"}
+{"ts": "2026-12-13T18:16:05", "event": "mission", "level": "error", "detail": "发送 '接受任务' 失败：输入框校验失败：期望 '接受任务'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:16:05", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」异常：ActError(\"输入框校验失败：期望 '接受任务'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）\")，继续下一个"}
+{"ts": "2026-12-13T18:19:06", "event": "act_failed", "task": "worldboss_loop", "reason": "输入框校验失败：期望 '世界boss'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\181905-act-fail.png"}
+{"ts": "2026-12-13T18:19:06", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "输入框校验失败：期望 '世界boss'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:22:03", "event": "act_failed", "task": "wanling", "reason": "输入框校验失败：期望 '万灵驯骑'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\182203-act-fail.png"}
+{"ts": "2026-12-13T18:22:03", "event": "task_fire", "task": "wanling", "status": "failed", "why": "输入框校验失败：期望 '万灵驯骑'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:23:32", "event": "mission", "level": "error", "detail": "发送 '进入传送阵' 失败：输入框校验失败：期望 '进入传送阵'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:23:32", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」异常：ActError(\"输入框校验失败：期望 '进入传送阵'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）\")，继续下一个"}
+{"ts": "2026-12-13T18:25:03", "event": "mission", "level": "error", "detail": "发送 '挑战镇魂#3' 失败：输入框校验失败：期望 '挑战镇魂#3'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:25:03", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」异常：ActError(\"输入框校验失败：期望 '挑战镇魂#3'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）\")，继续下一个"}
+{"ts": "2026-12-13T18:28:00", "event": "act_failed", "task": "liujie_support", "reason": "查六界应援榜失败：输入框校验失败：期望 '六界应援'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:29:30", "event": "mission", "level": "error", "detail": "发送 '秘境试炼' 失败：输入框校验失败：期望 '秘境试炼'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:29:30", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」异常：ActError(\"输入框校验失败：期望 '秘境试炼'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）\")，继续下一个"}
+{"ts": "2026-12-13T18:29:30", "event": "mission", "level": "warn", "detail": "自愈第 1 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-13T18:32:27", "event": "act_failed", "task": "liujie_support", "reason": "输入框校验失败：期望 '我的阵营'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:32:27", "event": "task_fire", "task": "liujie_support", "status": "failed", "why": "查我的阵营失败：输入框校验失败：期望 '我的阵营'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:33:54", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:33:54", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:34:17", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\183417-after-dungeon_loop.png", "status": "skipped", "why": "副本中 10.8/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-13T18:34:17", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 10.8/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-13T18:35:47", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:35:47", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:38:56", "event": "act_failed", "task": "hehuan_mozhu", "reason": "输入框校验失败：期望 '合欢魔主'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\183855-act-fail.png"}
+{"ts": "2026-12-13T18:38:56", "event": "task_fire", "task": "hehuan_mozhu", "status": "failed", "why": "输入框校验失败：期望 '合欢魔主'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:40:28", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:40:28", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:40:52", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\184052-after-dungeon_close.png", "status": "skipped", "why": "副本中 10.9/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-13T18:40:52", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "副本中 10.9/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-13T18:42:28", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:42:28", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:43:09", "event": "auto_switch", "task": "luandou_signup", "target": "部落常驻", "ok": false, "why": "标题区没命中目标会话。识别到: '口' 期望命中其一: ['百级群']。已拒绝发送。 备用区域也没命中: ['口x', '口x本2群(详阅公告)(44)', 'x口开关(光学公生)']", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\184309-wrong-chat-switch.png"}
+{"ts": "2026-12-13T18:43:09", "event": "guard_wrong_chat", "task": "luandou_signup", "reason": "标题区没命中目标会话。识别到: '口' 期望命中其一: ['百级群']。已拒绝发送。 备用区域也没命中: ['口x', '口x本2群(详阅公告)(44)', 'x口开关(光学公生)']", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\184309-wrong-chat.png"}
+{"ts": "2026-12-13T18:43:09", "event": "task_fire", "task": "luandou_signup", "status": "refused", "why": "标题区没命中目标会话。识别到: '口' 期望命中其一: ['百级群']。已拒绝发送。 备用区域也没命中: ['口x', '口x本2群(详阅公告)(44)', 'x口开关(光学公生)']"}
+{"ts": "2026-12-13T18:45:49", "event": "act_failed", "task": "worldboss_loop", "reason": "输入框校验失败：期望 '世界boss'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\184549-act-fail.png"}
+{"ts": "2026-12-13T18:45:49", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "输入框校验失败：期望 '世界boss'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:47:19", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:47:19", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:47:19", "event": "mission", "level": "warn", "detail": "自愈启动（连续动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340））：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-13T18:47:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T18:50:33", "event": "act_failed", "task": "wanling", "reason": "输入框校验失败：期望 '万灵驯骑'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\185032-act-fail.png"}
+{"ts": "2026-12-13T18:50:33", "event": "task_fire", "task": "wanling", "status": "failed", "why": "输入框校验失败：期望 '万灵驯骑'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:50:50", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "short-unreadable", "confirm": {"ok": false, "matched_text": false, "attempts": 1, "composer": "", "note": "超时未确认，请人工核对"}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\185050-after-wealth_snapshot.png"}
+{"ts": "2026-12-13T18:51:02", "event": "reply", "task": "wealth_snapshot", "blob": "落4~15本2群(详阅公告)(44) 月包【日烁么】iu/5u,反达【提父物品】 上交;不够或不想做可【放弃任务】 <145条新消息 完成后【提交物品】,或【放弃任务】 【提交物品】【放弃任务】【前往#编号】 【探索地点】【秘境地图】【离开秘境】 财富", "winner_hint": null, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\185102-reply-wealth_snapshot.png", "attempt": 0, "parsed": {}}
+{"ts": "2026-12-13T18:51:32", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "short-unreadable", "confirm": {"ok": true, "matched_text": false, "attempts": 1}, "retry": 1}
+{"ts": "2026-12-13T18:51:43", "event": "reply", "task": "wealth_snapshot", "blob": "落4~15本2群(详阅公告)(44) 财苗 个145条新消息 黑神话星辰 @好运气 =====我的财富==== 金币:4,227,987 钻石:443 精粹:4 轮回石:0/0 副本经验加成0%", "winner_hint": null, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\185143-reply-wealth_snapshot.png", "attempt": 1, "parsed": {"金币": 4227987, "钻石": 443, "轮回石额度": 0, "轮回石数量": 0}}
+{"ts": "2026-12-13T18:51:46", "event": "task_fire", "task": "wealth_snapshot", "status": "sent", "why": null}
+{"ts": "2026-12-13T18:51:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T18:52:23", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\185223-after-dungeon_loop.png", "status": "skipped", "why": "副本中 11.1/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-13T18:52:23", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 11.1/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-13T18:52:29", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-12-13T18:55:29", "event": "act_failed", "task": "hehuan_mozhu", "reason": "输入框校验失败：期望 '合欢魔主'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\185528-act-fail.png"}
+{"ts": "2026-12-13T18:55:29", "event": "task_fire", "task": "hehuan_mozhu", "status": "failed", "why": "输入框校验失败：期望 '合欢魔主'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:57:01", "event": "mission", "level": "error", "detail": "发送 '探索地点' 失败：输入框校验失败：期望 '探索地点'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:57:01", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」异常：ActError(\"输入框校验失败：期望 '探索地点'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）\")，继续下一个"}
+{"ts": "2026-12-13T18:58:35", "event": "mission", "level": "error", "detail": "发送 '接受任务' 失败：输入框校验失败：期望 '接受任务'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T18:58:35", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」异常：ActError(\"输入框校验失败：期望 '接受任务'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）\")，继续下一个"}
+{"ts": "2026-12-13T18:58:58", "event": "daguai_pre", "step": "enter", "command": "", "ok": true, "note": "状态=副本探索中，跳过结束双修/进入副本前置"}
+{"ts": "2026-12-13T19:00:34", "event": "mission", "level": "error", "detail": "发送 '进入传送阵' 失败：输入框校验失败：期望 '进入传送阵'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:00:34", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」异常：ActError(\"输入框校验失败：期望 '进入传送阵'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）\")，继续下一个"}
+{"ts": "2026-12-13T19:00:56", "event": "daguai_summon", "ok": false, "summoned": false, "raw": ""}
+{"ts": "2026-12-13T19:12:58", "event": "daguai_attack", "task": "daguai", "commands": [], "attempted": ["boss#e", "boss#w", "boss#q", "boss#a"], "cooling": [], "raw": ""}
+{"ts": "2026-12-13T19:12:59", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\191258-after-daguai.png", "status": "skipped", "command": "打怪", "summoned": true, "skills": [], "cooling": [], "why": "技能指令均未确认发送，本轮不计打怪次数，下轮重试"}
+{"ts": "2026-12-13T19:12:59", "event": "task_fire", "task": "daguai", "status": "skipped", "why": "技能指令均未确认发送，本轮不计打怪次数，下轮重试"}
+{"ts": "2026-12-13T19:14:29", "event": "mission", "level": "error", "detail": "发送 '挑战镇魂#4' 失败：输入框校验失败：期望 '挑战镇魂#4'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:14:29", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」异常：ActError(\"输入框校验失败：期望 '挑战镇魂#4'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）\")，继续下一个"}
+{"ts": "2026-12-13T19:16:03", "event": "mission", "level": "error", "detail": "发送 '秘境试炼' 失败：输入框校验失败：期望 '秘境试炼'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:16:03", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」异常：ActError(\"输入框校验失败：期望 '秘境试炼'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）\")，继续下一个"}
+{"ts": "2026-12-13T19:16:03", "event": "mission", "level": "warn", "detail": "自愈第 2 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-13T19:16:32", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\191632-after-progress_probe.png", "status": "sent", "daguai": 0, "daguai_cap": 8, "hehuan": 0, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-12-13T19:16:32", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
+{"ts": "2026-12-13T19:16:52", "event": "log_upload", "status": "failed", "why": "From github.com:kingrenqt-blip/heishenhua-logs\n * branch            main       -> FETCH_HEAD\nRebasing (1/3)\nCommitter identity unknown\n\n*** Please tell me who you are.\n\nRun\n\n  git config --global user.email \"you@example.com\"\n  git config --global user.name \"Your Name\"\n\nto set your account's default identity.\nOmit --global to set the identity only in this repository.\n\nfatal: unable to auto-detect email address (got 'ren@DESKTOP-FAAP57C.(none)')", "instance": "好运气", "files": 2, "committed": true}
+{"ts": "2026-12-13T19:18:05", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:18:05", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:21:04", "event": "act_failed", "task": "zhengba_a", "reason": "输入框校验失败：期望 '争霸技能'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\192104-act-fail.png"}
+{"ts": "2026-12-13T19:21:04", "event": "task_fire", "task": "zhengba_a", "status": "failed", "why": "输入框校验失败：期望 '争霸技能'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:22:34", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:22:34", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:25:31", "event": "act_failed", "task": "worldboss_loop", "reason": "输入框校验失败：期望 '世界boss'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\192530-act-fail.png"}
+{"ts": "2026-12-13T19:25:31", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "输入框校验失败：期望 '世界boss'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:28:27", "event": "act_failed", "task": "wanling", "reason": "输入框校验失败：期望 '万灵驯骑'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\192826-act-fail.png"}
+{"ts": "2026-12-13T19:28:27", "event": "task_fire", "task": "wanling", "status": "failed", "why": "输入框校验失败：期望 '万灵驯骑'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:29:54", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:29:54", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:30:17", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\193016-after-dungeon_loop.png", "status": "skipped", "why": "副本中 11.8/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-13T19:30:17", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 11.8/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-13T19:31:48", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:31:48", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:34:51", "event": "act_failed", "task": "hehuan_mozhu", "reason": "输入框校验失败：期望 '合欢魔主'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\193451-act-fail.png"}
+{"ts": "2026-12-13T19:34:51", "event": "task_fire", "task": "hehuan_mozhu", "status": "failed", "why": "输入框校验失败：期望 '合欢魔主'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:36:24", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:36:24", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:36:24", "event": "mission", "level": "warn", "detail": "自愈启动（连续动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340））：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-13T19:36:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T19:36:59", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\193658-after-dungeon_close.png", "status": "skipped", "why": "副本中 11.9/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-13T19:36:59", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "副本中 11.9/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-13T19:37:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T19:40:15", "event": "act_failed", "task": "zhengba_a", "reason": "输入框校验失败：期望 '争霸技能'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\194014-act-fail.png"}
+{"ts": "2026-12-13T19:40:18", "event": "task_fire", "task": "zhengba_a", "status": "failed", "why": "输入框校验失败：期望 '争霸技能'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:40:41", "event": "group_switch", "frm": "详阅公告", "to": "详略公告", "ok": false, "why": "切群失败：左侧会话列表里没看到「详略公告」（上下翻过列表也没有）"}
+{"ts": "2026-12-13T19:40:41", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-12-13T19:43:28", "event": "act_failed", "task": "worldboss_loop", "reason": "输入框校验失败：期望 '世界boss'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\194328-act-fail.png"}
+{"ts": "2026-12-13T19:43:28", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "输入框校验失败：期望 '世界boss'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:46:25", "event": "act_failed", "task": "wanling", "reason": "输入框校验失败：期望 '万灵驯骑'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\194624-act-fail.png"}
+{"ts": "2026-12-13T19:46:28", "event": "task_fire", "task": "wanling", "status": "failed", "why": "输入框校验失败：期望 '万灵驯骑'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:47:56", "event": "mission", "level": "error", "detail": "发送 '探索地点' 失败：输入框校验失败：期望 '探索地点'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:47:56", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」异常：ActError(\"输入框校验失败：期望 '探索地点'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）\")，继续下一个"}
+{"ts": "2026-12-13T19:49:30", "event": "mission", "level": "error", "detail": "发送 '接受任务' 失败：输入框校验失败：期望 '接受任务'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:49:30", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」异常：ActError(\"输入框校验失败：期望 '接受任务'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）\")，继续下一个"}
+{"ts": "2026-12-13T19:51:28", "event": "mission", "level": "error", "detail": "发送 '进入传送阵' 失败：输入框校验失败：期望 '进入传送阵'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:51:28", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」异常：ActError(\"输入框校验失败：期望 '进入传送阵'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）\")，继续下一个"}
+{"ts": "2026-12-13T19:52:55", "event": "act_failed", "task": "dungeon_loop", "reason": "输入框校验失败：期望 '结束副本'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\195255-act-fail.png"}
+{"ts": "2026-12-13T19:52:55", "event": "task_fire", "task": "dungeon_loop", "status": "failed", "why": "输入框校验失败：期望 '结束副本'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:54:25", "event": "mission", "level": "error", "detail": "发送 '挑战镇魂#5' 失败：输入框校验失败：期望 '挑战镇魂#5'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:54:25", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」异常：ActError(\"输入框校验失败：期望 '挑战镇魂#5'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）\")，继续下一个"}
+{"ts": "2026-12-13T19:55:59", "event": "mission", "level": "error", "detail": "发送 '秘境试炼' 失败：输入框校验失败：期望 '秘境试炼'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T19:55:59", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」异常：ActError(\"输入框校验失败：期望 '秘境试炼'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）\")，继续下一个"}
+{"ts": "2026-12-13T19:55:59", "event": "mission", "level": "warn", "detail": "自愈第 3 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-13T19:58:57", "event": "act_failed", "task": "hehuan_mozhu", "reason": "输入框校验失败：期望 '合欢魔主'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\195856-act-fail.png"}
+{"ts": "2026-12-13T19:58:57", "event": "task_fire", "task": "hehuan_mozhu", "status": "failed", "why": "输入框校验失败：期望 '合欢魔主'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:00:26", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:00:26", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:02:24", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:02:24", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:03:52", "event": "act_failed", "task": "dungeon_close", "reason": "输入框校验失败：期望 '结束副本'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\200351-act-fail.png"}
+{"ts": "2026-12-13T20:03:55", "event": "task_fire", "task": "dungeon_close", "status": "failed", "why": "输入框校验失败：期望 '结束副本'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:05:21", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:05:21", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:05:45", "event": "daguai_pre", "step": "enter", "command": "", "ok": true, "note": "状态=副本探索中，跳过结束双修/进入副本前置"}
+{"ts": "2026-12-13T20:07:14", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:07:14", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:07:35", "event": "daguai_summon", "ok": false, "summoned": false, "raw": ""}
+{"ts": "2026-12-13T20:19:20", "event": "daguai_attack", "task": "daguai", "commands": [], "attempted": ["boss#e", "boss#w", "boss#q", "boss#a"], "cooling": [], "raw": ""}
+{"ts": "2026-12-13T20:19:21", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\201920-after-daguai.png", "status": "skipped", "command": "打怪", "summoned": true, "skills": [], "cooling": [], "why": "技能指令均未确认发送，本轮不计打怪次数，下轮重试"}
+{"ts": "2026-12-13T20:19:21", "event": "task_fire", "task": "daguai", "status": "skipped", "why": "技能指令均未确认发送，本轮不计打怪次数，下轮重试"}
+{"ts": "2026-12-13T20:20:48", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:20:48", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:20:48", "event": "mission", "level": "warn", "detail": "自愈启动（连续动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340））：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-13T20:20:59", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T20:21:25", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\202125-after-progress_probe.png", "status": "sent", "daguai": 0, "daguai_cap": 8, "hehuan": 0, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-12-13T20:21:25", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
+{"ts": "2026-12-13T20:21:38", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T20:21:43", "event": "log_upload", "status": "failed", "why": "From github.com:kingrenqt-blip/heishenhua-logs\n * branch            main       -> FETCH_HEAD\nRebasing (1/4)\nCommitter identity unknown\n\n*** Please tell me who you are.\n\nRun\n\n  git config --global user.email \"you@example.com\"\n  git config --global user.name \"Your Name\"\n\nto set your account's default identity.\nOmit --global to set the identity only in this repository.\n\nfatal: unable to auto-detect email address (got 'ren@DESKTOP-FAAP57C.(none)')", "instance": "好运气", "files": 2, "committed": true}
+{"ts": "2026-12-13T20:21:48", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」后状态未推进，继续下一个"}
+{"ts": "2026-12-13T20:22:10", "event": "auto_switch", "task": "letai_a", "target": "部落常驻", "ok": false, "why": "标题区没命中目标会话。识别到: '口' 期望命中其一: ['百级群']。已拒绝发送。 备用区域也没命中: ['口x', '口x本2群(详阅公告)(43)', 'x口开关(光学公生)']", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\202210-wrong-chat-switch.png"}
+{"ts": "2026-12-13T20:22:11", "event": "guard_wrong_chat", "task": "letai_a", "reason": "标题区没命中目标会话。识别到: '口' 期望命中其一: ['百级群']。已拒绝发送。 备用区域也没命中: ['口x', '口x本2群(详阅公告)(43)', 'x口开关(光学公生)']", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\202210-wrong-chat.png"}
+{"ts": "2026-12-13T20:22:11", "event": "task_fire", "task": "letai_a", "status": "refused", "why": "标题区没命中目标会话。识别到: '口' 期望命中其一: ['百级群']。已拒绝发送。 备用区域也没命中: ['口x', '口x本2群(详阅公告)(43)', 'x口开关(光学公生)']"}
+{"ts": "2026-12-13T20:23:28", "event": "mission", "level": "error", "detail": "发送 '探索地点' 失败：输入框校验失败：期望 '探索地点'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:23:28", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」异常：ActError(\"输入框校验失败：期望 '探索地点'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）\")，继续下一个"}
+{"ts": "2026-12-13T20:25:00", "event": "mission", "level": "error", "detail": "发送 '接受任务' 失败：输入框校验失败：期望 '接受任务'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:25:00", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」异常：ActError(\"输入框校验失败：期望 '接受任务'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）\")，继续下一个"}
+{"ts": "2026-12-13T20:27:55", "event": "act_failed", "task": "worldboss_loop", "reason": "输入框校验失败：期望 '世界boss'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\202754-act-fail.png"}
+{"ts": "2026-12-13T20:27:55", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "输入框校验失败：期望 '世界boss'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:30:51", "event": "act_failed", "task": "wanling", "reason": "输入框校验失败：期望 '万灵驯骑'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\203050-act-fail.png"}
+{"ts": "2026-12-13T20:30:51", "event": "task_fire", "task": "wanling", "status": "failed", "why": "输入框校验失败：期望 '万灵驯骑'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:32:18", "event": "mission", "level": "error", "detail": "发送 '进入传送阵' 失败：输入框校验失败：期望 '进入传送阵'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:32:18", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」异常：ActError(\"输入框校验失败：期望 '进入传送阵'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）\")，继续下一个"}
+{"ts": "2026-12-13T20:33:46", "event": "mission", "level": "error", "detail": "发送 '挑战镇魂#6' 失败：输入框校验失败：期望 '挑战镇魂#6'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:33:46", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」异常：ActError(\"输入框校验失败：期望 '挑战镇魂#6'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）\")，继续下一个"}
+{"ts": "2026-12-13T20:36:40", "event": "act_failed", "task": "liujie_support", "reason": "查六界应援榜失败：输入框校验失败：期望 '六界应援'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:38:08", "event": "mission", "level": "error", "detail": "发送 '秘境试炼' 失败：输入框校验失败：期望 '秘境试炼'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:38:08", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」异常：ActError(\"输入框校验失败：期望 '秘境试炼'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）\")，继续下一个"}
+{"ts": "2026-12-13T20:38:08", "event": "mission", "level": "warn", "detail": "自愈第 4 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-13T20:41:04", "event": "act_failed", "task": "liujie_support", "reason": "输入框校验失败：期望 '我的阵营'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:41:07", "event": "task_fire", "task": "liujie_support", "status": "failed", "why": "查我的阵营失败：输入框校验失败：期望 '我的阵营'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:42:31", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:42:31", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:42:45", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "short-unreadable", "confirm": {"ok": false, "matched_text": false, "attempts": 1, "composer": "", "note": "超时未确认，请人工核对"}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\204245-after-wealth_snapshot.png"}
+{"ts": "2026-12-13T20:42:56", "event": "reply", "task": "wealth_snapshot", "blob": "落4~15本2群(详阅公告)(43) 财苗 个145条新消息 黑神话星辰 @好运气 =====我的财富===== 金币:6,727,987 钻石:443 精粹:4 轮回石:0/0 副本经验加成0%", "winner_hint": null, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\204256-reply-wealth_snapshot.png", "attempt": 0, "parsed": {"金币": 6727987, "钻石": 443, "轮回石额度": 0, "轮回石数量": 0}}
+{"ts": "2026-12-13T20:42:56", "event": "task_fire", "task": "wealth_snapshot", "status": "sent", "why": null}
+{"ts": "2026-12-13T20:44:24", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:44:24", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:46:13", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:46:13", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:47:38", "event": "act_failed", "task": "dungeon_loop", "reason": "输入框校验失败：期望 '结束副本'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\204737-act-fail.png"}
+{"ts": "2026-12-13T20:47:38", "event": "task_fire", "task": "dungeon_loop", "status": "failed", "why": "输入框校验失败：期望 '结束副本'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:49:04", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:49:04", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:52:09", "event": "act_failed", "task": "hehuan_mozhu", "reason": "输入框校验失败：期望 '合欢魔主'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\205208-act-fail.png"}
+{"ts": "2026-12-13T20:52:09", "event": "task_fire", "task": "hehuan_mozhu", "status": "failed", "why": "输入框校验失败：期望 '合欢魔主'，实际 '%口发送v'（锚点=ratio-lower，输入方式=paste，前台进程 pid=9340，微信 pid=9340）"}
+{"ts": "2026-12-13T20:54:04", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-13T20:54:04", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-13T20:54:05", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
+{"ts": "2026-12-13T20:54:30", "event": "log_upload", "status": "failed", "why": "From github.com:kingrenqt-blip/heishenhua-logs\n * branch            main       -> FETCH_HEAD\nRebasing (1/5)\nCommitter identity unknown\n\n*** Please tell me who you are.\n\nRun\n\n  git config --global user.email \"you@example.com\"\n  git config --global user.name \"Your Name\"\n\nto set your account's default identity.\nOmit --global to set the identity only in this repository.\n\nfatal: unable to auto-detect email address (got 'ren@DESKTOP-FAAP57C.(none)')", "instance": "好运气", "files": 2, "committed": true}
+{"ts": "2026-12-13T20:54:39", "event": "mission", "level": "warn", "detail": "挑战镇魂配置已更新：1、3、4、5、6、7、8、9、10（循环重复打）"}
+{"ts": "2026-12-13T20:54:39", "event": "ui", "action": "mission_cfg", "detail": "修改挑战镇魂：{\"targets\": [1, 3, 4, 5, 6, 7, 8, 9, 10], \"mode\": \"all\", \"mode_label\": \"循环重复打\", \"modes\": [{\"key\": \"all\", \"label\": \"循环重复打\"}, {\"key\": \"once\", \"label\": \"每个只打一遍\"}, {\"key\": \"fill\", \"label\": \"打完清单再补 2~10\"}], \"cursor\": 4, \"done\": [], \"targets_source\": \"ui\", \"mode_source\": \"ui\"}"}
+{"ts": "2026-12-13T20:54:51", "event": "mission", "level": "info", "detail": "已发送：今日秘境#神界"}
+{"ts": "2026-12-13T20:54:54", "event": "mission", "level": "warn", "detail": "挑战镇魂配置已更新：2、4、5、6、7、8、9、10（循环重复打）"}
+{"ts": "2026-12-13T20:54:54", "event": "ui", "action": "mission_cfg", "detail": "修改挑战镇魂：{\"targets\": [2, 4, 5, 6, 7, 8, 9, 10], \"mode\": \"all\", \"mode_label\": \"循环重复打\", \"modes\": [{\"key\": \"all\", \"label\": \"循环重复打\"}, {\"key\": \"once\", \"label\": \"每个只打一遍\"}, {\"key\": \"fill\", \"label\": \"打完清单再补 2~10\"}], \"cursor\": 4, \"done\": [], \"targets_source\": \"ui\", \"mode_source\": \"ui\"}"}
+{"ts": "2026-12-13T20:55:04", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
+{"ts": "2026-12-13T20:55:38", "event": "mission", "level": "info", "detail": "神界 探索分布：{1: 0, 42: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0, 69: 0, 10: 0, 11: 0, 12: 0, 13: 0, 14: 0, 15: 0, 16: 0, 17: 0, 18: 0, 19: 0, 20: 0}（已探索 0/20 点（共 0/60 次，还差 20 点））"}
+{"ts": "2026-12-13T20:56:09", "event": "routine", "task": "wanling", "routine": "wanling", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\205608-after-wanling.png", "status": "halted", "why": "万灵旗不足，今日探索停止", "reply": "33黑神话星辰@好运气01×【万灵旗】不足,需要1个(当前0)"}
+{"ts": "2026-12-13T20:56:09", "event": "task_fire", "task": "wanling", "status": "halted", "why": "万灵旗不足，今日探索停止"}
+{"ts": "2026-12-13T20:56:40", "event": "worldboss_probe", "status": "alive", "raw": "36黑神话星辰@好运气群内boss战进行中【每日魔王】33生命:5163389/10000000发送【boss#a】或【boss#g/w/e】参与战斗(若你正在打自己的怪,会优先打自己的战斗)01"}
+{"ts": "2026-12-13T20:56:41", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261213\\205640-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-13T20:56:41", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-13T20:56:55", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T20:57:15", "event": "mission", "level": "warn", "detail": "界域校正 → 妖界（状态回复显示实际界域）"}
+{"ts": "2026-12-13T20:57:27", "event": "mission", "level": "info", "detail": "已发送：今日秘境#妖界"}
+{"ts": "2026-12-13T20:57:50", "event": "mission", "level": "info", "detail": "妖界 探索分布：{1: 3, 2: 3, 73: 3, 4: 0, 5: 3, 6: 3, 7: 3, 8: 0, 69: 3, 10: 3, 11: 3, 12: 0, 13: 3, 14: 3, 15: 0, 16: 0, 17: 0, 18: 0, 19: 0, 20: 0}（已探索 11/20 点（共 33/60 次，还差 9 点））"}
+{"ts": "2026-12-13T20:58:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T20:58:13", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-13T20:58:35", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T20:58:46", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×30：背包只有 10，不够，保留任务不放弃"}
+{"ts": "2026-12-13T20:59:09", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T20:59:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T20:59:58", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-13T21:00:38", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-13T21:00:47", "event": "mission", "level": "info", "detail": "血量 92405/924051 低于阈值，已发「回血」"}
+{"ts": "2026-12-13T21:01:07", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-13T21:01:31", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-13T21:01:44", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-13T21:01:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:02:10", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×30：背包只有 10，不够，保留任务不放弃"}
+{"ts": "2026-12-13T21:02:23", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T21:02:44", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:02:58", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×30：背包只有 10，不够，保留任务不放弃"}
+{"ts": "2026-12-13T21:03:13", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T21:03:39", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:04:13", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-13T21:04:23", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-13T21:04:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:04:58", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-13T21:05:15", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:05:41", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-12-13T21:05:49", "event": "mission", "level": "info", "detail": "当前任务是秘境试炼，已发送「秘境试炼」开始挑战"}
+{"ts": "2026-12-13T21:06:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:06:31", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-13T21:07:00", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-13T21:07:38", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-13T21:08:06", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-13T21:08:13", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-13T21:08:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:08:52", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-13T21:09:10", "event": "mission", "level": "info", "detail": "已发送「提交任务」：36任务完成你将事情交代给了【巫王残魂】。「残魂敲鼓:过试炼。」33获得:金币×"}
+{"ts": "2026-12-13T21:09:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:09:48", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-13T21:10:05", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：01×没有可提交的秘境任务。发送【接受任务】接取,或【放弃任），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-13T21:10:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:10:43", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:10:48", "event": "mission", "level": "info", "detail": "地点15 探索 3/3 已满，按路线前往#17"}
+{"ts": "2026-12-13T21:11:10", "event": "mission", "level": "info", "detail": "已发送：前往#17"}
+{"ts": "2026-12-13T21:16:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:22:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:22:30", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T21:22:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:23:07", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-13T21:23:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:23:50", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-12-13T21:24:10", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#2"}
+{"ts": "2026-12-13T21:24:39", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-13T21:25:08", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-13T21:25:37", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-13T21:26:04", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-13T21:26:29", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-13T21:27:01", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-13T21:27:28", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-13T21:27:59", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-13T21:28:22", "event": "mission", "level": "info", "detail": "已发送：秘境#e"}
+{"ts": "2026-12-13T21:28:54", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-13T21:29:16", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-13T21:29:38", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-13T21:30:07", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-13T21:30:29", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-13T21:30:53", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-13T21:31:13", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-13T21:31:39", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-13T21:32:02", "event": "mission", "level": "info", "detail": "已发送：秘境#e"}
+{"ts": "2026-12-13T21:32:15", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-13T21:32:15", "event": "mission", "level": "win", "detail": "掉落阵灵 泽海阵灵×1，金币 263,356（深海龙王）"}
+{"ts": "2026-12-13T21:32:15", "event": "mission", "level": "win", "detail": "镇魂#2 挑战成功"}
+{"ts": "2026-12-13T21:32:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:32:36", "event": "mission", "level": "warn", "detail": "状态回复未识别：28x镇魂之战胜利57你施展【金刚怒目】,造成12865点伤害你击败了【深海龙王】36获得:金币×263,356泽海阵灵"}
+{"ts": "2026-12-13T21:33:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:33:31", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T21:33:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:34:14", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T21:34:36", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:35:03", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-13T21:35:12", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-13T21:35:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:35:53", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-12-13T21:36:00", "event": "mission", "level": "info", "detail": "当前任务是秘境试炼，已发送「秘境试炼」开始挑战"}
+{"ts": "2026-12-13T21:36:17", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:36:35", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-13T21:37:06", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-13T21:37:15", "event": "mission", "level": "info", "detail": "血量 92405/924051 低于阈值，已发「回血」"}
+{"ts": "2026-12-13T21:37:30", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-13T21:37:49", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-13T21:38:21", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-13T21:38:45", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-13T21:38:52", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-13T21:39:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:39:35", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-13T21:39:47", "event": "mission", "level": "info", "detail": "已发送「提交任务」：任务完成你将事情交代给了【奇门宗师】。「宗师只留一句:过试炼。」33获得:金币×"}
+{"ts": "2026-12-13T21:40:02", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:40:23", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-13T21:40:36", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：01×没有可提交的秘境任务。发送【接受任务】接取,或【放弃任），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-13T21:40:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:41:08", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:41:12", "event": "mission", "level": "info", "detail": "地点17 探索 3/3 已满，按路线前往#19"}
+{"ts": "2026-12-13T21:41:28", "event": "mission", "level": "info", "detail": "已发送：前往#19"}
+{"ts": "2026-12-13T21:46:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:46:56", "event": "mission", "level": "warn", "detail": "地点 17→18 突变（上次前往目标 19），先复核状态再按路线走"}
+{"ts": "2026-12-13T21:47:10", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:47:33", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T21:47:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:48:19", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-13T21:48:40", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:49:04", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T21:49:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:49:44", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-12-13T21:50:03", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#4"}
+{"ts": "2026-12-13T21:50:27", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-13T21:50:47", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-13T21:51:07", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-13T21:51:35", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-13T21:51:54", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-13T21:52:16", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-13T21:52:36", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-13T21:53:00", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-13T21:53:19", "event": "mission", "level": "info", "detail": "已发送：秘境#e"}
+{"ts": "2026-12-13T21:53:29", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-13T21:53:29", "event": "mission", "level": "win", "detail": "掉落阵灵 天雷阵灵×1，金币 506,137（雷神残影）"}
+{"ts": "2026-12-13T21:53:29", "event": "mission", "level": "win", "detail": "镇魂#4 挑战成功"}
+{"ts": "2026-12-13T21:53:41", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:53:45", "event": "mission", "level": "warn", "detail": "状态回复未识别：50x镇魂之战胜利57你施展【金刚怒目】,造成13977点伤害你击败了【雷神残影】36获得:金币×506,137天雷阵灵"}
+{"ts": "2026-12-13T21:54:17", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:54:37", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T21:54:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T21:55:10", "event": "mission", "level": "info", "detail": "地点19 探索 3/3 已满，按路线前往#20"}
+{"ts": "2026-12-13T21:55:24", "event": "mission", "level": "info", "detail": "已发送：前往#20"}
+{"ts": "2026-12-13T22:01:02", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:06:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:06:58", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T22:07:14", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:07:40", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-13T22:08:11", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-13T22:08:20", "event": "mission", "level": "info", "detail": "血量 92405/924051 低于阈值，已发「回血」"}
+{"ts": "2026-12-13T22:08:34", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-13T22:08:52", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-13T22:09:01", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-13T22:09:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:09:41", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T22:09:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:10:23", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-13T22:10:50", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-13T22:11:04", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-13T22:11:16", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:11:45", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T22:12:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:12:27", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-12-13T22:12:46", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#5"}
+{"ts": "2026-12-13T22:13:07", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-13T22:13:31", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-13T22:13:59", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-13T22:14:20", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-13T22:14:40", "event": "mission", "level": "info", "detail": "已发送：秘境#e"}
+{"ts": "2026-12-13T22:14:47", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-13T22:14:47", "event": "mission", "level": "win", "detail": "镇魂#5 挑战成功"}
+{"ts": "2026-12-13T22:14:59", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:15:04", "event": "mission", "level": "warn", "detail": "状态回复未识别：14x镇魂之战胜利你施展【业火红莲】,造成18713点伤害57你击败了【风神守灵】36获得:金币×625,251扶摇风魂"}
+{"ts": "2026-12-13T22:15:38", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:15:43", "event": "mission", "level": "info", "detail": "地点20 探索 3/3 已满，按路线前往#18"}
+{"ts": "2026-12-13T22:16:02", "event": "mission", "level": "info", "detail": "已发送：前往#18"}
+{"ts": "2026-12-13T22:21:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:26:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:26:56", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T22:27:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:27:33", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T22:27:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:28:19", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-13T22:28:39", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:29:00", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T22:29:16", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:29:45", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-13T22:30:12", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-13T22:30:19", "event": "mission", "level": "info", "detail": "血量 92405/924051 低于阈值，已发「回血」"}
+{"ts": "2026-12-13T22:30:31", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-13T22:30:50", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-13T22:30:59", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-13T22:31:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:31:21", "event": "mission", "level": "info", "detail": "地点18 探索 3/3 已满，按路线前往#16"}
+{"ts": "2026-12-13T22:31:35", "event": "mission", "level": "info", "detail": "已发送：前往#16"}
+{"ts": "2026-12-13T22:39:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:46:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:46:38", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T22:46:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:47:17", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T22:47:38", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:47:46", "event": "mission", "level": "warn", "detail": "状态回复未识别：你在【妖族集市】遇见了【悟心禅师】57【奇门宗师】的事已了,此行改遇另一人。36「心不静,先去探索三处再回。」任务:完成"}
+{"ts": "2026-12-13T22:48:19", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:48:38", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-13T22:48:45", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-13T22:48:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:49:06", "event": "mission", "level": "warn", "detail": "状态回复未识别：57遇见【悟心禅师】「心不静,先去探索三处再回。」36任务:完成地点探索×3完成奖励:金币×600,000阴阳阵砂×20"}
+{"ts": "2026-12-13T22:49:40", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:49:57", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T22:50:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:50:35", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T22:50:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:51:27", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-13T22:51:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T22:52:01", "event": "mission", "level": "info", "detail": "地点16 探索 3/3 已满，按路线前往#12"}
+{"ts": "2026-12-13T22:52:22", "event": "mission", "level": "info", "detail": "已发送：前往#12"}
+{"ts": "2026-12-13T22:57:40", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:02:52", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:03:19", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T23:03:40", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:04:07", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-13T23:04:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:04:52", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T23:05:08", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:05:35", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-13T23:05:47", "event": "mission", "level": "info", "detail": "已发送「提交任务」：任务完成你将事情交代给了【悟心禅师】。「心不静,先去探索三处再回。」33获得:金"}
+{"ts": "2026-12-13T23:06:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:06:29", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-13T23:06:42", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：01×没有可提交的秘境任务。发送【接受任务】接取,或【放弃任），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-13T23:06:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:07:15", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:07:31", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T23:07:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:08:07", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-13T23:08:37", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-13T23:08:44", "event": "mission", "level": "info", "detail": "血量 92405/924051 低于阈值，已发「回血」"}
+{"ts": "2026-12-13T23:08:57", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-13T23:09:15", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-13T23:09:27", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-13T23:09:38", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:09:50", "event": "mission", "level": "info", "detail": "地点12 探索 3/3 已满，按路线前往#08"}
+{"ts": "2026-12-13T23:10:07", "event": "mission", "level": "info", "detail": "已发送：前往#08"}
+{"ts": "2026-12-13T23:17:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:24:15", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:24:21", "event": "mission", "level": "warn", "detail": "状态回复未识别：部落4~15本2群(详阅公告)(43)灵狐坡小兽窜过,回头已不见。本地探索:0/324坐骑速度:400境内无时限【悟心禅"}
+{"ts": "2026-12-13T23:24:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:25:17", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T23:25:35", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:25:55", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-13T23:26:24", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-13T23:26:32", "event": "mission", "level": "info", "detail": "血量 92405/924051 低于阈值，已发「回血」"}
+{"ts": "2026-12-13T23:26:45", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-13T23:27:01", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-13T23:27:13", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-13T23:27:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:27:45", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T23:28:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:28:27", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-13T23:28:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:29:07", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T23:29:24", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:29:34", "event": "mission", "level": "info", "detail": "地点8 探索 3/3 已满，按路线前往#04"}
+{"ts": "2026-12-13T23:29:48", "event": "mission", "level": "info", "detail": "已发送：前往#04"}
+{"ts": "2026-12-13T23:36:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:44:04", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:44:26", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T23:44:44", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:45:07", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-13T23:45:28", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:45:50", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T23:46:07", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:46:16", "event": "mission", "level": "warn", "detail": "状态回复未识别：你在【月影谷】遇见了【天演童子】34【悟心禅师】的事已了,此行改遇另一人。36「推演要样本,探索五处。」任务:完成地点探"}
+{"ts": "2026-12-13T23:46:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:47:07", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-13T23:47:16", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-13T23:47:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:47:34", "event": "mission", "level": "warn", "detail": "状态回复未识别：34遇见【天演童子】「推演要样本,探索五处。」36任务:完成地点探索×5完成奖励:金币×1,200,000阴阳阵砂×30"}
+{"ts": "2026-12-13T23:48:08", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:48:26", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T23:48:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:49:12", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-13T23:49:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:49:46", "event": "mission", "level": "info", "detail": "地点4 探索 3/3 已满，按路线前往#08"}
+{"ts": "2026-12-13T23:50:02", "event": "mission", "level": "info", "detail": "已发送：今日秘境#妖界"}
+{"ts": "2026-12-13T23:50:12", "event": "mission", "level": "win", "detail": "妖界 全部探索完成（全⭐），离开切换界域"}
+{"ts": "2026-12-13T23:50:25", "event": "mission", "level": "info", "detail": "已发送：离开秘境"}
+{"ts": "2026-12-13T23:50:50", "event": "mission", "level": "info", "detail": "已发送：今日秘境收益"}
+{"ts": "2026-12-13T23:51:07", "event": "mission", "level": "win", "detail": "今日秘境收益（离开妖界）：金币 921,842,450；材料 阴阳阵砂×20、巽风砂×8、泽灵晶×742、地脉砂×6、坤地符土×5、青风藤×534"}
+{"ts": "2026-12-13T23:51:07", "event": "mission", "level": "info", "detail": "妖界 → 逐件发升级阵法查缺哪个秘境（10 件：#10、#3、#1、#2、#4、#5、#6、#7、#8、#9）"}
+{"ts": "2026-12-13T23:51:19", "event": "mission", "level": "info", "detail": "已发送：升级阵法#10"}
+{"ts": "2026-12-13T23:51:25", "event": "mission", "level": "info", "detail": "升级阵法#10 → @好运气51今日秘境收益日期:2026-12-13(北京时间)金币:9,218,42450物品:·阴"}
+{"ts": "2026-12-13T23:51:41", "event": "mission", "level": "info", "detail": "已发送：升级阵法#3"}
+{"ts": "2026-12-13T23:51:47", "event": "mission", "level": "info", "detail": "升级阵法#3 → 需要前往 神界、道界"}
+{"ts": "2026-12-13T23:52:07", "event": "mission", "level": "info", "detail": "已发送：升级阵法#1"}
+{"ts": "2026-12-13T23:52:15", "event": "mission", "level": "info", "detail": "升级阵法#1 → 需要前往 佛界、妖界"}
+{"ts": "2026-12-13T23:52:30", "event": "mission", "level": "info", "detail": "已发送：升级阵法#2"}
+{"ts": "2026-12-13T23:52:39", "event": "mission", "level": "info", "detail": "升级阵法#2 → 需要前往 龙界"}
+{"ts": "2026-12-13T23:52:53", "event": "mission", "level": "info", "detail": "已发送：升级阵法#4"}
+{"ts": "2026-12-13T23:53:09", "event": "mission", "level": "info", "detail": "升级阵法#4 → 需要前往 龙界、妖界"}
+{"ts": "2026-12-13T23:53:24", "event": "mission", "level": "info", "detail": "已发送：升级阵法#5"}
+{"ts": "2026-12-13T23:53:32", "event": "mission", "level": "info", "detail": "升级阵法#5 → 需要前往 龙界、妖界"}
+{"ts": "2026-12-13T23:53:46", "event": "mission", "level": "info", "detail": "已发送：升级阵法#6"}
+{"ts": "2026-12-13T23:54:04", "event": "mission", "level": "info", "detail": "升级阵法#6 → 需要前往 巫界"}
+{"ts": "2026-12-13T23:54:18", "event": "mission", "level": "info", "detail": "已发送：升级阵法#7"}
+{"ts": "2026-12-13T23:54:23", "event": "mission", "level": "info", "detail": "升级阵法#7 → 需要前往 巫界"}
+{"ts": "2026-12-13T23:54:39", "event": "mission", "level": "info", "detail": "已发送：升级阵法#8"}
+{"ts": "2026-12-13T23:54:45", "event": "mission", "level": "info", "detail": "升级阵法#8 → 需要前往 道界、巫界、妖界"}
+{"ts": "2026-12-13T23:55:00", "event": "mission", "level": "info", "detail": "已发送：升级阵法#9"}
+{"ts": "2026-12-13T23:55:07", "event": "mission", "level": "info", "detail": "升级阵法#9 → 需要前往 神界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 破阵石 现有 21/60（缺 39）→ 界域未读到"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 天机残页 现有 25/60（缺 35）→ 神界、道界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 虚空晶砂 现有 15/60（缺 45）→ 神界、道界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 逆转符骨 现有 7/10（缺 3）→ 神界、道界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 混沌灵石 现有 3/10（缺 7）→ 界域未读到"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 扫荡破界天魂 现有 1/2（缺 1）→ 需传送阵（不参与秘境优先）"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 地脉砂 现有 18/60（缺 42）→ 界域未读到"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 灵壤晶 现有 24/60（缺 36）→ 佛界、妖界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 坤地符土 现有 24/60（缺 36）→ 佛界、妖界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 息壤碎片 现有 2/10（缺 8）→ 佛界、妖界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 大地灵髓 现有 3/10（缺 7）→ 佛界、妖界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 扫荡大地母魂 现有 0/2（缺 2）→ 需传送阵（不参与秘境优先）"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 玄冰晶 现有 50/60（缺 10）→ 龙界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 寒潭玉 现有 0/60（缺 60）→ 界域未读到"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 坎水符石 现有 0/60（缺 60）→ 龙界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 万载玄冰髓 现有 2/10（缺 8）→ 龙界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 北冥寒珠 现有 0/10（缺 10）→ 需传送阵（不参与秘境优先）"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 泽灵晶 现有 24/120（缺 96，2 件阵法合计）→ 龙界、妖界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 银月水砂 现有 20/120（缺 100，2 件阵法合计）→ 龙界、妖界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 兑纹玉 现有 25/120（缺 95，2 件阵法合计）→ 龙界、妖界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 万年寒泽珠 现有 1/20（缺 19，2 件阵法合计）→ 界域未读到"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 扫荡泽海龙魂 现有 1/4（缺 3，2 件阵法合计）→ 需传送阵（不参与秘境优先）"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 雷击木 现有 0/120（缺 120，2 件阵法合计）→ 界域未读到"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 紫电晶石 现有 0/120（缺 120，2 件阵法合计）→ 巫界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 震雷符片 现有 0/120（缺 120，2 件阵法合计）→ 巫界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 万年雷木 现有 2/20（缺 18，2 件阵法合计）→ 巫界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 九霄雷珠 现有 1/20（缺 19，2 件阵法合计）→ 巫界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 扫荡天雷神魂 现有 1/4（缺 3，2 件阵法合计）→ 需传送阵（不参与秘境优先）"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 青风藤 现有 28/60（缺 32）→ 界域未读到"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 风灵羽 现有 27/60（缺 33）→ 道界、巫界、妖界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 巽风砂 现有 40/60（缺 20）→ 道界、巫界、妖界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 万年扶风木 现有 4/10（缺 6）→ 道界、巫界、妖界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 天羽灵翎 现有 6/10（缺 4）→ 需传送阵（不参与秘境优先）"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 炎灵石 现有 9/60（缺 51）→ 神界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 赤焰砂 现有 6/60（缺 54）→ 界域未读到"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 离火符灰 现有 22/60（缺 38）→ 神界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 九阳火晶 现有 1/10（缺 9）→ 神界"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 凤凰火羽 现有 0/10（缺 10）→ 界域未读到"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "阵法材料 扫荡九阳炎魂 现有 0/2（缺 2）→ 需传送阵（不参与秘境优先）"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "win", "detail": "阵法材料需求界域：妖界(缺437)、龙界(缺369)、巫界(缺336)、神界(缺181)、道界(缺142)、佛界(缺87)（下次进入优先）"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "按阵法材料需求优先去 龙界（阵法还缺 369 件材料；探索完成，离开切换下一界域）"}
+{"ts": "2026-12-13T23:55:08", "event": "mission", "level": "warn", "detail": "切换界域 → 龙界（探索完成，离开切换下一界域）"}
+{"ts": "2026-12-13T23:55:22", "event": "mission", "level": "info", "detail": "已发送：进入秘境#太古龙界"}
+{"ts": "2026-12-13T23:55:54", "event": "mission", "level": "info", "detail": "已发送：骑乘#1"}
+{"ts": "2026-12-13T23:56:23", "event": "mission", "level": "info", "detail": "已发送：进入秘境#太古龙界"}
+{"ts": "2026-12-13T23:56:38", "event": "mission", "level": "warn", "detail": "进入 龙界 失败（回复含失败/不可再进提示）：×你已在【太古龙界】秘境中01换界请先【离开秘境】,再进需另耗通行令；累计失败，继续尝试其它动作（不停机）"}
+{"ts": "2026-12-13T23:56:52", "event": "mission", "level": "info", "detail": "已发送：今日秘境#龙界"}
+{"ts": "2026-12-13T23:57:05", "event": "mission", "level": "info", "detail": "龙界 探索分布：{1: 0, 2: 0, 33: 0, 4: 0, 5: 0, 46: 0, 7: 0, 8: 0, 69: 0, 10: 0, 11: 0, 12: 0, 13: 0, 14: 0, 15: 0, 16: 0, 17: 0, 18: 0, 19: 0, 20: 0}（已探索 0/20 点（共 0/60 次，还差 20 点））"}
+{"ts": "2026-12-13T23:57:22", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:57:41", "event": "mission", "level": "warn", "detail": "地点 04→01 突变（上次前往目标 4），先复核状态再按路线走"}
+{"ts": "2026-12-13T23:57:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:58:04", "event": "mission", "level": "info", "detail": "地点 01 连续两轮读到，确认换点"}
+{"ts": "2026-12-13T23:58:20", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-13T23:58:44", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:59:14", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-13T23:59:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-13T23:59:59", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
