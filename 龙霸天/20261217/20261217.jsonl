@@ -9267,3 +9267,13 @@
 {"ts": "2026-12-17T17:56:49", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
 {"ts": "2026-12-17T17:57:14", "event": "mission", "level": "warn", "detail": "窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试"}
 {"ts": "2026-12-17T17:57:21", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-17T18:29:24", "event": "log_upload", "status": "failed", "why": "ssh: connect to host github.com port 22: Undefined error: 0\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.", "instance": "龙霸天", "files": 20, "committed": true}
+{"ts": "2026-12-17T18:29:37", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：控制台已停止：不再把微信切到前台"}
+{"ts": "2026-12-17T18:29:37", "event": "mission", "level": "error", "detail": "动作失败：控制台已停止：不再把微信切到前台"}
+{"ts": "2026-12-17T18:29:44", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境"}
+{"ts": "2026-12-17T18:29:46", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/182942-after-worldboss_loop.png", "status": "stopped", "why": "已点停止"}
+{"ts": "2026-12-17T18:29:50", "event": "act_failed", "task": "liujie_support", "reason": "控制台已停止：不再把微信切到前台", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/182949-act-fail.png"}
+{"ts": "2026-12-17T18:30:04", "event": "task_fire", "task": "worldboss_loop", "status": "stopped", "why": "已点停止"}
+{"ts": "2026-12-17T18:30:05", "event": "task_fire", "task": "liujie_support", "status": "failed", "why": "控制台已停止：不再把微信切到前台"}
+{"ts": "2026-12-17T19:48:18", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-17T19:48:18", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}

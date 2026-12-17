@@ -53779,3 +53779,5 @@ subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '15698',
 [17:55:27] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
 [17:56:49] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
 [17:57:14] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[18:29:37] 发送 '秘境' 失败：控制台已停止：不再把微信切到前台
+[18:29:37] 动作失败：控制台已停止：不再把微信切到前台
