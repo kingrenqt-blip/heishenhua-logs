@@ -1414,3 +1414,7 @@
 {"ts": "2026-12-18T05:24:44", "event": "task_fire", "task": "paiwei_challenge", "status": "skipped", "why": "静默时段 01:00-08:00"}
 {"ts": "2026-12-18T05:24:55", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-18T05:24:55", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-18T05:24:57", "event": "skipped_quiet", "task": "paiwei_challenge", "span": "01:00-08:00"}
+{"ts": "2026-12-18T05:24:58", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-18T05:26:31", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-18T05:26:31", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
