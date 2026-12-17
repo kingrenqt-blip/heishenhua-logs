@@ -10204,3 +10204,25 @@
 {"ts": "2026-12-17T23:05:48", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
 {"ts": "2026-12-17T23:05:57", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-17T23:05:57", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-17T23:06:01", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-17T23:06:08", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T23:06:13", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 21, "committed": true}
+{"ts": "2026-12-17T23:06:16", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-17T23:06:19", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：@龙霸天x没有可提交的秘境任务。发送【接受任务】接取,或【放），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-17T23:06:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T23:06:31", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-12-17T23:06:36", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T23:06:44", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-17T23:06:51", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T23:06:59", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-17T23:07:01", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-17T23:07:06", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T23:07:09", "event": "mission", "level": "info", "detail": "地点8 探索 3/3 已满，按路线前往#04"}
+{"ts": "2026-12-17T23:07:16", "event": "mission", "level": "info", "detail": "已发送：前往#04"}
+{"ts": "2026-12-17T23:07:20", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-17T23:07:24", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/230723-after-worldboss_loop.png", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-17T23:07:29", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-17T23:12:29", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261217/231228-after-worldboss_loop.png", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-17T23:12:33", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-17T23:13:35", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-17T23:13:35", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
