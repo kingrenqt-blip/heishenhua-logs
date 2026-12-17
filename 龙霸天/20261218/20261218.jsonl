@@ -1,0 +1,10 @@
+{"ts": "2026-12-18T00:00:03", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/000003-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（8.3/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T00:00:06", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（8.3/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T00:00:17", "event": "routine", "task": "equip_upgrade", "routine": "equip", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/000017-after-equip_upgrade.png", "status": "skipped", "why": "角色等级 111 没变，装备等级上限没动", "char_level": 111}
+{"ts": "2026-12-18T00:00:21", "event": "task_fire", "task": "equip_upgrade", "status": "skipped", "why": "角色等级 111 没变，装备等级上限没动"}
+{"ts": "2026-12-18T00:00:34", "event": "daguai_pre", "step": "dual_end", "command": "结束双修", "ok": true, "raw": "@龙霸天双修结束(8小时17分钟)经验亲密度+11%(无上限)/金币+11%;未满12小时无随机亲密度当前亲密度:11,393金币+46,004【龙霸天】经验+106,929,591(双倍卡,宗门+18%)双倍经验卡生效中(剩余558小时1"}
+{"ts": "2026-12-18T00:00:48", "event": "daguai_pre", "step": "enter", "command": "进入副本#11", "layer": 11, "ok": true, "note": "角色等级 111 → 第 11 层", "retried": "", "raw": "@龙霸天義进入副本【炎魔领域】推荐等级:101~110你的等级:111经验倍率:4.6x挂机基础上限12小时(合道契可延长)发送【打怪】遇敌,踏入黑神话轮回发送【结束副本】离开"}
+{"ts": "2026-12-18T00:00:53", "event": "daguai_summon", "ok": true, "summoned": false, "raw": ""}
+{"ts": "2026-12-18T00:01:06", "event": "daguai_attack", "task": "daguai", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "attempted": ["boss#e", "boss#w", "boss#q", "boss#a"], "cooling": [], "raw": ""}
+{"ts": "2026-12-18T00:01:06", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/000106-after-daguai.png", "status": "sent", "command": "打怪+boss#e,boss#w,boss#q,boss#a", "summoned": true, "skills": ["boss#e", "boss#w", "boss#q", "boss#a"], "cooling": []}
+{"ts": "2026-12-18T00:01:09", "event": "task_fire", "task": "daguai", "status": "sent", "why": null}
