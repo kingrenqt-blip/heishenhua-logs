@@ -8032,3 +8032,11 @@
 {"ts": "2026-12-17T13:12:54", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
 {"ts": "2026-12-17T13:14:10", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-17T13:14:10", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-17T13:14:17", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-17T13:14:20", "event": "mission", "level": "warn", "detail": "上交任务 百炼玄铁×10：背包只有 0，不够，保留任务不放弃"}
+{"ts": "2026-12-17T13:14:20", "event": "mission", "level": "warn", "detail": "状态回复未识别：坐骑速度:400境内无时限【神域商人】上交百炼玄铁×10(0/10)背包【百炼玄铁】0/10,发送【提交物品】上交;不够"}
+{"ts": "2026-12-17T13:14:26", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 20, "committed": true}
+{"ts": "2026-12-17T13:14:50", "event": "ui", "action": "mission", "detail": "秘境任务已在运行"}
+{"ts": "2026-12-17T13:14:50", "event": "ui", "action": "mission", "detail": "秘境任务已在运行"}
+{"ts": "2026-12-17T13:16:32", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-17T13:16:32", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
