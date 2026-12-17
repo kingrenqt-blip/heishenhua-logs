@@ -1418,3 +1418,32 @@
 {"ts": "2026-12-18T05:24:58", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
 {"ts": "2026-12-18T05:26:31", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-18T05:26:31", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-18T05:26:33", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-18T05:26:42", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T05:26:43", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 21, "committed": true}
+{"ts": "2026-12-18T05:26:50", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-18T05:27:16", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 114, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-18T05:27:17", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/052716-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "count": 114, "why": "轮换群回复读不到，下轮继续当前群"}
+{"ts": "2026-12-18T05:27:20", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "轮换群回复读不到，下轮继续当前群"}
+{"ts": "2026-12-18T05:28:09", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T05:28:17", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T05:28:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T05:28:33", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-18T05:28:36", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-18T05:28:42", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T05:28:50", "event": "mission", "level": "info", "detail": "已发送：提交物品"}
+{"ts": "2026-12-18T05:28:53", "event": "mission", "level": "info", "detail": "上交任务 阴阳阵砂×30：背包 276 ≥ 30，已发送「提交物品」"}
+{"ts": "2026-12-18T05:28:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T05:29:06", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-18T05:29:09", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：@龙霸天x没有可提交的秘境任务。发送【接受任务】接取,或【放），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-18T05:29:14", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T05:29:24", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T05:29:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T05:29:41", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-12-18T05:29:49", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#2"}
+{"ts": "2026-12-18T05:29:57", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-18T05:30:05", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-18T05:30:14", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-18T05:30:23", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境"}
+{"ts": "2026-12-18T05:57:35", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-18T05:57:35", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
