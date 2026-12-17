@@ -53775,3 +53775,7 @@ subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '15698',
 [17:30:28] 地点18 探索 3/3 已满，按路线前往#16
 [17:30:35] 已发送：前往#16
 [17:37:51] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[17:55:02] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[17:55:27] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[17:56:49] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
+[17:57:14] 窗口/权限异常：截图失败（screencapture 退出码 1）：could not create image from window，10 秒后重试
