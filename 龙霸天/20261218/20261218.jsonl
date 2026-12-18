@@ -2803,3 +2803,372 @@
 {"ts": "2026-12-18T07:35:41", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/073541-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "count": 188, "why": "轮换群回复读不到，下轮继续当前群"}
 {"ts": "2026-12-18T07:35:47", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "轮换群回复读不到，下轮继续当前群"}
 {"ts": "2026-12-18T07:35:48", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:35:53", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:35:59", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:36:00", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 22, "committed": true}
+{"ts": "2026-12-18T07:36:00", "event": "skipped_quiet", "task": "equip_strengthen", "span": "01:00-08:00"}
+{"ts": "2026-12-18T07:36:05", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:36:10", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:36:16", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:36:21", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:36:27", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:36:32", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:36:38", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:36:44", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:36:49", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:36:54", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:37:00", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:37:05", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:37:11", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:37:16", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:37:22", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:37:28", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:37:33", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:37:39", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:37:44", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:37:50", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:37:56", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:38:01", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:38:07", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:38:12", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:38:17", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:38:23", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:38:28", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:38:34", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:38:39", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:38:45", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:38:51", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:38:57", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:39:03", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:39:09", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:39:14", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:39:20", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:39:25", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:39:31", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:39:37", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:39:43", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:39:49", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:39:54", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:40:00", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:40:06", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:40:12", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:40:18", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:40:23", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:40:29", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:40:35", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:40:41", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:40:48", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:40:55", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:41:02", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:41:07", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 192, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-18T07:41:07", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/074107-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "count": 192, "why": "轮换群回复读不到，下轮继续当前群"}
+{"ts": "2026-12-18T07:41:12", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:41:16", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "轮换群回复读不到，下轮继续当前群"}
+{"ts": "2026-12-18T07:41:19", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:41:24", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:41:30", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:41:40", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/074139-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（2.5/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T07:41:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:41:45", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（2.5/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T07:41:50", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:41:54", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T07:41:58", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:42:03", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-18T07:42:05", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:42:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:42:12", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:42:20", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T07:42:20", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:42:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:42:27", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:42:35", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-18T07:42:35", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:42:37", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-18T07:42:42", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:42:42", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:42:49", "event": "mission", "level": "info", "detail": "已发送：秘境试炼"}
+{"ts": "2026-12-18T07:42:50", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:42:52", "event": "mission", "level": "info", "detail": "当前任务是秘境试炼，已发送「秘境试炼」开始挑战"}
+{"ts": "2026-12-18T07:42:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:42:56", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:43:03", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:43:03", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-18T07:43:10", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:43:11", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-18T07:43:18", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-18T07:43:18", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:43:25", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-18T07:43:25", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:43:28", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-18T07:43:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:43:33", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:43:40", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-18T07:43:41", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:43:44", "event": "mission", "level": "info", "detail": "已发送「提交任务」：@龙霸天任务完成你将事情交代给了【天罚使者】。「天罚不问情由,过试炼便饶你。」获"}
+{"ts": "2026-12-18T07:43:49", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:43:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:43:55", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-18T07:43:56", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:43:58", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：@龙霸天x没有可提交的秘境任务。发送【接受任务】接取,或【放），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-18T07:44:03", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:44:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:44:10", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:44:10", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:44:15", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-12-18T07:44:18", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:44:20", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T07:44:26", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:44:27", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-18T07:44:29", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-18T07:44:33", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:44:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:44:40", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:44:40", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-18T07:44:47", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-18T07:44:48", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:44:56", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:44:56", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-18T07:44:58", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-18T07:45:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:45:04", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:45:11", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-18T07:45:12", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:45:14", "event": "mission", "level": "info", "detail": "已发送「提交任务」：@龙霸天任务完成你将事情交代给了【黑龙猎人】。「黑潭里那只,当精英打。」获得:3"}
+{"ts": "2026-12-18T07:45:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:45:19", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:45:26", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-18T07:45:27", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:45:29", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：@龙霸天x没有可提交的秘境任务。发送【接受任务】接取,或【放），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-18T07:45:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:45:34", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:45:36", "event": "mission", "level": "info", "detail": "地点16 探索 3/3 已满，按路线前往#12"}
+{"ts": "2026-12-18T07:45:40", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:45:44", "event": "mission", "level": "info", "detail": "已发送：前往#12"}
+{"ts": "2026-12-18T07:45:47", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:45:49", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-18T07:45:55", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:46:02", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:46:05", "event": "skipped_quiet", "task": "equip_strengthen", "span": "01:00-08:00"}
+{"ts": "2026-12-18T07:46:09", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 196, "parsed": {"status": "alive", "hp": 7682098, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@龙霸天【狮子吼】造成681015点伤害!暴击!佛教【六字箴言】暴击后伤害×152%(110%~200%)(681015点)敌人:7682098/10000000你:182683/182683你对boss累计伤害:2317902(100.0%)@龙霸天x【伏魔掌】造成587350点伤害!暴击!2佛教【六字箴言】暴击后伤害×133%(110%~200%)(587350点)敌人:7094748/10000000你:182683/182683i你对boss累计伤害:2905252(100.0%)"}
+{"ts": "2026-12-18T07:46:09", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/074609-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "hp": 7682098, "count": 196}
+{"ts": "2026-12-18T07:46:11", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:46:19", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:46:20", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-12-18T07:46:25", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:46:31", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:46:37", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:46:43", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:46:49", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:46:55", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:47:01", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:47:07", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:47:13", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:47:23", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/074722-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（2.6/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T07:47:27", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（2.6/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T07:47:32", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:47:38", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:47:44", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:47:50", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:47:56", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:48:02", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:48:08", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:48:13", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:48:19", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:48:25", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:48:31", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:48:37", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:48:43", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:48:49", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:48:55", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:49:01", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:49:07", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:49:13", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:49:18", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:49:24", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:49:30", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:49:37", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:49:42", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:49:48", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:49:54", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:50:00", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:50:07", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:50:12", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:50:18", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:50:25", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:50:30", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:50:37", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:50:43", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:50:48", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:50:55", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:51:01", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:51:07", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:51:12", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:51:19", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:51:27", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:51:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:51:35", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:51:42", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-18T07:51:43", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 200, "parsed": {"status": "alive", "hp": 4785642, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@龙霸天【狮子吼】造成585044点伤害!暴击!佛教【六字箴言】暴击后伤害×131%(110%~200%)(585044点)敌人:4785642/10000000你:182683/182683你对boss累计伤害:5214358(100.0%)@龙霸天x【伏魔掌】造成757463点伤害!暴击!佛教【六字箴言】暴击后伤害×172%(110%~200%)(757463点)敌人:4028179/10000000你:182683/182683il你对boss累计伤害:5971821(100.0%)"}
+{"ts": "2026-12-18T07:51:43", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:51:44", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/075143-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "hp": 4785642, "count": 200}
+{"ts": "2026-12-18T07:51:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:51:49", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-12-18T07:51:58", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/075158-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（2.6/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T07:52:03", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T07:52:04", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（2.6/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T07:52:10", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:52:12", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-18T07:52:18", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:52:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:52:25", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T07:52:25", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:52:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:52:33", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:52:41", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T07:52:41", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:52:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:52:49", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:52:56", "event": "mission", "level": "info", "detail": "已发送：接受任务"}
+{"ts": "2026-12-18T07:52:56", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:52:59", "event": "mission", "level": "info", "detail": "接受任务（所有任务都不放弃）"}
+{"ts": "2026-12-18T07:53:04", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:53:04", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:53:11", "event": "mission", "level": "info", "detail": "已发送：提交物品"}
+{"ts": "2026-12-18T07:53:11", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:53:14", "event": "mission", "level": "info", "detail": "上交任务 阴阳阵砂×30：背包 246 ≥ 30，已发送「提交物品」"}
+{"ts": "2026-12-18T07:53:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:53:19", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:53:25", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-18T07:53:26", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:53:28", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：@龙霸天x没有可提交的秘境任务。发送【接受任务】接取,或【放），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-18T07:53:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:53:33", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:53:35", "event": "mission", "level": "info", "detail": "地点12 探索 3/3 已满，按路线前往#08"}
+{"ts": "2026-12-18T07:53:40", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:53:44", "event": "mission", "level": "info", "detail": "已发送：前往#08"}
+{"ts": "2026-12-18T07:53:48", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:53:49", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-18T07:53:55", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:54:02", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:54:06", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 204, "parsed": {"status": "alive", "hp": 1062293, "hp_max": 10000000}, "cooling": [], "cd_left": {}, "raw": "@龙霸天【狮子吼】造成875208点伤害!暴击!佛教【六字箴言】暴击后伤害×196%(110%~200%)(875208点)敌人:1062293/10000000你:182683/182683你对boss累计伤害:7952120(89.0%)@龙霸天x【伏魔掌】造成744298点伤害!暴击!2佛教【六字箴言】暴击后伤害x169%(110%~200%)(744298点)敌人:317995/10000000你:182683/182683i你对boss累计伤害:8696418(89.8%)"}
+{"ts": "2026-12-18T07:54:07", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/075406-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "hp": 1062293, "count": 204}
+{"ts": "2026-12-18T07:54:13", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:54:14", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-12-18T07:54:19", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:54:25", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:54:32", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:54:38", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:54:44", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:54:51", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:54:57", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:55:03", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:55:10", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:55:16", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:55:22", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:55:28", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:55:35", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:55:42", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:55:48", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:55:54", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:56:00", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:56:06", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:56:08", "event": "skipped_quiet", "task": "equip_strengthen", "span": "01:00-08:00"}
+{"ts": "2026-12-18T07:56:13", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:56:19", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:56:25", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:56:31", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:56:38", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:56:44", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:56:50", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:56:56", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:57:02", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:57:09", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:57:15", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:57:22", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:57:28", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:57:34", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:57:40", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:57:46", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:57:53", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:57:59", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:58:05", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:58:11", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:58:18", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:58:24", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:58:31", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:58:37", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:58:44", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:58:51", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:58:56", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:59:03", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:59:09", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:59:16", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:59:24", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:59:32", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:59:35", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 208, "parsed": {"status": "dead"}, "cooling": [], "cd_left": {}, "raw": "@龙霸天【金刚怒目】造成624869点伤害!暴击!佛教【六字箴言】暴击后伤害×138%(110%~200%)(624869点)3【每日魔王】被击败!奖励池:il经验20,000),000金币1,000,000—按伤害分配—【龙霸天】伤害90.4%(9,321,287)经验+21,343,267(宗门+3,255,752)+904,375【飞龙在天2】伤害9.6%(985,587)经验+1,931,609(宗门+19,124)+95,625本群今日剩余召唤:92/100群内boss战已结束"}
+{"ts": "2026-12-18T07:59:35", "event": "worldboss_killed", "group": "柴鸡部落宗门群"}
+{"ts": "2026-12-18T07:59:40", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:59:41", "event": "worldboss_probe", "status": "dead", "trigger": "post_kill", "raw": "@龙霸天x世界boss召唤冷却中,剩余44分45秒"}
+{"ts": "2026-12-18T07:59:48", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T07:59:56", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T07:59:56", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T08:00:01", "event": "worldboss_rotation_switch", "to": "星辰备用群", "ok": false, "reason": "post_kill_cooldown", "why": "切群失败：左侧会话列表里没看到「星辰备用群」（上下翻过列表也没有，搜索同样没结果）"}
+{"ts": "2026-12-18T08:00:04", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-18T08:00:07", "event": "worldboss_rotation_switch", "to": "部落常驻", "ok": true, "reason": "post_kill_cooldown"}
+{"ts": "2026-12-18T08:00:07", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T08:00:31", "event": "worldboss_attack", "commands": ["boss#a"], "count": 209, "parsed": {"status": "alive", "hp": 23906, "hp_max": 10000000}, "cooling": ["e", "w", "q"], "cd_left": {}, "raw": "@龙霸天x【伏魔掌】造成504974点伤害!暴击!佛教【六字箴言】暴击后伤害×114%(110%~200%)(504974点)敌人:23906/10000000你:182683/182683i你对boss累计伤害:504974(5.1%)"}
+{"ts": "2026-12-18T08:00:32", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/080031-after-worldboss_loop.png", "status": "sent", "command": "boss#a", "hp": 23906, "count": 209}
+{"ts": "2026-12-18T08:00:38", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": null}
+{"ts": "2026-12-18T08:00:40", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T08:00:43", "event": "sent", "task": "liujie_support", "command": "应援龙族#1000000", "verified": "fast", "confirm": {"ok": true, "matched_text": false, "attempts": 0, "note": "fast: 发完即走，不校验回执"}, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/080042-after-liujie_support.png"}
+{"ts": "2026-12-18T08:00:43", "event": "liujie_bet", "faction": "龙", "amount": 1000000}
+{"ts": "2026-12-18T08:00:49", "event": "task_fire", "task": "liujie_support", "status": "sent", "why": null}
+{"ts": "2026-12-18T08:00:52", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-18T08:00:53", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "fast", "confirm": {"ok": true, "matched_text": false, "attempts": 0, "note": "fast: 发完即走，不校验回执"}, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/080052-after-wealth_snapshot.png"}
+{"ts": "2026-12-18T08:01:02", "event": "reply", "task": "wealth_snapshot", "blob": "::下周一邪族活动.> 战斗进行中,【秘境#a/q/w/e】 10条新消息 【前往#编号】【探索地点】【秘境地图】【离开秘境】 黑神话星辰 @龙霸天 =====(阵营投奔_===== 你消耗【100万金币】正式加入【龙族】阵营! 应援数不计入基础积分,交战阶段可发送【争霸#技能】发起进攻,为阵营争夺更多积 分! !选定阵营无法更换,可随时追加应援金币! 财富 黑神话星辰 @龙霸天 ======我的财富====== 5金市:945,823,971 钻石:181 精粹:3 c轮回石:0/4 副本经验加成12%", "winner_hint": null, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/080102-reply-wealth_snapshot.png", "attempt": 0, "parsed": {"金币": 945823971, "钻石": 181, "轮回石额度": 0, "轮回石数量": 4}}
+{"ts": "2026-12-18T08:01:07", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T08:01:09", "event": "task_fire", "task": "wealth_snapshot", "status": "sent", "why": null}
+{"ts": "2026-12-18T08:01:14", "event": "sent", "task": "daily_sign", "command": "签到", "verified": "fast", "confirm": {"ok": true, "matched_text": false, "attempts": 0, "note": "fast: 发完即走，不校验回执"}, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/080113-after-daily_sign.png"}
+{"ts": "2026-12-18T08:01:21", "event": "reply", "task": "daily_sign", "blob": "::下周一邪族活动.〉 ^10条新消息 黑神话星辰 @龙霸天 啊巫界秘境 界域:巫界•蛮荒巫域•上古祭天 地点:【蚩尤战场】(08)大大六 蚩尤战场刀痕入石,土是暗红色的。 本地探索:1/3 坐骑速度:408 境内无时限 【阵灵师】任务已完成 战斗进行中,【秘境#a/a/w/e】 【前往#编号】【探索地点】【秘境地图】【离开秘境】 黑神话星辰 @龙霸天 x今日已签到,请明天再来", "winner_hint": null, "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/080121-reply-daily_sign.png", "attempt": 0}
+{"ts": "2026-12-18T08:01:26", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-18T08:01:27", "event": "task_fire", "task": "daily_sign", "status": "sent", "why": null}
+{"ts": "2026-12-18T08:01:31", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/080129-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-18T08:01:36", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-18T08:01:37", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-18T08:01:50", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-18T08:02:15", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-18T08:02:37", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-18T08:02:47", "event": "routine", "task": "equip_strengthen", "routine": "equip_strengthen", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/080246-after-equip_strengthen.png", "status": "sent", "stones": 30, "sent": [{"slot": 10, "count": 3, "command": "专属一键强化#10#3", "ok": true}, {"slot": 3, "count": 3, "command": "专属一键强化#3#3", "ok": true}, {"slot": 1, "count": 3, "command": "专属一键强化#1#3", "ok": true}, {"slot": 2, "count": 3, "command": "专属一键强化#2#3", "ok": true}, {"slot": 4, "count": 3, "command": "专属一键强化#4#3", "ok": true}, {"slot": 5, "count": 3, "command": "专属一键强化#5#3", "ok": true}, {"slot": 6, "count": 3, "command": "专属一键强化#6#3", "ok": true}, {"slot": 7, "count": 3, "command": "专属一键强化#7#3", "ok": true}, {"slot": 8, "count": 3, "command": "专属一键强化#8#3", "ok": true}, {"slot": 9, "count": 3, "command": "专属一键强化#9#3", "ok": true}], "why": "专属强化石 30 个，按优先级分配 10号:3次、3号:3次、1号:3次、2号:3次、4号:3次、5号:3次、6号:3次、7号:3次、8号:3次、9号:3次"}
+{"ts": "2026-12-18T08:02:53", "event": "task_fire", "task": "equip_strengthen", "status": "sent", "why": "专属强化石 30 个，按优先级分配 10号:3次、3号:3次、1号:3次、2号:3次、4号:3次、5号:3次、6号:3次、7号:3次、8号:3次、9号:3次"}
+{"ts": "2026-12-18T08:02:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T08:03:01", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/080259-after-progress_probe.png", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-18T08:03:06", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T08:03:07", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-18T08:03:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T08:03:28", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T08:03:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T08:04:11", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-18T08:04:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T08:04:35", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-18T08:04:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T08:05:02", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-12-18T08:05:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T08:05:20", "event": "mission", "level": "warn", "detail": "状态回复未识别：@龙霸天v购买成功获得:初阶驯灵符×1(背包#53)$10,000,000消耗:一盒甜甜的牛奶探索地点"}
+{"ts": "2026-12-18T08:05:49", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T08:06:04", "event": "routine", "task": "wanling", "routine": "wanling", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/080604-after-wanling.png", "status": "sent", "searched": 6, "why": "本次搜寻完成（6/10），1810s 后下一次"}
+{"ts": "2026-12-18T08:06:06", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-18T08:06:10", "event": "task_fire", "task": "wanling", "status": "sent", "why": "本次搜寻完成（6/10），1810s 后下一次"}
+{"ts": "2026-12-18T08:06:10", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T08:06:20", "event": "level10", "action": "skip", "level": 111, "claimed": 110, "next_at": 120, "source": "角色"}
+{"ts": "2026-12-18T08:06:21", "event": "routine", "task": "daily_level10", "routine": "level10", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/080620-after-daily_level10.png", "status": "skipped", "why": "角色 111 级，110 级档已领，120 级才发（等级来源：角色）", "level": 111, "next_at": 120}
+{"ts": "2026-12-18T08:06:25", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-18T08:06:27", "event": "task_fire", "task": "daily_level10", "status": "skipped", "why": "角色 111 级，110 级档已领，120 级才发（等级来源：角色）"}
+{"ts": "2026-12-18T08:06:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T08:06:37", "event": "mission", "level": "info", "detail": "地点8 探索 3/3 已满，按路线前往#04"}
+{"ts": "2026-12-18T08:06:43", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/080643-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（2.9/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T08:06:48", "event": "mission", "level": "info", "detail": "已发送：前往#04"}
+{"ts": "2026-12-18T08:06:49", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（2.9/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T08:06:59", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/080659-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（2.9/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T08:07:04", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（2.9/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T08:07:13", "event": "routine", "task": "equip_upgrade", "routine": "equip", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/080712-after-equip_upgrade.png", "status": "skipped", "why": "角色等级 111 没变，装备等级上限没动", "char_level": 111}
+{"ts": "2026-12-18T08:07:18", "event": "task_fire", "task": "equip_upgrade", "status": "skipped", "why": "角色等级 111 没变，装备等级上限没动"}
