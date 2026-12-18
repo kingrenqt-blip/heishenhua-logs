@@ -1626,3 +1626,34 @@
 {"ts": "2026-12-19T04:58:30", "event": "auto_switch", "task": null, "target": "星辰备用群", "ok": false, "why": "切群失败：左侧会话列表里没看到「星辰备用群」（上下翻过列表也没有，搜索同样没结果）"}
 {"ts": "2026-12-19T05:00:28", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-19T05:00:28", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-19T05:00:33", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
+{"ts": "2026-12-19T05:00:58", "event": "log_upload", "status": "sent", "why": "", "instance": "飞龙在天2@飞龙在天", "files": 4, "committed": true}
+{"ts": "2026-12-19T05:02:36", "event": "auto_switch", "task": null, "target": "星辰备用群", "ok": false, "why": "切群失败：左侧会话列表里没看到「星辰备用群」（上下翻过列表也没有，搜索同样没结果）"}
+{"ts": "2026-12-19T05:05:10", "event": "auto_switch", "task": null, "target": "星辰备用群", "ok": false, "why": "切群失败：左侧会话列表里没看到「详阅公告」（上下翻过列表也没有，搜索同样没结果）；候选 星辰备用群/部落4~15本①群/部落4~15本2群/详阅公告 都切不过去，600 秒内不再尝试切群"}
+{"ts": "2026-12-19T05:05:10", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '中' 期望命中其一: ['部落4~15本2群', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。 备用区域也没命中: ['中x', 'x', 'x']"}
+{"ts": "2026-12-19T05:05:54", "event": "guard_wrong_chat", "task": "wealth_snapshot", "reason": "标题区没命中目标会话。识别到: '中' 期望命中其一: ['部落4~15本2群', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。 备用区域也没命中: ['中x', 'x', 'x']", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261219\\050552-wrong-chat.png"}
+{"ts": "2026-12-19T05:05:55", "event": "guard_wrong_chat", "task": "worldboss_loop", "reason": "标题区没命中目标会话。识别到: '中' 期望命中其一: ['部落4~15本2群', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。 备用区域也没命中: ['中x', 'x', 'x']", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261219\\050554-wrong-chat.png"}
+{"ts": "2026-12-19T05:06:01", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '中' 期望命中其一: ['部落4~15本2群', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。 备用区域也没命中: ['中x', 'x', 'x']"}
+{"ts": "2026-12-19T05:06:05", "event": "task_fire", "task": "wealth_snapshot", "status": "refused", "why": "标题区没命中目标会话。识别到: '中' 期望命中其一: ['部落4~15本2群', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。 备用区域也没命中: ['中x', 'x', 'x']"}
+{"ts": "2026-12-19T05:06:05", "event": "task_fire", "task": "worldboss_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '中' 期望命中其一: ['部落4~15本2群', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。 备用区域也没命中: ['中x', 'x', 'x']"}
+{"ts": "2026-12-19T05:06:44", "event": "guard_wrong_chat", "task": "dungeon_loop", "reason": "标题区没命中目标会话。识别到: '中' 期望命中其一: ['部落4~15本2群', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。 备用区域也没命中: ['中x', 'x', 'x']", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261219\\050643-wrong-chat.png"}
+{"ts": "2026-12-19T05:06:47", "event": "guard_wrong_chat", "task": "zhaixing_tower", "reason": "标题区没命中目标会话。识别到: '中' 期望命中其一: ['部落4~15本2群', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。 备用区域也没命中: ['中x', 'x', 'x']", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261219\\050645-wrong-chat.png"}
+{"ts": "2026-12-19T05:06:52", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '中' 期望命中其一: ['部落4~15本2群', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。 备用区域也没命中: ['中x', 'x', 'x']"}
+{"ts": "2026-12-19T05:06:56", "event": "task_fire", "task": "dungeon_loop", "status": "refused", "why": "标题区没命中目标会话。识别到: '中' 期望命中其一: ['部落4~15本2群', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。 备用区域也没命中: ['中x', 'x', 'x']"}
+{"ts": "2026-12-19T05:06:56", "event": "task_fire", "task": "zhaixing_tower", "status": "refused", "why": "标题区没命中目标会话。识别到: '中' 期望命中其一: ['部落4~15本2群', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。 备用区域也没命中: ['中x', 'x', 'x']"}
+{"ts": "2026-12-19T05:07:20", "event": "guard_wrong_chat", "task": "hehuan_mozhu", "reason": "标题区没命中目标会话。识别到: '中' 期望命中其一: ['部落4~15本2群', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。 备用区域也没命中: ['中x', 'x', 'x']", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261219\\050719-wrong-chat.png"}
+{"ts": "2026-12-19T05:07:28", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '中' 期望命中其一: ['部落4~15本2群', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。 备用区域也没命中: ['中x', 'x', 'x']"}
+{"ts": "2026-12-19T05:07:28", "event": "task_fire", "task": "hehuan_mozhu", "status": "refused", "why": "标题区没命中目标会话。识别到: '中' 期望命中其一: ['部落4~15本2群', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。 备用区域也没命中: ['中x', 'x', 'x']"}
+{"ts": "2026-12-19T05:07:50", "event": "guard_wrong_chat", "task": "dungeon_close", "reason": "标题区没命中目标会话。识别到: '中' 期望命中其一: ['部落4~15本2群', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。 备用区域也没命中: ['中x', 'x', 'x']", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261219\\050749-wrong-chat.png"}
+{"ts": "2026-12-19T05:07:58", "event": "task_fire", "task": "dungeon_close", "status": "refused", "why": "标题区没命中目标会话。识别到: '中' 期望命中其一: ['部落4~15本2群', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。 备用区域也没命中: ['中x', 'x', 'x']"}
+{"ts": "2026-12-19T05:07:58", "event": "skipped_quiet", "task": "equip_strengthen", "span": "01:00-08:00"}
+{"ts": "2026-12-19T05:08:05", "event": "mission", "level": "error", "detail": "会话校验失败：标题区没命中目标会话。识别到: '中' 期望命中其一: ['部落4~15本2群', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。 备用区域也没命中: ['中x', 'x', 'x']"}
+{"ts": "2026-12-19T05:08:05", "event": "mission", "level": "warn", "detail": "自愈启动（连续会话校验失败：标题区没命中目标会话。识别到: '中' 期望命中其一: ['部落4~15本2群', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。 备用区域也没命中: ['中x', 'x', 'x']）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-19T05:08:07", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-19T05:08:07", "event": "skipped_quiet", "task": "zhenfa_carve", "span": "01:00-08:00"}
+{"ts": "2026-12-19T05:08:15", "event": "task_fire", "task": "zhenfa_carve", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-19T05:09:14", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
+{"ts": "2026-12-19T05:09:41", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
+{"ts": "2026-12-19T05:09:42", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」异常：GuardError(\"标题区没命中目标会话。识别到: '中' 期望命中其一: ['部落4~15本2群', '星辰备用群', '部落常驻', '柴鸡部落宗门群']。已拒绝发送。 备用区域也没命中: ['中x', 'x', 'x']\")，继续下一个"}
+{"ts": "2026-12-19T05:11:00", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-19T05:11:00", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
