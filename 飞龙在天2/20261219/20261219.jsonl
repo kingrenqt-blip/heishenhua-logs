@@ -1718,3 +1718,75 @@
 {"ts": "2026-12-19T05:39:30", "event": "log_upload", "status": "sent", "why": "", "instance": "飞龙在天2", "files": 4, "committed": true}
 {"ts": "2026-12-19T05:39:58", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-19T05:39:58", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-19T05:40:00", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
+{"ts": "2026-12-19T05:40:22", "event": "log_upload", "status": "sent", "why": "", "instance": "飞龙在天2", "files": 4, "committed": true}
+{"ts": "2026-12-19T05:41:19", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
+{"ts": "2026-12-19T05:43:54", "event": "ui", "action": "target", "detail": "修改目标群：星辰备用群、部落常驻、柴鸡部落宗门群；默认群 星辰备用群；自动切群开"}
+{"ts": "2026-12-19T05:44:00", "event": "ui", "action": "target", "detail": "修改目标群：部落4~15本①群、星辰备用群、部落常驻、柴鸡部落宗门群；默认群 星辰备用群；自动切群开"}
+{"ts": "2026-12-19T05:44:13", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
+{"ts": "2026-12-19T05:44:34", "event": "auto_switch", "task": null, "target": "星辰备用群", "ok": true, "title": "(40)黑神话星辰备用群【乐刀个双】ij.(示土)"}
+{"ts": "2026-12-19T05:44:42", "event": "mission", "level": "info", "detail": "已发送：今日秘境#神界"}
+{"ts": "2026-12-19T05:44:54", "event": "worldboss_paused_zhaixing", "floor": null, "why": "摘星任务进行中（第 ? 层），世界boss 暂停，摘星完成后恢复"}
+{"ts": "2026-12-19T05:44:57", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261219\\054454-after-worldboss_loop.png", "status": "skipped", "why": "摘星任务进行中（第 ? 层），世界boss 暂停，摘星完成后恢复"}
+{"ts": "2026-12-19T05:45:05", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "摘星任务进行中（第 ? 层），世界boss 暂停，摘星完成后恢复"}
+{"ts": "2026-12-19T05:45:06", "event": "mission", "level": "warn", "detail": "今日秘境神界 回复读不到（失败 1/3），本轮停手"}
+{"ts": "2026-12-19T05:46:15", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261219\\054614-after-dungeon_loop.png", "status": "skipped", "why": "副本中 0.0/12h，打怪未完/合欢未完 未都做完（已按游戏状态纠正本地记录）"}
+{"ts": "2026-12-19T05:46:20", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 0.0/12h，打怪未完/合欢未完 未都做完（已按游戏状态纠正本地记录）"}
+{"ts": "2026-12-19T05:46:31", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-19T05:47:26", "event": "mission", "level": "warn", "detail": "消息区只读到 @飞龙在天 的回复，不是发给我（@飞龙在天2）的，已跳过"}
+{"ts": "2026-12-19T05:47:26", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-19T05:48:30", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261219\\054830-after-dungeon_close.png", "status": "skipped", "why": "副本中 0.1/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-19T05:48:36", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "副本中 0.1/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-19T05:48:36", "event": "skipped_quiet", "task": "equip_strengthen", "span": "01:00-08:00"}
+{"ts": "2026-12-19T05:48:42", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-19T05:48:42", "event": "skipped_quiet", "task": "zhenfa_carve", "span": "01:00-08:00"}
+{"ts": "2026-12-19T05:48:48", "event": "task_fire", "task": "zhenfa_carve", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-19T05:48:51", "event": "mission", "level": "info", "detail": "已发送：今日秘境#神界"}
+{"ts": "2026-12-19T05:49:51", "event": "mission", "level": "info", "detail": "神界 探索分布：{16: 0, 17: 0, 18: 0, 19: 0, 20: 0}（已探索 0/5 点（共 0/15 次，还差 5 点））"}
+{"ts": "2026-12-19T05:50:29", "event": "daguai_pre", "step": "enter", "command": "", "ok": true, "note": "状态=副本探索中，跳过结束双修/进入副本前置"}
+{"ts": "2026-12-19T05:50:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-19T05:52:44", "event": "daguai_summon", "ok": true, "summoned": false, "raw": ""}
+{"ts": "2026-12-19T05:54:29", "event": "daguai_attack", "task": "daguai", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "attempted": ["boss#e", "boss#w", "boss#q", "boss#a"], "cooling": [], "raw": ""}
+{"ts": "2026-12-19T05:54:31", "event": "routine", "task": "daguai", "routine": "daguai", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261219\\055429-after-daguai.png", "status": "sent", "command": "打怪+boss#e,boss#w,boss#q,boss#a", "summoned": true, "skills": ["boss#e", "boss#w", "boss#q", "boss#a"], "cooling": []}
+{"ts": "2026-12-19T05:54:36", "event": "task_fire", "task": "daguai", "status": "sent", "why": null}
+{"ts": "2026-12-19T05:55:05", "event": "group_switch", "frm": "星辰备用群", "to": "部落常驻", "ok": true, "why": "239 秒无回复", "title": "禁黄赌毒(66)百级群部落常驻9下周一邪族活动"}
+{"ts": "2026-12-19T05:55:05", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-19T05:55:39", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261219\\055538-after-progress_probe.png", "status": "sent", "daguai": 1, "daguai_cap": 8, "hehuan": 0, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-12-19T05:55:44", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
+{"ts": "2026-12-19T05:55:49", "event": "worldboss_paused_zhaixing", "floor": 1, "why": "摘星任务进行中（第 1 层），世界boss 暂停，摘星完成后恢复"}
+{"ts": "2026-12-19T05:56:00", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-19T05:56:00", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "摘星任务进行中（第 1 层），世界boss 暂停，摘星完成后恢复"}
+{"ts": "2026-12-19T05:56:05", "event": "task_fire", "task": "zhenfa_carve", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-19T05:56:20", "event": "worldboss_paused_zhaixing", "floor": 1, "why": "摘星任务进行中（第 1 层），世界boss 暂停，摘星完成后恢复"}
+{"ts": "2026-12-19T05:56:25", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "摘星任务进行中（第 1 层），世界boss 暂停，摘星完成后恢复"}
+{"ts": "2026-12-19T05:57:34", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261219\\055733-after-dungeon_loop.png", "status": "skipped", "why": "副本中 0.2/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-19T05:57:39", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 0.2/12h，打怪未完/合欢未完 未都做完"}
+{"ts": "2026-12-19T05:57:44", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-19T05:57:49", "event": "task_fire", "task": "zhenfa_carve", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-19T05:58:05", "event": "worldboss_paused_zhaixing", "floor": 1, "why": "摘星任务进行中（第 1 层），世界boss 暂停，摘星完成后恢复"}
+{"ts": "2026-12-19T05:58:15", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "摘星任务进行中（第 1 层），世界boss 暂停，摘星完成后恢复"}
+{"ts": "2026-12-19T05:58:16", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-19T05:58:21", "event": "task_fire", "task": "zhenfa_carve", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-19T05:58:33", "event": "worldboss_paused_zhaixing", "floor": 1, "why": "摘星任务进行中（第 1 层），世界boss 暂停，摘星完成后恢复"}
+{"ts": "2026-12-19T05:58:43", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "摘星任务进行中（第 1 层），世界boss 暂停，摘星完成后恢复"}
+{"ts": "2026-12-19T05:58:43", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-19T05:58:43", "event": "skipped_quiet", "task": "zhenfa_carve", "span": "01:00-08:00"}
+{"ts": "2026-12-19T05:58:49", "event": "task_fire", "task": "zhenfa_carve", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-19T05:59:02", "event": "worldboss_paused_zhaixing", "floor": 1, "why": "摘星任务进行中（第 1 层），世界boss 暂停，摘星完成后恢复"}
+{"ts": "2026-12-19T05:59:02", "event": "skipped_quiet", "task": "equip_strengthen", "span": "01:00-08:00"}
+{"ts": "2026-12-19T05:59:12", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-19T05:59:13", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "摘星任务进行中（第 1 层），世界boss 暂停，摘星完成后恢复"}
+{"ts": "2026-12-19T05:59:18", "event": "task_fire", "task": "zhenfa_carve", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-19T05:59:24", "event": "worldboss_paused_zhaixing", "floor": 1, "why": "摘星任务进行中（第 1 层），世界boss 暂停，摘星完成后恢复"}
+{"ts": "2026-12-19T05:59:33", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "摘星任务进行中（第 1 层），世界boss 暂停，摘星完成后恢复"}
+{"ts": "2026-12-19T05:59:34", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-19T05:59:40", "event": "task_fire", "task": "zhenfa_carve", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-19T05:59:45", "event": "worldboss_paused_zhaixing", "floor": 1, "why": "摘星任务进行中（第 1 层），世界boss 暂停，摘星完成后恢复"}
+{"ts": "2026-12-19T05:59:50", "event": "routine", "task": "zhaixing_tower", "routine": "zhaixing_tower", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261219\\055949-after-zhaixing_tower.png", "status": "sent-unconfirmed", "floor": 1, "why": "连续 3 轮摘星技能无回复，本轮停手（不锁当天，下一轮探状态再续）"}
+{"ts": "2026-12-19T05:59:54", "event": "task_fire", "task": "equip_strengthen", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-19T05:59:54", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "摘星任务进行中（第 1 层），世界boss 暂停，摘星完成后恢复"}
+{"ts": "2026-12-19T05:59:57", "event": "task_fire", "task": "zhaixing_tower", "status": "sent-unconfirmed", "why": "连续 3 轮摘星技能无回复，本轮停手（不锁当天，下一轮探状态再续）"}
+{"ts": "2026-12-19T05:59:58", "event": "task_fire", "task": "zhenfa_carve", "status": "skipped", "why": "静默时段 01:00-08:00"}
+{"ts": "2026-12-19T06:01:08", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-19T06:03:01", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-19T06:03:01", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
