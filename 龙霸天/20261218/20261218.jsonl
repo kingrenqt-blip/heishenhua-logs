@@ -6712,3 +6712,6 @@
 {"ts": "2026-12-18T22:06:25", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
 {"ts": "2026-12-18T22:09:03", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261218/220902-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（4.8/12h），非凌晨任务窗口不结束"}
 {"ts": "2026-12-18T22:09:11", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（4.8/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T22:09:37", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 22, "committed": true}
+{"ts": "2026-12-18T22:09:54", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-18T22:09:54", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
