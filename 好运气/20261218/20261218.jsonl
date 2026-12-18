@@ -2052,3 +2052,150 @@
 {"ts": "2026-12-18T09:00:10", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
 {"ts": "2026-12-18T09:00:25", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-18T09:00:25", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-18T09:00:26", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
+{"ts": "2026-12-18T09:00:55", "event": "log_upload", "status": "sent", "why": "", "instance": "好运气", "files": 8, "committed": true}
+{"ts": "2026-12-18T09:01:08", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T09:01:22", "event": "mission", "level": "warn", "detail": "消息区只读到 orphan-fallback 的回复，不是发给我（@好运气）的，已跳过"}
+{"ts": "2026-12-18T09:01:22", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-18T09:02:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T09:03:11", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-18T09:03:13", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "reply": "", "ready": []}
+{"ts": "2026-12-18T09:03:14", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\090313-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-18T09:03:15", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-18T09:03:23", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T09:03:27", "event": "routine", "task": "wanling", "routine": "wanling", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\090326-after-wanling.png", "status": "skipped", "why": "今日万灵探索已停：万灵旗不足"}
+{"ts": "2026-12-18T09:03:28", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "今日万灵探索已停：万灵旗不足"}
+{"ts": "2026-12-18T09:03:51", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-18T09:05:01", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 221, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-18T09:05:01", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\090501-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "count": 221, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-18T09:05:02", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-18T09:05:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T09:06:10", "event": "mission", "level": "info", "detail": "已发送：提交任务"}
+{"ts": "2026-12-18T09:06:28", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "ocr", "confirm": {"ok": true, "matched_text": true, "attempts": 1}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\090628-after-wealth_snapshot.png"}
+{"ts": "2026-12-18T09:06:44", "event": "reply", "task": "wealth_snapshot", "blob": "部落常驻百级群禁黄赌毒(66) :下周一邪族活动.> 28条新消息 提交任务 黑神话星辰 @好运气 ×没有可提交的秘境任务。发送【接受任务】接取,或【放弃任务】 财富 黑神话星辰 @好运气 ===我的财富====== 金币:97,694,529 钻石:143 精粹:7 轮回石:0/0 g 副本经验加成0% 长按鼠标语音输入", "winner_hint": null, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\090644-reply-wealth_snapshot.png", "attempt": 0, "parsed": {"金币": 97694529, "钻石": 143, "轮回石额度": 0, "轮回石数量": 0}}
+{"ts": "2026-12-18T09:06:45", "event": "task_fire", "task": "wealth_snapshot", "status": "sent", "why": null}
+{"ts": "2026-12-18T09:06:47", "event": "mission", "level": "info", "detail": "没有可提交的任务（回执：空），忽略常驻「任务已完成」行"}
+{"ts": "2026-12-18T09:06:58", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T09:07:19", "event": "mission", "level": "info", "detail": "地点8 探索 3/3 已满，按路线前往#12"}
+{"ts": "2026-12-18T09:07:42", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\090741-after-dungeon_loop.png", "status": "skipped", "why": "副本中 9.0/12h，打怪已完/合欢未完 未都做完"}
+{"ts": "2026-12-18T09:07:42", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 9.0/12h，打怪已完/合欢未完 未都做完"}
+{"ts": "2026-12-18T09:07:52", "event": "mission", "level": "info", "detail": "已发送：前往#12"}
+{"ts": "2026-12-18T09:08:13", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-18T09:09:55", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 225, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-18T09:09:56", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\090955-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "count": 225, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-18T09:09:57", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-18T09:10:47", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "reply": "", "ready": []}
+{"ts": "2026-12-18T09:10:48", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\091047-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-18T09:10:48", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-18T09:12:08", "event": "routine", "task": "paiwei_challenge", "routine": "paiwei", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\091207-after-paiwei_challenge.png", "status": "sent", "why": "屏上没有排位面板且无当天名次缓存，已发「排位」查询，等下一轮", "my_power": 281979}
+{"ts": "2026-12-18T09:12:08", "event": "task_fire", "task": "paiwei_challenge", "status": "sent", "why": "屏上没有排位面板且无当天名次缓存，已发「排位」查询，等下一轮"}
+{"ts": "2026-12-18T09:13:23", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\091322-after-dungeon_close.png", "status": "skipped", "why": "副本中 9.1/12h，打怪已完/合欢未完 未都做完"}
+{"ts": "2026-12-18T09:13:23", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "副本中 9.1/12h，打怪已完/合欢未完 未都做完"}
+{"ts": "2026-12-18T09:15:09", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T09:15:42", "event": "worldboss_probe", "status": "alive", "raw": "黑神话星辰@好运气海面黑潮翻涌,滔天煞气席卷群聊疆域!【好运气】成功召唤出全域强敌【每日魔王】等级参考:lv.106boss生命:10000000/10000000物攻444物防1击杀奖励池:经验20000000(按伤害分配)本群今日剩余召唤:93/100召唤冷却1小时;今日24:00前未击杀则boss消失本群玩家可发送【boss#a】【boss#q/w/e】参与长按鼠标语音输入"}
+{"ts": "2026-12-18T09:15:43", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\091542-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-18T09:15:43", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-18T09:15:49", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-18T09:16:01", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T09:16:13", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-18T09:16:44", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T09:18:49", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-12-18T09:18:52", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "reply": "", "ready": []}
+{"ts": "2026-12-18T09:18:53", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\091852-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-18T09:18:54", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-18T09:19:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T09:19:29", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\091928-after-dungeon_loop.png", "status": "skipped", "why": "副本中 9.2/12h，打怪已完/合欢未完 未都做完"}
+{"ts": "2026-12-18T09:19:29", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 9.2/12h，打怪已完/合欢未完 未都做完"}
+{"ts": "2026-12-18T09:19:34", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-12-18T09:19:55", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\091954-after-progress_probe.png", "status": "sent", "daguai": 8, "daguai_cap": 8, "hehuan": 0, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-12-18T09:19:55", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
+{"ts": "2026-12-18T09:20:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T09:20:16", "event": "mission", "level": "info", "detail": "地点12 探索 3/3 已满，按路线前往#16"}
+{"ts": "2026-12-18T09:20:33", "event": "mission", "level": "info", "detail": "已发送：前往#16"}
+{"ts": "2026-12-18T09:20:52", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-18T09:22:41", "event": "worldboss_heal", "hp": [93155, 931551], "raw": "黑神话星辰@好运气====我的状态====小副本探索中持续时长9小时16分钟当前血量:93155/931551开始时间:12/1800:04:47打怪可用世界boss:今日已进攻8/24场双倍经验卡生效中(剩余263小时9分钟)【回血】可用长按鼠标语音输入"}
+{"ts": "2026-12-18T09:24:47", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 229, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-18T09:24:48", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\092447-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "count": 229, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-18T09:24:49", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-18T09:26:10", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "reply": "", "ready": []}
+{"ts": "2026-12-18T09:26:11", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\092610-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-18T09:26:11", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-18T09:26:16", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T09:26:25", "event": "mission", "level": "info", "detail": "地点16 探索 3/3 已满，按路线前往#18"}
+{"ts": "2026-12-18T09:26:40", "event": "mission", "level": "info", "detail": "已发送：前往#18"}
+{"ts": "2026-12-18T09:28:28", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\092828-after-hehuan_mozhu.png", "status": "skipped", "why": "召唤回复读不出，跳过本轮攻击"}
+{"ts": "2026-12-18T09:28:28", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "召唤回复读不出，跳过本轮攻击"}
+{"ts": "2026-12-18T09:28:51", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\092850-after-dungeon_close.png", "status": "skipped", "why": "副本中 9.4/12h，打怪已完/合欢未完 未都做完"}
+{"ts": "2026-12-18T09:28:51", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "副本中 9.4/12h，打怪已完/合欢未完 未都做完"}
+{"ts": "2026-12-18T09:30:43", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\093043-after-dungeon_loop.png", "status": "skipped", "why": "副本中 9.4/12h，打怪已完/合欢未完 未都做完"}
+{"ts": "2026-12-18T09:30:44", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 9.4/12h，打怪已完/合欢未完 未都做完"}
+{"ts": "2026-12-18T09:31:36", "event": "worldboss_probe", "status": "alive", "raw": "黑神话星辰@好运气群内boss战进行中【每日魔王】生命:9038849/10000000发送【boss#a】或【boss#q/w/e】参与战斗(若你正在打自己的怪,会优先打自己的战斗)长按鼠标语音输入"}
+{"ts": "2026-12-18T09:31:37", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\093136-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-18T09:31:38", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-18T09:32:12", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T09:33:17", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-18T09:33:20", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "reply": "", "ready": []}
+{"ts": "2026-12-18T09:33:20", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\093320-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-18T09:33:22", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-18T09:33:32", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T09:33:43", "event": "mission", "level": "info", "detail": "地点18 探索 3/3 已满，按路线前往#20"}
+{"ts": "2026-12-18T09:33:48", "event": "routine", "task": "wanling", "routine": "wanling", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\093347-after-wanling.png", "status": "skipped", "why": "今日万灵探索已停：万灵旗不足"}
+{"ts": "2026-12-18T09:33:48", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "今日万灵探索已停：万灵旗不足"}
+{"ts": "2026-12-18T09:33:58", "event": "mission", "level": "info", "detail": "已发送：前往#20"}
+{"ts": "2026-12-18T09:34:12", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-18T09:35:31", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 233, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-18T09:35:32", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\093531-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "count": 233, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-18T09:35:32", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-18T09:37:50", "event": "routine", "task": "paiwei_challenge", "routine": "paiwei", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\093749-after-paiwei_challenge.png", "status": "sent", "why": "屏上没有排位面板且无当天名次缓存，已发「排位」查询，等下一轮", "my_power": 281979}
+{"ts": "2026-12-18T09:37:50", "event": "task_fire", "task": "paiwei_challenge", "status": "sent", "why": "屏上没有排位面板且无当天名次缓存，已发「排位」查询，等下一轮"}
+{"ts": "2026-12-18T09:39:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T09:40:16", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-18T09:40:19", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "reply": "", "ready": []}
+{"ts": "2026-12-18T09:40:20", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\094019-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-18T09:40:20", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-18T09:40:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T09:40:37", "event": "mission", "level": "info", "detail": "地点20 探索 3/3 已满，按路线前往#19"}
+{"ts": "2026-12-18T09:40:53", "event": "mission", "level": "info", "detail": "已发送：前往#19"}
+{"ts": "2026-12-18T09:41:00", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\094059-after-worldboss_loop.png", "status": "skipped", "why": "召唤查询 589 秒前刚发过"}
+{"ts": "2026-12-18T09:41:01", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤查询 589 秒前刚发过"}
+{"ts": "2026-12-18T09:41:28", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\094127-after-dungeon_loop.png", "status": "skipped", "why": "副本中 9.6/12h，打怪已完/合欢未完 未都做完"}
+{"ts": "2026-12-18T09:41:28", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 9.6/12h，打怪已完/合欢未完 未都做完"}
+{"ts": "2026-12-18T09:41:52", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-18T09:44:09", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 237, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-18T09:44:10", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\094409-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "count": 237, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-18T09:44:10", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-18T09:45:41", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\094541-after-dungeon_close.png", "status": "skipped", "why": "副本中 9.7/12h，打怪已完/合欢未完 未都做完"}
+{"ts": "2026-12-18T09:45:42", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "副本中 9.7/12h，打怪已完/合欢未完 未都做完"}
+{"ts": "2026-12-18T09:47:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T09:48:20", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-18T09:48:23", "event": "zhengba", "action": "fire", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "reply": "", "ready": []}
+{"ts": "2026-12-18T09:48:24", "event": "routine", "task": "zhengba_a", "routine": "zhengba", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\094823-after-zhengba_a.png", "status": "sent", "fired": [{"skill": "a", "ok": true}, {"skill": "q", "ok": true}, {"skill": "w", "ok": true}, {"skill": "e", "ok": true}], "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-18T09:48:24", "event": "task_fire", "task": "zhengba_a", "status": "sent", "why": "已连发 争霸#a、争霸#q、争霸#w、争霸#e（每 5 分钟一轮）"}
+{"ts": "2026-12-18T09:48:33", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T09:48:43", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-18T09:48:59", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T09:49:10", "event": "mission", "level": "info", "detail": "地点19 探索 3/3 已满，按路线前往#17"}
+{"ts": "2026-12-18T09:49:28", "event": "mission", "level": "info", "detail": "已发送：前往#17"}
+{"ts": "2026-12-18T09:49:58", "event": "worldboss_probe", "status": "alive", "raw": "黑神话星辰@好运气群内boss战进行中【每日魔王】生命:7175041/10000000发送【boss#a】或【boss#q/w/e】参与战斗(若你正在打自己的怪,会优先打自己的战斗)长按鼠标语音输入"}
+{"ts": "2026-12-18T09:49:59", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\094958-after-worldboss_loop.png", "status": "sent", "probe": "alive", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-18T09:49:59", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "boss 存活，下轮开始攻击"}
+{"ts": "2026-12-18T09:50:08", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-18T09:50:17", "event": "liujie_first", "task": "liujie_record", "faction": "道", "name": "道教", "score": 1320000000, "next_support_exclude": "道教"}
+{"ts": "2026-12-18T09:50:17", "event": "board_collected", "task": "liujie_record", "command": "六界榜单", "first": {"faction": "道", "name": "道教", "score": 1320000000}, "ranked": [{"faction": "道", "score": 1320000000}, {"faction": "神", "score": 1300000000}, {"faction": "妖", "score": 1247000000}, {"faction": "龙", "score": 1233000000}, {"faction": "佛", "score": 1180000000}, {"faction": "巫", "score": 1160000000}], "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\095017-collected-liujie_record.png", "arch": {"ranked": [{"faction": "道", "score": 1320000000}, {"faction": "神", "score": 1300000000}, {"faction": "妖", "score": 1247000000}, {"faction": "龙", "score": 1233000000}, {"faction": "佛", "score": 1180000000}, {"faction": "巫", "score": 1160000000}], "first": {"faction": "道", "name": "道教", "score": 1320000000}, "scored": "lose"}}
+{"ts": "2026-12-18T09:50:18", "event": "task_fire", "task": "liujie_record", "status": "collected", "why": null}
+{"ts": "2026-12-18T09:51:19", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 241, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-18T09:51:20", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\095119-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "count": 241, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-18T09:51:21", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-18T09:51:38", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\095138-after-progress_probe.png", "status": "sent", "daguai": 8, "daguai_cap": 8, "hehuan": 0, "hehuan_cap": 5, "full": false, "why": "进度台账已更新"}
+{"ts": "2026-12-18T09:51:39", "event": "task_fire", "task": "progress_probe", "status": "sent", "why": "进度台账已更新"}
+{"ts": "2026-12-18T09:52:24", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\095224-after-dungeon_loop.png", "status": "skipped", "why": "副本中 9.8/12h，打怪已完/合欢未完 未都做完"}
+{"ts": "2026-12-18T09:52:25", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "副本中 9.8/12h，打怪已完/合欢未完 未都做完"}
+{"ts": "2026-12-18T09:55:18", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T09:55:29", "event": "mission", "level": "info", "detail": "地点17 探索 3/3 已满，按路线前往#15"}
+{"ts": "2026-12-18T09:55:45", "event": "mission", "level": "info", "detail": "已发送：前往#15"}
+{"ts": "2026-12-18T09:56:02", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-18T09:57:17", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 245, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-18T09:57:18", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\095717-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "count": 245, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-18T09:57:18", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-18T10:00:16", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-18T10:00:16", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
