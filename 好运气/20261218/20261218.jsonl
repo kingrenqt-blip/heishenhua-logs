@@ -4744,3 +4744,164 @@
 {"ts": "2026-12-18T22:59:53", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
 {"ts": "2026-12-18T23:00:22", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-18T23:00:22", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-18T23:00:23", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
+{"ts": "2026-12-18T23:01:04", "event": "log_upload", "status": "failed", "why": "remote: Internal Server Error        \nremote: Request ID 19FA:8EC4A:83964A:A4CBCA:6B254AA5        \nremote: Time 2026-12-18T15:01:03Z\nTo github.com:kingrenqt-blip/heishenhua-logs.git\n ! [remote rejected] HEAD -> main (Internal Server Error)\nerror: failed to push some refs to 'github.com:kingrenqt-blip/heishenhua-logs.git'", "instance": "好运气", "files": 8, "committed": true}
+{"ts": "2026-12-18T23:01:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:01:25", "event": "mission", "level": "warn", "detail": "消息区只读到 orphan-fallback 的回复，不是发给我（@好运气）的，已跳过"}
+{"ts": "2026-12-18T23:01:25", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-18T23:02:57", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\230257-after-dungeon_close.png", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-12-18T23:03:02", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-12-18T23:03:14", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:03:28", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-18T23:03:47", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:04:11", "event": "mission", "level": "info", "detail": "地点9 探索 3/3 已满，按路线前往#13"}
+{"ts": "2026-12-18T23:04:31", "event": "mission", "level": "info", "detail": "已发送：前往#13"}
+{"ts": "2026-12-18T23:04:52", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\230451-after-worldboss_loop.png", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:04:58", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:05:01", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-18T23:05:05", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\230504-after-worldboss_loop.png", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:05:10", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:06:44", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\230644-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（3.7/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T23:06:48", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（3.7/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T23:10:42", "event": "routine", "task": "equip_strengthen", "routine": "equip_strengthen", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\231041-after-equip_strengthen.png", "status": "sent", "stones": 1, "sent": [{"slot": 10, "count": 1, "command": "专属一键强化#10#1", "ok": true}], "why": "专属强化石 1 个，按优先级分配 10号:1次"}
+{"ts": "2026-12-18T23:10:45", "event": "task_fire", "task": "equip_strengthen", "status": "sent", "why": "专属强化石 1 个，按优先级分配 10号:1次"}
+{"ts": "2026-12-18T23:10:57", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\231056-after-worldboss_loop.png", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:11:02", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:11:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:12:03", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-18T23:12:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:12:31", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-18T23:12:50", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:13:11", "event": "mission", "level": "warn", "detail": "状态回复未识别：爱树如...完成后【提交任务】,或【放弃任务】【提交任务】【放弃任务】【前往#编号】【探索地点】【秘境用...22:59"}
+{"ts": "2026-12-18T23:13:54", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:14:14", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-18T23:14:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:14:57", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T23:15:26", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:15:53", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-18T23:16:03", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\231602-after-worldboss_loop.png", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:16:11", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:16:32", "event": "mission", "level": "info", "detail": "已发送：回血"}
+{"ts": "2026-12-18T23:16:46", "event": "mission", "level": "info", "detail": "血量 93905/939051 低于阈值，已发「回血」"}
+{"ts": "2026-12-18T23:16:57", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-18T23:17:32", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\231732-after-dungeon_loop.png", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-12-18T23:17:37", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "状态读不出，不擅自结束副本/双修"}
+{"ts": "2026-12-18T23:17:47", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-18T23:17:51", "event": "routine", "task": "wanling", "routine": "wanling", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\231750-after-wanling.png", "status": "skipped", "why": "今日万灵探索已停：万灵旗不足"}
+{"ts": "2026-12-18T23:17:56", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "今日万灵探索已停：万灵旗不足"}
+{"ts": "2026-12-18T23:18:00", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-18T23:18:13", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:18:25", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-18T23:19:30", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\231929-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（3.9/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T23:19:35", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（3.9/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T23:19:45", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:20:17", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T23:20:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:20:57", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\232056-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-18T23:21:02", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-18T23:21:04", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-18T23:21:25", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:21:30", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\232129-after-worldboss_loop.png", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:21:39", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:22:09", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-18T23:22:36", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:22:55", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\232254-after-progress_probe.png", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-18T23:23:00", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-18T23:23:07", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T23:23:28", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "ocr", "confirm": {"ok": true, "matched_text": false, "attempts": 1}, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\232327-after-wealth_snapshot.png"}
+{"ts": "2026-12-18T23:23:46", "event": "reply", "task": "wealth_snapshot", "blob": "柴鸡部落宗门群(13) + 23:23 个120条新消息 黑神话星辰 龙霸天. @龙霸天 【共工触山裤】专属一键强化0/1次(当前+30,上限 级.. 23:23 lv.111) @善良d... 成功0,失败0;消耗专属强化石0颗 !!专属强化石数量不足,强化失败! 用... 22:59 所需道具:专属强化石×31 飞龙在. 背包持有:专属强化石×11 22:56 龙霸天 贴.... 专属一键强化#5#1 21:48 黑神话星辰 @龙霸天 19:34 【夸父逐日鞋】专属一键强化0/1次(当前+20,上限 lv.111) 年12月社... 成功0,失败0;消耗专属强化石0颗 !!专属强化石数量不足,强化失败! 18:16 所需道具:专属强化石×21 两年滴了5... 背包持有:专属强化石×11 17:25 长按鼠标语音输入", "winner_hint": null, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\232345-reply-wealth_snapshot.png", "attempt": 0, "parsed": {}}
+{"ts": "2026-12-18T23:24:19", "event": "sent", "task": "wealth_snapshot", "command": "财富", "verified": "ocr", "confirm": {"ok": true, "matched_text": true, "attempts": 1}, "retry": 1}
+{"ts": "2026-12-18T23:24:32", "event": "reply", "task": "wealth_snapshot", "blob": "柴鸡部落宗门群(13) + 精粹:8 23:24 个120条新消息 轮回石:0/0 副本经验加成0% 级... 23:24 龙霸天 @善良d... 探索地点 用... 22:59 黑神话星辰 飞龙在.. @龙霸天 !遭遇【迷路精怪】 22:56 贴.... 地点:【龙鳞矿脉】 敌方气血:17227 21:48 你的秘境气血:182683 秘境战斗不占用打怪/世界boss气血。发送【秘境#a】【秘境 19:34 #q】【秘境#w】【秘境#e】,或【秘境逃跑】 年12月社... 18:16 龙霸天 两年滴了5... 状态 17:25 长按鼠标语音输入", "winner_hint": null, "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\232432-reply-wealth_snapshot.png", "attempt": 1, "parsed": {"轮回石额度": 0, "轮回石数量": 0}}
+{"ts": "2026-12-18T23:24:38", "event": "task_fire", "task": "wealth_snapshot", "status": "sent", "why": null}
+{"ts": "2026-12-18T23:25:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:25:25", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-18T23:25:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:26:24", "event": "group_switch", "frm": "柴鸡部落宗门群", "to": "部落4~15本①群", "ok": true, "why": "186 秒无回复", "title": "部落4~15本1群{详略公告}(145)"}
+{"ts": "2026-12-18T23:26:24", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-18T23:27:28", "event": "auto_switch", "task": null, "target": "部落常驻", "ok": true, "title": "黄赌毒(66)百级群部落常驻禁"}
+{"ts": "2026-12-18T23:27:34", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:27:41", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\232740-after-worldboss_loop.png", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:27:49", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:27:50", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（3/5）"}
+{"ts": "2026-12-18T23:28:11", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\232810-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（4.0/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T23:28:16", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（4.0/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T23:28:30", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:28:41", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（4/5）"}
+{"ts": "2026-12-18T23:28:57", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:29:13", "event": "mission", "level": "info", "detail": "「秘境」回复与上次完全相同（状态没变），按当前状态继续"}
+{"ts": "2026-12-18T23:29:30", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-18T23:30:00", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:30:08", "event": "mission", "level": "info", "detail": "地点13 探索 3/3 已满，按路线前往#11"}
+{"ts": "2026-12-18T23:30:22", "event": "mission", "level": "info", "detail": "已发送：前往#11"}
+{"ts": "2026-12-18T23:30:51", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-18T23:30:53", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\233053-after-worldboss_loop.png", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:30:56", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:35:12", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\233512-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（4.2/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T23:35:15", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（4.2/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T23:36:21", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:36:25", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\233624-after-worldboss_loop.png", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:36:30", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:36:32", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-18T23:36:53", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:37:04", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-18T23:37:23", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:37:44", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T23:38:02", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:38:12", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-18T23:38:23", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:38:46", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\233845-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（4.2/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T23:38:51", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（4.2/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T23:38:52", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（2/5）"}
+{"ts": "2026-12-18T23:39:03", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:39:26", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T23:39:48", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:40:11", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T23:40:38", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:40:46", "event": "mission", "level": "info", "detail": "地点11 探索 3/3 已满，按路线前往#10"}
+{"ts": "2026-12-18T23:40:59", "event": "mission", "level": "info", "detail": "已发送：前往#10"}
+{"ts": "2026-12-18T23:41:51", "event": "routine", "task": "equip_strengthen", "routine": "equip_strengthen", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\234151-after-equip_strengthen.png", "status": "sent", "stones": 1, "sent": [{"slot": 10, "count": 1, "command": "专属一键强化#10#1", "ok": true}], "why": "专属强化石 1 个，按优先级分配 10号:1次"}
+{"ts": "2026-12-18T23:41:55", "event": "task_fire", "task": "equip_strengthen", "status": "sent", "why": "专属强化石 1 个，按优先级分配 10号:1次"}
+{"ts": "2026-12-18T23:42:20", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-18T23:42:22", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\234221-after-worldboss_loop.png", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:42:25", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:46:17", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:46:37", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T23:47:04", "event": "mission", "level": "info", "detail": "已发送：进入传送阵"}
+{"ts": "2026-12-18T23:47:21", "event": "mission", "level": "info", "detail": "已发送：挑战镇魂#9"}
+{"ts": "2026-12-18T23:47:40", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-18T23:48:02", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-18T23:48:06", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\234805-after-worldboss_loop.png", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:48:13", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:48:25", "event": "routine", "task": "wanling", "routine": "wanling", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\234824-after-wanling.png", "status": "skipped", "why": "今日万灵探索已停：万灵旗不足"}
+{"ts": "2026-12-18T23:48:30", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "今日万灵探索已停：万灵旗不足"}
+{"ts": "2026-12-18T23:48:36", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-18T23:49:35", "event": "mission", "level": "info", "detail": "已发送：秘境#q"}
+{"ts": "2026-12-18T23:50:07", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\235006-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（4.4/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T23:50:12", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（4.4/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T23:50:19", "event": "mission", "level": "info", "detail": "已发送：秘境#w"}
+{"ts": "2026-12-18T23:50:46", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\235046-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（4.4/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T23:50:52", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（4.4/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-18T23:51:01", "event": "mission", "level": "info", "detail": "已发送：秘境#e"}
+{"ts": "2026-12-18T23:51:13", "event": "mission", "level": "info", "detail": "战斗胜利"}
+{"ts": "2026-12-18T23:51:13", "event": "mission", "level": "win", "detail": "掉落阵灵 万象阵灵×118，金币 353,139（长生古神）"}
+{"ts": "2026-12-18T23:51:13", "event": "mission", "level": "win", "detail": "镇魂#9 挑战成功"}
+{"ts": "2026-12-18T23:51:29", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:51:33", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\235132-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-18T23:51:38", "event": "mission", "level": "win", "detail": "掉落阵灵 万象阵灵×1，金币 35,313,921（长生古神）"}
+{"ts": "2026-12-18T23:51:38", "event": "mission", "level": "warn", "detail": "状态回复未识别：@好运气x镇魂之战胜利用...22:59飞龙在..你施展【金刚怒目】,造成12674点伤害你击败了【长生古神】22:56"}
+{"ts": "2026-12-18T23:51:38", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-18T23:52:11", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:52:31", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T23:52:59", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-18T23:53:03", "event": "routine", "task": "progress_probe", "routine": "progress", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\235303-after-progress_probe.png", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-18T23:53:09", "event": "task_fire", "task": "progress_probe", "status": "skipped", "why": "今日打怪/合欢台账已记满，等明日重置"}
+{"ts": "2026-12-18T23:53:20", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:53:44", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-18T23:53:48", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\235347-after-worldboss_loop.png", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:53:53", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:54:07", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-18T23:54:18", "event": "mission", "level": "info", "detail": "地点10 探索 3/3 已满，按路线前往#14"}
+{"ts": "2026-12-18T23:54:35", "event": "mission", "level": "info", "detail": "已发送：前往#14"}
+{"ts": "2026-12-18T23:54:54", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-18T23:54:56", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\235456-after-worldboss_loop.png", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
+{"ts": "2026-12-18T23:54:59", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "今日世界BOSS已进攻 24/24，停止发技能"}
