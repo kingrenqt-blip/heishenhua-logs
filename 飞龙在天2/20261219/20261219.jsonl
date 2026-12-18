@@ -1714,3 +1714,7 @@
 {"ts": "2026-12-19T05:38:21", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
 {"ts": "2026-12-19T05:39:07", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-19T05:39:07", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-19T05:39:08", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
+{"ts": "2026-12-19T05:39:30", "event": "log_upload", "status": "sent", "why": "", "instance": "飞龙在天2", "files": 4, "committed": true}
+{"ts": "2026-12-19T05:39:58", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-19T05:39:58", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
