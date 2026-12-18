@@ -96,3 +96,20 @@
 {"ts": "2026-12-18T23:13:02", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 's长会员新+四重福利等星辰派对2024/7/15这一波福利送太多了'（锚点=ratio-lower，输入方式=paste，前台进程 pid=10768，微信 pid=10768）"}
 {"ts": "2026-12-18T23:16:55", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-18T23:16:55", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-18T23:16:56", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已置前并激活 '微信'"}
+{"ts": "2026-12-18T23:17:30", "event": "log_upload", "status": "sent", "why": "", "instance": "飞龙在天2@飞龙在天", "files": 3, "committed": true}
+{"ts": "2026-12-18T23:23:32", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 's长会员新+四重福利等星辰派对2024/7/15这一波福利送太多了'（锚点=ratio-lower，输入方式=paste，前台进程 pid=10768，微信 pid=10768）"}
+{"ts": "2026-12-18T23:23:32", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 's长会员新+四重福利等星辰派对2024/7/15这一波福利送太多了'（锚点=ratio-lower，输入方式=paste，前台进程 pid=10768，微信 pid=10768）"}
+{"ts": "2026-12-18T23:23:46", "event": "worldboss_paused_zhaixing", "floor": null, "why": "摘星任务进行中（第 ? 层），世界boss 暂停，摘星完成后恢复"}
+{"ts": "2026-12-18T23:23:50", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\232346-after-worldboss_loop.png", "status": "skipped", "why": "摘星任务进行中（第 ? 层），世界boss 暂停，摘星完成后恢复"}
+{"ts": "2026-12-18T23:23:50", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "摘星任务进行中（第 ? 层），世界boss 暂停，摘星完成后恢复"}
+{"ts": "2026-12-18T23:28:11", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 's长会员新+四重福利等星辰派对2024/7/15这一波福利送太多了'（锚点=ratio-lower，输入方式=paste，前台进程 pid=10768，微信 pid=10768）"}
+{"ts": "2026-12-18T23:28:11", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 's长会员新+四重福利等星辰派对2024/7/15这一波福利送太多了'（锚点=ratio-lower，输入方式=paste，前台进程 pid=10768，微信 pid=10768）"}
+{"ts": "2026-12-18T23:36:32", "event": "act_failed", "task": "dungeon_loop", "reason": "输入框校验失败：期望 '状态'，实际 's长会员新+四重福利等星辰派对2024/7/15这一波福利送太多了'（锚点=ratio-lower，输入方式=paste，前台进程 pid=10768，微信 pid=10768）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\233630-act-fail.png"}
+{"ts": "2026-12-18T23:36:33", "event": "task_fire", "task": "dungeon_loop", "status": "failed", "why": "输入框校验失败：期望 '状态'，实际 's长会员新+四重福利等星辰派对2024/7/15这一波福利送太多了'（锚点=ratio-lower，输入方式=paste，前台进程 pid=10768，微信 pid=10768）"}
+{"ts": "2026-12-18T23:45:06", "event": "act_failed", "task": "zhaixing_tower", "reason": "输入框校验失败：期望 '今日摘星'，实际 's长会员新+四重福利等星辰派对2024/7/15这一波福利送太多了'（锚点=ratio-lower，输入方式=paste，前台进程 pid=10768，微信 pid=10768）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\234505-act-fail.png"}
+{"ts": "2026-12-18T23:45:07", "event": "task_fire", "task": "zhaixing_tower", "status": "failed", "why": "输入框校验失败：期望 '今日摘星'，实际 's长会员新+四重福利等星辰派对2024/7/15这一波福利送太多了'（锚点=ratio-lower，输入方式=paste，前台进程 pid=10768，微信 pid=10768）"}
+{"ts": "2026-12-18T23:49:16", "event": "mission", "level": "error", "detail": "发送 '今日秘境#神界' 失败：输入框校验失败：期望 '今日秘境#神界'，实际 's长会员新+四重福利等星辰派对2024/7/15这一波福利送太多了'（锚点=ratio-lower，输入方式=paste，前台进程 pid=10768，微信 pid=10768）"}
+{"ts": "2026-12-18T23:49:16", "event": "mission", "level": "error", "detail": "动作失败：输入框校验失败：期望 '今日秘境#神界'，实际 's长会员新+四重福利等星辰派对2024/7/15这一波福利送太多了'（锚点=ratio-lower，输入方式=paste，前台进程 pid=10768，微信 pid=10768）"}
+{"ts": "2026-12-18T23:57:39", "event": "act_failed", "task": "hehuan_mozhu", "reason": "输入框校验失败：期望 '合欢魔主'，实际 's长会员新+四重福利等星辰派对2024/7/15这一波福利送太多了'（锚点=ratio-lower，输入方式=paste，前台进程 pid=10768，微信 pid=10768）", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261218\\235738-act-fail.png"}
+{"ts": "2026-12-18T23:57:40", "event": "task_fire", "task": "hehuan_mozhu", "status": "failed", "why": "输入框校验失败：期望 '合欢魔主'，实际 's长会员新+四重福利等星辰派对2024/7/15这一波福利送太多了'（锚点=ratio-lower，输入方式=paste，前台进程 pid=10768，微信 pid=10768）"}
