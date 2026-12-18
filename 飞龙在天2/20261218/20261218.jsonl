@@ -16177,3 +16177,440 @@
 {"ts": "2026-12-18T12:00:16", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
 {"ts": "2026-12-18T12:00:16", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
 {"ts": "2026-12-18T12:00:16", "event": "waiting-window", "why": "在 9 个在屏窗口 / 全量 11 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:00:17", "event": "ui", "action": "wechat_front", "ok": false, "detail": "没找到微信窗口"}
+{"ts": "2026-12-18T12:00:18", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:00:21", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:00:23", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 9 个在屏窗口 / 全量 11 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:00:32", "event": "log_upload", "status": "sent", "why": "", "instance": "飞龙在天2", "files": 4, "committed": true}
+{"ts": "2026-12-18T12:00:33", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:00:35", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:00:37", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:00:45", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:00:47", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:00:57", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:00:57", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:00:59", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:01:09", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:01:11", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:01:17", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:01:21", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:01:23", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:01:25", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:01:27", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:01:37", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:01:37", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:01:39", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:01:49", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:01:51", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:01:58", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:02:01", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:02:03", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:02:13", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:02:15", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:02:18", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:02:25", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:02:27", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:02:29", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:02:31", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:02:38", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:02:41", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:02:43", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:02:53", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:02:55", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:02:58", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:03:05", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:03:07", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:03:17", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:03:18", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:03:19", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:03:29", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:03:31", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:03:33", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:03:35", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:03:39", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:03:45", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:03:47", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:03:57", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:03:59", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:03:59", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:04:09", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:04:11", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:04:19", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:04:21", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:04:23", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:04:33", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:04:35", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:04:37", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:04:39", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:04:39", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:04:49", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:04:51", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:04:59", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:05:01", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:05:03", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:05:13", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:05:15", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:05:19", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:05:25", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:05:27", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:05:37", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:05:40", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:05:40", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:05:42", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:05:44", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:05:54", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:05:56", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:06:00", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:06:06", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:06:08", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:06:18", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:06:20", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:06:20", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:06:30", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:06:32", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:06:40", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:06:42", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:06:44", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:06:46", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:06:48", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:06:58", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:07:00", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:07:01", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:07:10", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:07:12", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:07:21", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:07:22", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:07:24", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:07:34", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:07:36", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:07:41", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:07:46", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:07:48", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:07:50", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:07:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:08:01", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:08:02", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:08:04", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:08:14", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:08:16", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:08:21", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:08:26", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:08:28", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:08:38", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:08:40", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:08:42", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:08:50", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:08:52", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:08:54", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:08:56", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:09:02", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:09:06", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:09:08", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:09:18", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:09:20", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:09:22", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:09:30", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:09:32", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:09:42", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:09:42", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:09:44", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:09:54", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:09:56", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:09:58", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:10:00", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:10:02", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:10:10", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:10:12", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:10:22", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:10:23", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:10:25", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:10:35", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:10:37", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:10:43", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:10:47", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:10:49", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:10:59", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:11:01", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:11:03", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:11:03", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:11:05", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:11:15", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:11:17", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:11:23", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:11:27", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:11:29", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:11:39", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:11:41", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:11:44", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:11:51", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:11:53", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:12:03", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:12:04", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:12:05", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:12:07", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:12:09", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:12:19", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:12:21", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:12:24", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:12:31", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:12:33", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:12:43", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:12:44", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:12:45", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:12:55", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:12:57", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:13:04", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:13:07", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:13:09", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:13:11", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:13:13", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:13:23", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:13:25", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:13:25", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:13:35", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:13:37", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:13:45", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:13:47", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:13:49", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:13:59", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:14:01", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:14:05", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:14:11", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:14:13", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:14:15", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:14:17", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:14:25", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:14:27", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:14:29", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:14:39", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:14:41", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:14:45", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:14:51", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:14:53", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:15:03", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:15:05", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:15:06", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:15:15", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:15:18", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:15:20", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:15:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:15:26", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:15:32", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:15:34", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:15:44", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:15:46", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:15:46", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:15:56", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:15:58", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:16:06", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:16:08", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:16:10", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:16:20", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:16:22", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:16:24", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:16:26", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:16:26", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:16:36", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:16:38", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:16:47", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:16:48", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:16:50", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:17:00", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:17:02", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:17:07", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:17:12", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:17:14", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:17:24", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:17:26", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:17:27", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:17:28", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:17:30", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:17:40", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:17:42", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:17:47", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:17:52", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:17:54", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:18:04", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:18:06", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:18:07", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:18:16", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:18:18", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:18:28", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:18:28", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:18:30", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:18:32", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:18:34", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:18:44", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:18:46", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:18:48", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:18:56", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:18:58", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:19:08", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:19:08", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:19:10", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:19:20", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:19:22", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:19:28", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:19:32", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:19:34", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:19:36", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:19:38", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:19:48", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:19:49", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:19:50", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:20:00", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:20:02", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:20:09", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:20:12", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:20:14", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:20:24", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:20:27", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:20:29", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:20:37", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:20:39", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:20:41", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:20:43", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:20:49", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:20:53", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:20:55", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:21:05", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:21:07", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:21:09", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:21:17", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:21:19", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:21:29", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:21:29", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:21:31", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:21:41", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:21:43", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:21:45", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:21:47", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:21:50", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:21:57", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:21:59", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:22:09", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:22:10", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:22:11", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:22:21", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:22:23", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:22:30", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:22:33", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:22:35", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:22:45", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:22:47", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:22:49", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:22:50", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:22:51", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:23:01", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:23:03", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:23:10", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:23:13", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:23:15", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:23:25", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:23:27", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:23:31", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:23:37", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:23:39", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:23:49", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:23:51", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:23:51", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:23:53", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:23:55", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:24:05", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:24:07", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:24:11", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:24:17", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:24:19", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:24:29", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:24:31", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:24:31", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:24:41", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:24:43", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:24:52", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:24:53", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:24:55", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:24:57", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:24:59", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:25:10", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:25:12", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:25:12", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:25:22", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:25:24", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:25:32", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:25:34", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:25:36", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:25:46", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:25:48", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:25:52", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:25:58", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:26:00", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:26:02", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:26:04", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:26:12", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:26:14", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:26:16", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:26:26", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:26:28", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:26:33", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:26:38", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:26:40", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:26:50", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:26:52", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:26:53", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:27:02", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:27:04", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:27:06", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:27:08", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:27:13", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:27:18", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:27:20", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:27:30", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:27:32", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:27:33", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:27:42", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:27:44", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:27:53", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:27:54", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:27:56", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:28:06", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:28:08", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:28:10", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:28:12", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:28:14", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:28:22", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:28:24", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:28:34", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:28:34", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:28:36", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:28:46", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:28:48", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:28:54", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:28:58", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:29:00", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:29:10", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:29:12", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:29:14", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:29:14", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:29:16", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:29:26", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:29:28", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:29:35", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:29:38", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:29:41", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:29:51", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:29:53", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:29:55", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:30:03", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:30:05", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:30:15", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:30:15", "event": "waiting-window", "why": "在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:30:17", "event": "mission", "level": "warn", "detail": "微信窗口消失，Dock 还原：没找到微信窗口，无法还原"}
+{"ts": "2026-12-18T12:30:19", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:30:21", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 8 个在屏窗口 / 全量 10 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:30:31", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:30:33", "event": "mission", "level": "warn", "detail": "窗口/权限异常：在 9 个在屏窗口 / 全量 11 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。，10 秒后重试"}
+{"ts": "2026-12-18T12:30:35", "event": "waiting-window", "why": "在 9 个在屏窗口 / 全量 11 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
+{"ts": "2026-12-18T12:30:39", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-18T12:30:39", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-18T12:30:39", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：没找到微信窗口"}
+{"ts": "2026-12-18T12:30:39", "event": "waiting-window", "why": "在 9 个在屏窗口 / 全量 11 个窗口里都没找到 微信/WeChat/WeChatMainWndForPC：微信可能没登录。"}
