@@ -6946,3 +6946,45 @@
 {"ts": "2026-12-19T22:35:46", "event": "mission", "level": "info", "detail": "已发送：秘境"}
 {"ts": "2026-12-19T22:36:17", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-19T22:36:17", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-19T22:36:28", "event": "sched_capture_error", "why": "CaptureError: 截图失败（screencapture 退出码 1）：could not create image from window"}
+{"ts": "2026-12-19T22:36:30", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 23, "committed": true}
+{"ts": "2026-12-19T22:36:34", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-19T22:36:40", "event": "mission", "level": "warn", "detail": "窗口/权限异常：窗口级截图超时（6s），10 秒后重试"}
+{"ts": "2026-12-19T22:37:05", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-19T22:37:14", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/223710-after-worldboss_loop.png", "status": "skipped", "why": "召唤查询 78 秒前刚发过"}
+{"ts": "2026-12-19T22:37:15", "event": "task_fire", "task": "worldboss_loop", "status": "skipped", "why": "召唤查询 78 秒前刚发过"}
+{"ts": "2026-12-19T22:37:31", "event": "mission", "level": "info", "detail": "已发送：状态"}
+{"ts": "2026-12-19T22:37:44", "event": "mission", "level": "info", "detail": "已发送：技能"}
+{"ts": "2026-12-19T22:37:56", "event": "mission", "level": "info", "detail": "已发送：秘境#a"}
+{"ts": "2026-12-19T22:37:59", "event": "mission", "level": "warn", "detail": "任务进度 1/10（需击杀 10 只，超过 5 只），按用户规则发「秘境逃跑」"}
+{"ts": "2026-12-19T22:38:11", "event": "mission", "level": "info", "detail": "已发送：秘境逃跑"}
+{"ts": "2026-12-19T22:38:27", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-19T22:38:42", "event": "mission", "level": "info", "detail": "已发送：探索地点"}
+{"ts": "2026-12-19T22:38:52", "event": "routine", "task": "xixing_finish", "routine": "xixing", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/223847-after-xixing_finish.png", "status": "skipped", "why": "今日已停：22:00 收尾：已发 领取#证道功德（无回复）"}
+{"ts": "2026-12-19T22:38:52", "event": "task_fire", "task": "xixing_finish", "status": "skipped", "why": "今日已停：22:00 收尾：已发 领取#证道功德（无回复）"}
+{"ts": "2026-12-19T22:39:01", "event": "mission", "level": "info", "detail": "已发送：搜索资源"}
+{"ts": "2026-12-19T22:39:17", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-19T22:39:20", "event": "mission", "level": "info", "detail": "地点17 探索 3/3 已满，按路线前往#19"}
+{"ts": "2026-12-19T22:39:32", "event": "mission", "level": "info", "detail": "已发送：前往#19"}
+{"ts": "2026-12-19T22:39:39", "event": "worldboss_travel_kick", "why": "秘境赶路请求插一轮"}
+{"ts": "2026-12-19T22:40:18", "event": "worldboss_attack", "commands": ["boss#e", "boss#w", "boss#q", "boss#a"], "count": 578, "parsed": null, "cooling": [], "cd_left": {}, "raw": ""}
+{"ts": "2026-12-19T22:40:21", "event": "routine", "task": "worldboss_loop", "routine": "worldboss", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/224018-after-worldboss_loop.png", "status": "sent", "command": "boss#e,boss#w,boss#q,boss#a", "count": 578, "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-19T22:40:21", "event": "task_fire", "task": "worldboss_loop", "status": "sent", "why": "技能连发后无回复，转查询重探"}
+{"ts": "2026-12-19T22:40:28", "event": "routine", "task": "dungeon_loop", "routine": "dungeon", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/224027-after-dungeon_loop.png", "status": "skipped", "why": "双修未满 12 小时（4.7/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-19T22:40:28", "event": "task_fire", "task": "dungeon_loop", "status": "skipped", "why": "双修未满 12 小时（4.7/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-19T22:40:45", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/224044-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（4.7/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-19T22:40:46", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（4.7/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-19T22:41:58", "event": "routine", "task": "wanling", "routine": "wanling", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/224156-after-wanling.png", "status": "skipped", "why": "今日万灵探索已停：万灵旗不足"}
+{"ts": "2026-12-19T22:41:59", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "今日万灵探索已停：万灵旗不足"}
+{"ts": "2026-12-19T22:43:23", "event": "routine", "task": "zhenling_progress", "routine": "zhenling", "status": "failed", "why": "装备回复读不出阵灵进度"}
+{"ts": "2026-12-19T22:43:23", "event": "ui", "action": "zhenling_progress", "detail": "查阵灵觉醒进度：装备回复读不出阵灵进度"}
+{"ts": "2026-12-19T22:43:55", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/224353-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-19T22:43:55", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-19T22:44:02", "event": "routine", "task": "xixing_finish", "routine": "xixing", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/224400-after-xixing_finish.png", "status": "skipped", "why": "今日已停：22:00 收尾：已发 领取#证道功德（无回复）"}
+{"ts": "2026-12-19T22:44:02", "event": "task_fire", "task": "xixing_finish", "status": "skipped", "why": "今日已停：22:00 收尾：已发 领取#证道功德（无回复）"}
+{"ts": "2026-12-19T22:44:16", "event": "ui", "action": "liujie_strategy", "detail": "押注策略 → race"}
+{"ts": "2026-12-19T22:44:37", "event": "mission", "level": "info", "detail": "已发送：秘境"}
+{"ts": "2026-12-19T22:44:47", "event": "mission", "level": "warn", "detail": "消息区只读到 orphan-fallback 的回复，不是发给我（@龙霸天）的，已跳过"}
+{"ts": "2026-12-19T22:44:47", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-19T22:44:51", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-19T22:44:51", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
