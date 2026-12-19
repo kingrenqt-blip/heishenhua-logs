@@ -60191,3 +60191,46 @@ subprocess.TimeoutExpired: Command '['screencapture', '-x', '-o', '-l', '15698',
 [20:40:39] 自愈第 3 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）
 [20:41:26] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
 [20:41:26] 动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:41:59] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:41:59] 动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:42:56] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:42:56] 动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:43:15] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:43:15] 动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:43:41] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:43:41] 动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:44:12] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:44:12] 动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:44:12] 自愈启动（连续动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机
+[20:44:21] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:44:21] 自愈动作「秘境」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个
+[20:44:36] 发送 '探索地点' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:44:36] 自愈动作「探索地点」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个
+[20:45:16] 发送 '接受任务' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:45:16] 自愈动作「接受任务」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个
+[20:45:27] 发送 '进入传送阵' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:45:27] 自愈动作「进入传送阵」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个
+[20:45:52] 发送 '挑战镇魂#4' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:45:52] 自愈动作「挑战镇魂」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个
+[20:46:04] 发送 '秘境试炼' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:46:04] 自愈动作「秘境试炼」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个
+[20:46:04] 自愈第 1 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）
+[20:46:33] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:46:33] 动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:47:13] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:47:13] 动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:47:36] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:47:36] 动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:48:08] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:48:08] 动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:48:33] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:48:33] 动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:48:33] 自愈启动（连续动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机
+[20:48:42] 发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:48:42] 自愈动作「秘境」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个
+[20:48:51] 发送 '探索地点' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:48:51] 自愈动作「探索地点」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个
+[20:49:09] 发送 '接受任务' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:49:09] 自愈动作「接受任务」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个
+[20:49:51] 发送 '进入传送阵' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作
+[20:49:51] 自愈动作「进入传送阵」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个
