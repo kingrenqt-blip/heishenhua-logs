@@ -6246,3 +6246,137 @@
 {"ts": "2026-12-19T20:24:35", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
 {"ts": "2026-12-19T20:25:52", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-19T20:25:52", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
+{"ts": "2026-12-19T20:26:02", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-19T20:26:03", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 22, "committed": true}
+{"ts": "2026-12-19T20:26:15", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:26:15", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:26:38", "event": "act_failed", "task": "worldboss_loop", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/202636-act-fail.png"}
+{"ts": "2026-12-19T20:26:38", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:26:57", "event": "act_failed", "task": "xixing_nan", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/202656-act-fail.png"}
+{"ts": "2026-12-19T20:26:57", "event": "task_fire", "task": "xixing_nan", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:27:07", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:27:07", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:27:23", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:27:23", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:27:42", "event": "act_failed", "task": "worldboss_loop", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/202742-act-fail.png"}
+{"ts": "2026-12-19T20:27:42", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:27:58", "event": "act_failed", "task": "xixing_nan", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/202756-act-fail.png"}
+{"ts": "2026-12-19T20:27:58", "event": "task_fire", "task": "xixing_nan", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:28:11", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:28:11", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:28:28", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:28:28", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:28:28", "event": "mission", "level": "warn", "detail": "自愈启动（连续动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-19T20:28:43", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:28:43", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个"}
+{"ts": "2026-12-19T20:28:55", "event": "act_failed", "task": "worldboss_loop", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/202855-act-fail.png"}
+{"ts": "2026-12-19T20:28:55", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:29:16", "event": "act_failed", "task": "dungeon_loop", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/202913-act-fail.png"}
+{"ts": "2026-12-19T20:29:16", "event": "task_fire", "task": "dungeon_loop", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:29:31", "event": "mission", "level": "error", "detail": "发送 '探索地点' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:29:31", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个"}
+{"ts": "2026-12-19T20:29:43", "event": "mission", "level": "error", "detail": "发送 '接受任务' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:29:43", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个"}
+{"ts": "2026-12-19T20:29:57", "event": "act_failed", "task": "dungeon_close", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/202955-act-fail.png"}
+{"ts": "2026-12-19T20:29:57", "event": "task_fire", "task": "dungeon_close", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:30:08", "event": "mission", "level": "error", "detail": "发送 '进入传送阵' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:30:08", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个"}
+{"ts": "2026-12-19T20:30:21", "event": "mission", "level": "error", "detail": "发送 '挑战镇魂#4' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:30:21", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个"}
+{"ts": "2026-12-19T20:30:35", "event": "act_failed", "task": "xixing_nan", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/203034-act-fail.png"}
+{"ts": "2026-12-19T20:30:35", "event": "task_fire", "task": "xixing_nan", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:30:50", "event": "mission", "level": "error", "detail": "发送 '秘境试炼' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:30:50", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个"}
+{"ts": "2026-12-19T20:30:50", "event": "mission", "level": "warn", "detail": "自愈第 1 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-19T20:31:19", "event": "act_failed", "task": "dungeon_loop", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/203117-act-fail.png"}
+{"ts": "2026-12-19T20:31:19", "event": "task_fire", "task": "dungeon_loop", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:31:34", "event": "act_failed", "task": "worldboss_loop", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/203134-act-fail.png"}
+{"ts": "2026-12-19T20:31:35", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:31:49", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:31:49", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:32:06", "event": "act_failed", "task": "dungeon_close", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/203205-act-fail.png"}
+{"ts": "2026-12-19T20:32:06", "event": "task_fire", "task": "dungeon_close", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:32:20", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:32:20", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:32:37", "event": "act_failed", "task": "zhenling_awaken", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/203235-act-fail.png"}
+{"ts": "2026-12-19T20:32:37", "event": "task_fire", "task": "zhenling_awaken", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:32:48", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:32:48", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:33:06", "event": "act_failed", "task": "xixing_nan", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/203305-act-fail.png"}
+{"ts": "2026-12-19T20:33:06", "event": "task_fire", "task": "xixing_nan", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:33:15", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:33:15", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:33:31", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:33:31", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:33:31", "event": "mission", "level": "warn", "detail": "自愈启动（连续动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-19T20:33:46", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:33:46", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个"}
+{"ts": "2026-12-19T20:34:00", "event": "act_failed", "task": "worldboss_loop", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/203358-act-fail.png"}
+{"ts": "2026-12-19T20:34:00", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:34:17", "event": "act_failed", "task": "dungeon_loop", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/203417-act-fail.png"}
+{"ts": "2026-12-19T20:34:17", "event": "task_fire", "task": "dungeon_loop", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:34:27", "event": "mission", "level": "error", "detail": "发送 '探索地点' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:34:27", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个"}
+{"ts": "2026-12-19T20:34:39", "event": "mission", "level": "error", "detail": "发送 '接受任务' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:34:39", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个"}
+{"ts": "2026-12-19T20:34:50", "event": "act_failed", "task": "dungeon_close", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/203450-act-fail.png"}
+{"ts": "2026-12-19T20:34:50", "event": "task_fire", "task": "dungeon_close", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:35:02", "event": "mission", "level": "error", "detail": "发送 '进入传送阵' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:35:02", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个"}
+{"ts": "2026-12-19T20:35:13", "event": "mission", "level": "error", "detail": "发送 '挑战镇魂#5' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:35:13", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个"}
+{"ts": "2026-12-19T20:35:27", "event": "act_failed", "task": "xixing_nan", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/203526-act-fail.png"}
+{"ts": "2026-12-19T20:35:27", "event": "task_fire", "task": "xixing_nan", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:35:40", "event": "mission", "level": "error", "detail": "发送 '秘境试炼' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:35:40", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个"}
+{"ts": "2026-12-19T20:35:40", "event": "mission", "level": "warn", "detail": "自愈第 2 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-19T20:36:11", "event": "act_failed", "task": "dungeon_loop", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/203609-act-fail.png"}
+{"ts": "2026-12-19T20:36:11", "event": "task_fire", "task": "dungeon_loop", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:36:32", "event": "act_failed", "task": "worldboss_loop", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/203629-act-fail.png"}
+{"ts": "2026-12-19T20:36:32", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:36:48", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:36:48", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:37:07", "event": "act_failed", "task": "dungeon_close", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/203704-act-fail.png"}
+{"ts": "2026-12-19T20:37:07", "event": "task_fire", "task": "dungeon_close", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:37:21", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:37:21", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:37:37", "event": "act_failed", "task": "xixing_nan", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/203737-act-fail.png"}
+{"ts": "2026-12-19T20:37:37", "event": "task_fire", "task": "xixing_nan", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:37:51", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:37:51", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:38:08", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:38:08", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:38:31", "event": "act_failed", "task": "worldboss_loop", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/203828-act-fail.png"}
+{"ts": "2026-12-19T20:38:31", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:38:48", "event": "act_failed", "task": "dungeon_loop", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/203848-act-fail.png"}
+{"ts": "2026-12-19T20:38:48", "event": "task_fire", "task": "dungeon_loop", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:38:58", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:38:58", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:38:58", "event": "mission", "level": "warn", "detail": "自愈启动（连续动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作）：逐个试 秘境→探索地点→接受任务→进入传送阵→挑战镇魂→秘境试炼，不再停机"}
+{"ts": "2026-12-19T20:39:11", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:39:11", "event": "mission", "level": "warn", "detail": "自愈动作「秘境」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个"}
+{"ts": "2026-12-19T20:39:23", "event": "act_failed", "task": "dungeon_close", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/203923-act-fail.png"}
+{"ts": "2026-12-19T20:39:23", "event": "task_fire", "task": "dungeon_close", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:39:35", "event": "mission", "level": "error", "detail": "发送 '探索地点' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:39:35", "event": "mission", "level": "warn", "detail": "自愈动作「探索地点」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个"}
+{"ts": "2026-12-19T20:39:46", "event": "mission", "level": "error", "detail": "发送 '接受任务' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:39:46", "event": "mission", "level": "warn", "detail": "自愈动作「接受任务」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个"}
+{"ts": "2026-12-19T20:39:58", "event": "act_failed", "task": "xixing_nan", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/203957-act-fail.png"}
+{"ts": "2026-12-19T20:39:58", "event": "task_fire", "task": "xixing_nan", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:40:10", "event": "mission", "level": "error", "detail": "发送 '进入传送阵' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:40:10", "event": "mission", "level": "warn", "detail": "自愈动作「进入传送阵」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个"}
+{"ts": "2026-12-19T20:40:20", "event": "mission", "level": "error", "detail": "发送 '挑战镇魂#2' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:40:20", "event": "mission", "level": "warn", "detail": "自愈动作「挑战镇魂」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个"}
+{"ts": "2026-12-19T20:40:28", "event": "routine", "task": "wanling", "routine": "wanling", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/204023-after-wanling.png", "status": "skipped", "why": "今日万灵探索已停：万灵旗不足"}
+{"ts": "2026-12-19T20:40:28", "event": "task_fire", "task": "wanling", "status": "skipped", "why": "今日万灵探索已停：万灵旗不足"}
+{"ts": "2026-12-19T20:40:39", "event": "mission", "level": "error", "detail": "发送 '秘境试炼' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:40:39", "event": "mission", "level": "warn", "detail": "自愈动作「秘境试炼」异常：ActError('微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作')，继续下一个"}
+{"ts": "2026-12-19T20:40:39", "event": "mission", "level": "warn", "detail": "自愈第 3 轮 6 个动作都未推进状态，20 秒后再来一轮（不停机）"}
+{"ts": "2026-12-19T20:40:59", "event": "act_failed", "task": "worldboss_loop", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/204058-act-fail.png"}
+{"ts": "2026-12-19T20:40:59", "event": "task_fire", "task": "worldboss_loop", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:41:16", "event": "act_failed", "task": "dungeon_loop", "reason": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/204116-act-fail.png"}
+{"ts": "2026-12-19T20:41:16", "event": "task_fire", "task": "dungeon_loop", "status": "failed", "why": "微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:41:26", "event": "mission", "level": "error", "detail": "发送 '秘境' 失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:41:26", "event": "mission", "level": "error", "detail": "动作失败：微信窗口不在前台（当前前台：UserNotificationCenter(pid=82285)，微信 pid=91274），已放弃操作"}
+{"ts": "2026-12-19T20:41:37", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-19T20:41:37", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
