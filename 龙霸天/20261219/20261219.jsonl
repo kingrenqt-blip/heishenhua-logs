@@ -7222,3 +7222,5 @@
 {"ts": "2026-12-19T23:43:59", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（5.8/12h），非凌晨任务窗口不结束"}
 {"ts": "2026-12-19T23:44:26", "event": "routine", "task": "hehuan_mozhu", "routine": "hehuan", "shot": "/Users/renqiangtang/Documents/黑神话/wechat-macro/.wxmacro/shots/20261219/234424-after-hehuan_mozhu.png", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
 {"ts": "2026-12-19T23:44:26", "event": "task_fire", "task": "hehuan_mozhu", "status": "skipped", "why": "今日召唤次数已用尽，等明日 0 点重置"}
+{"ts": "2026-12-19T23:45:19", "event": "log_upload", "status": "sent", "why": "", "instance": "龙霸天", "files": 23, "committed": true}
+{"ts": "2026-12-19T23:46:16", "event": "ui", "action": "scheduler", "detail": "停止定时循环并停秘境"}
