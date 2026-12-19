@@ -1,0 +1,6 @@
+{"ts": "2026-12-20T00:00:13", "event": "routine", "task": "dungeon_close", "routine": "dungeon_close", "shot": "C:\\Users\\ren\\AppData\\Local\\wxmacro-windows\\.wxmacro\\shots\\20261220\\000013-after-dungeon_close.png", "status": "skipped", "why": "双修未满 12 小时（1.6/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-20T00:00:21", "event": "mission", "level": "warn", "detail": "发「秘境」没读到状态回复（1/5）"}
+{"ts": "2026-12-20T00:00:25", "event": "task_fire", "task": "dungeon_close", "status": "skipped", "why": "双修未满 12 小时（1.6/12h），非凌晨任务窗口不结束"}
+{"ts": "2026-12-20T00:00:35", "event": "mission", "level": "info", "detail": "已发送：今日秘境#佛界"}
+{"ts": "2026-12-20T00:01:00", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-20T00:01:00", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
