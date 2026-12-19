@@ -5321,3 +5321,7 @@
 {"ts": "2026-12-19T16:28:20", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
 {"ts": "2026-12-19T16:28:20", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
 {"ts": "2026-12-19T16:28:20", "event": "waiting-window", "why": "微信窗口 id=16690 (1175x811) 在窗口列表里（全量 236 个），但不在屏幕上（在屏仅 2 个）。被最小化/隐藏，或控制台会话被远程接管、锁屏时都会这样。此时按屏幕坐标点击会落到别的应用上，已拒绝操作；调度只会走 Dock 的 AXPress 还原，手动跑请让微信真正显示在屏幕上。"}
+{"ts": "2026-12-19T16:28:22", "event": "mission", "level": "warn", "detail": "微信不在屏幕上，激活还原：已激活微信"}
+{"ts": "2026-12-19T16:28:23", "event": "ui", "action": "wechat_front", "ok": true, "detail": "已激活微信"}
+{"ts": "2026-12-19T16:59:55", "event": "ui", "action": "scheduler", "detail": "启动定时循环"}
+{"ts": "2026-12-19T16:59:55", "event": "ui", "action": "mission", "detail": "随定时循环自动启动秘境任务"}
